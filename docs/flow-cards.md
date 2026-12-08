@@ -1,6 +1,6 @@
 # Flow cards and settings in detail
 
-The detail behind the short lists in the [README](../README.md). Like the README, this page describes the test version (0.16.x).
+The detail behind the short lists in the [README](../README.md). Like the README, this page describes the live version.
 
 ## Brew a product
 

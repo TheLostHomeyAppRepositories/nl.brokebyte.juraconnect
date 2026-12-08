@@ -14,16 +14,8 @@ to it directly over your home network. Fully local: no cloud, no Jura account. A
 You need a Jura machine with the WiFi Connect dongle, already set up on your network with Jura's
 J.O.E. app.
 
-- Live version (0.15.4): **https://homey.app/a/nl.brokebyte.juraconnect/**
-- Test version (0.16.1, has the newest features): **https://homey.app/a/nl.brokebyte.juraconnect/test/**
-
-This README describes the test version. Not in the live version yet, among other things:
-
-- "Milk (seconds)" and "Temperature" on the cards "Brew a product" and "Brew a product several times"
-- "Ground coffee" as strength for coffee and espresso on the C3 (experimental)
-- The settings "2x Coffee (ml)" and "2x Espresso (ml)" for the 2x buttons
-- German, with messages and pairing screens in the language of your Homey
-- Diagnostics reports that show the model, article number and firmware of your machine
+- Live version (0.16.1): **https://homey.app/a/nl.brokebyte.juraconnect/**
+- Test version, new features land here first: **https://homey.app/a/nl.brokebyte.juraconnect/test/**
 
 ## Supported models
 

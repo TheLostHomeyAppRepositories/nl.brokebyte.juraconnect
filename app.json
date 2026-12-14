@@ -1,6 +1,6 @@
 {
   "id": "nl.brokebyte.juraconnect",
-  "version": "0.16.1",
+  "version": "0.17.0",
   "compatibility": ">=5.0.0",
   "platforms": [
     "local"
@@ -9,12 +9,20 @@
   "name": {
     "en": "Jura Connect",
     "nl": "Jura Connect",
-    "de": "Jura Connect"
+    "de": "Jura Connect",
+    "da": "Jura Connect",
+    "fr": "Jura Connect",
+    "no": "Jura Connect",
+    "sv": "Jura Connect"
   },
   "description": {
     "en": "Your Jura coffee machine with WiFi Connect, fully local: no cloud, no account.",
     "nl": "Je Jura-koffiemachine met WiFi Connect, volledig lokaal: geen cloud, geen account.",
-    "de": "Deine Jura-Kaffeemaschine mit Wi-Fi Connect, komplett lokal: keine Cloud, kein Konto."
+    "de": "Deine Jura-Kaffeemaschine mit Wi-Fi Connect, komplett lokal: keine Cloud, kein Konto.",
+    "da": "Din Jura-kaffemaskine med Wi-Fi Connect, helt lokal: ingen cloud, ingen konto.",
+    "fr": "Votre machine à café Jura avec Wi-Fi Connect, entièrement locale : sans cloud, sans compte.",
+    "no": "Jura-kaffemaskinen din med Wi-Fi Connect, helt lokalt: ingen skytjeneste, ingen konto.",
+    "sv": "Din Jura-kaffemaskin med Wi-Fi Connect, helt lokalt: inget moln, inget konto."
   },
   "category": [
     "appliances"
@@ -22,7 +30,11 @@
   "tags": {
     "en": ["jura", "coffee", "coffee machine", "espresso", "cappuccino", "barista", "milk", "local"],
     "nl": ["jura", "koffie", "koffiemachine", "espresso", "cappuccino", "barista", "melk", "lokaal"],
-    "de": ["jura", "kaffee", "kaffeemaschine", "espresso", "cappuccino", "barista", "milch", "lokal"]
+    "de": ["jura", "kaffee", "kaffeemaschine", "espresso", "cappuccino", "barista", "milch", "lokal"],
+    "da": ["jura", "kaffe", "kaffemaskine", "espresso", "cappuccino", "barista", "mælk", "lokal"],
+    "fr": ["jura", "café", "machine à café", "espresso", "cappuccino", "barista", "lait", "local"],
+    "no": ["jura", "kaffe", "kaffemaskin", "espresso", "cappuccino", "barista", "melk", "lokal"],
+    "sv": ["jura", "kaffe", "kaffemaskin", "espresso", "cappuccino", "barista", "espressomaskin", "lokal"]
   },
   "permissions": [],
   "brandColor": "#4B3621",
@@ -45,17 +57,29 @@
       "title": {
         "en": "Cleaning due",
         "nl": "Reiniging nodig",
-        "de": "Reinigung fällig"
+        "de": "Reinigung fällig",
+        "da": "Rensning påkrævet",
+        "fr": "Nettoyage nécessaire",
+        "no": "Rengjøring nødvendig",
+        "sv": "Rengöring krävs"
       },
       "desc": {
         "en": "Percent towards the next cleaning cycle being due: higher means more due, drops back to 0% right after cleaning runs.",
         "nl": "Percentage richting de volgende reinigingsbeurt: hoger betekent meer nodig, valt terug naar 0% direct na het reinigen.",
-        "de": "Fortschritt bis zur nächsten Reinigung in Prozent: Je höher der Wert, desto dringender. Fällt direkt nach der Reinigung auf 0 % zurück."
+        "de": "Fortschritt bis zur nächsten Reinigung in Prozent: Je höher der Wert, desto dringender. Fällt direkt nach der Reinigung auf 0 % zurück.",
+        "da": "Procent frem mod næste rensning: Jo højere værdien er, desto mere haster det. Falder tilbage til 0 % lige efter rensningen.",
+        "fr": "Avancement vers le prochain nettoyage, en pour cent : plus la valeur est élevée, plus le nettoyage est urgent. Revient à 0 % juste après le nettoyage.",
+        "no": "Hvor nær neste rengjøring er, i prosent: jo høyere verdi, desto mer haster det. Går tilbake til 0 % rett etter rengjøringen.",
+        "sv": "Hur nära nästa rengöring är, i procent: ju högre värde, desto mer brådskande. Sjunker till 0 % direkt efter rengöringen."
       },
       "units": {
         "en": "%",
         "nl": "%",
-        "de": "%"
+        "de": "%",
+        "da": "%",
+        "fr": "%",
+        "no": "%",
+        "sv": "%"
       },
       "min": 0,
       "max": 100,
@@ -71,17 +95,29 @@
       "title": {
         "en": "Filter due",
         "nl": "Filter nodig",
-        "de": "Filter fällig"
+        "de": "Filter fällig",
+        "da": "Filterskift påkrævet",
+        "fr": "Filtre à remplacer",
+        "no": "Filterskifte nødvendig",
+        "sv": "Filterbyte krävs"
       },
       "desc": {
         "en": "Percent towards the water filter cartridge needing replacement. Higher means more due. Not shown if the machine has no filter cartridge fitted.",
         "nl": "Percentage richting vervanging van de waterfilter-cartridge. Hoger betekent meer nodig. Wordt niet getoond als de machine geen filtercartridge heeft.",
-        "de": "Fortschritt bis zum nötigen Wechsel der Filterpatrone in Prozent: Je höher der Wert, desto dringender. Wird nicht angezeigt, wenn im Gerät keine Filterpatrone eingesetzt ist."
+        "de": "Fortschritt bis zum nötigen Wechsel der Filterpatrone in Prozent: Je höher der Wert, desto dringender. Wird nicht angezeigt, wenn im Gerät keine Filterpatrone eingesetzt ist.",
+        "da": "Procent frem mod udskiftning af filterpatronen: Jo højere værdien er, desto mere haster det. Vises ikke, hvis der ikke er sat en filterpatron i maskinen.",
+        "fr": "Avancement vers le remplacement de la cartouche filtrante, en pour cent : plus la valeur est élevée, plus le remplacement est urgent. N’apparaît pas si aucune cartouche filtrante n’est en place dans la machine.",
+        "no": "Hvor nær neste filterskifte er, i prosent: jo høyere verdi, desto mer haster det. Vises ikke hvis maskinen ikke har noen filterpatron satt inn.",
+        "sv": "Hur nära ett byte av filterpatronen är, i procent: ju högre värde, desto mer brådskande. Visas inte om det inte sitter någon filterpatron i maskinen."
       },
       "units": {
         "en": "%",
         "nl": "%",
-        "de": "%"
+        "de": "%",
+        "da": "%",
+        "fr": "%",
+        "no": "%",
+        "sv": "%"
       },
       "min": 0,
       "max": 100,
@@ -97,17 +133,29 @@
       "title": {
         "en": "Descale due",
         "nl": "Ontkalken nodig",
-        "de": "Entkalkung fällig"
+        "de": "Entkalkung fällig",
+        "da": "Afkalkning påkrævet",
+        "fr": "Détartrage nécessaire",
+        "no": "Avkalking nødvendig",
+        "sv": "Avkalkning krävs"
       },
       "desc": {
         "en": "Percent towards descaling being due: higher means more due, drops back to 0% right after descaling runs.",
         "nl": "Percentage richting ontkalken: hoger betekent meer nodig, valt terug naar 0% direct na het ontkalken.",
-        "de": "Fortschritt bis zur nächsten Entkalkung in Prozent: Je höher der Wert, desto dringender. Fällt direkt nach der Entkalkung auf 0 % zurück."
+        "de": "Fortschritt bis zur nächsten Entkalkung in Prozent: Je höher der Wert, desto dringender. Fällt direkt nach der Entkalkung auf 0 % zurück.",
+        "da": "Procent frem mod næste afkalkning: Jo højere værdien er, desto mere haster det. Falder tilbage til 0 % lige efter afkalkningen.",
+        "fr": "Avancement vers le prochain détartrage, en pour cent : plus la valeur est élevée, plus le détartrage est urgent. Revient à 0 % juste après le détartrage.",
+        "no": "Hvor nær neste avkalking er, i prosent: jo høyere verdi, desto mer haster det. Går tilbake til 0 % rett etter avkalkingen.",
+        "sv": "Hur nära nästa avkalkning är, i procent: ju högre värde, desto mer brådskande. Sjunker till 0 % direkt efter avkalkningen."
       },
       "units": {
         "en": "%",
         "nl": "%",
-        "de": "%"
+        "de": "%",
+        "da": "%",
+        "fr": "%",
+        "no": "%",
+        "sv": "%"
       },
       "min": 0,
       "max": 100,
@@ -123,12 +171,20 @@
       "title": {
         "en": "Beans",
         "nl": "Bonen",
-        "de": "Bohnen"
+        "de": "Bohnen",
+        "da": "Bønner",
+        "fr": "Grains",
+        "no": "Bønner",
+        "sv": "Bönor"
       },
       "desc": {
         "en": "On when the bean hopper is empty and needs refilling.",
         "nl": "Actief wanneer het bonenreservoir leeg is en bijgevuld moet worden.",
-        "de": "Aktiv, wenn der Bohnenbehälter leer ist und aufgefüllt werden muss."
+        "de": "Aktiv, wenn der Bohnenbehälter leer ist und aufgefüllt werden muss.",
+        "da": "Aktiv, når bønnebeholderen er tom og skal fyldes op.",
+        "fr": "Cette alarme s’active lorsque le récipient à grains est vide et doit être rempli.",
+        "no": "Aktiv når bønnebeholderen er tom og må fylles på.",
+        "sv": "Aktiveras när bönbehållaren är tom och behöver fyllas på."
       },
       "getable": true,
       "setable": false,
@@ -140,12 +196,20 @@
       "title": {
         "en": "Tray full",
         "nl": "Lekbak vol",
-        "de": "Restwasserschale voll"
+        "de": "Restwasserschale voll",
+        "da": "Drypbakke fuld",
+        "fr": "Bac d’égouttage plein",
+        "no": "Restvannsskål full",
+        "sv": "Droppbrickan full"
       },
       "desc": {
         "en": "On when the drip tray or grounds container is full and needs emptying.",
         "nl": "Actief wanneer de lekbak of de koffiedikbak vol is en geleegd moet worden.",
-        "de": "Aktiv, wenn die Restwasserschale oder der Kaffeesatzbehälter voll ist und geleert werden muss."
+        "de": "Aktiv, wenn die Restwasserschale oder der Kaffeesatzbehälter voll ist und geleert werden muss.",
+        "da": "Aktiv, når drypbakken eller kaffegrumsbeholderen er fuld og skal tømmes.",
+        "fr": "Cette alarme s’active lorsque le bac d’égouttage ou le récipient à marc de café est plein et doit être vidé.",
+        "no": "Aktiv når restvannsskålen eller kaffegrutbeholderen er full og må tømmes.",
+        "sv": "Aktiveras när droppbrickan eller kaffesumpbehållaren är full och behöver tömmas."
       },
       "getable": true,
       "setable": false,
@@ -157,12 +221,20 @@
       "title": {
         "en": "Tray removed",
         "nl": "Lekbak verwijderd",
-        "de": "Restwasserschale fehlt"
+        "de": "Restwasserschale fehlt",
+        "da": "Drypbakke mangler",
+        "fr": "Bac d’égouttage absent",
+        "no": "Restvannsskål fjernet",
+        "sv": "Droppbrickan saknas"
       },
       "desc": {
         "en": "On when the drip tray isn't inserted at all -- distinct from alarm_tray (full, still present). The machine won't operate until it's back in.",
         "nl": "Actief wanneer de lekbak helemaal niet geplaatst is -- anders dan alarm_tray (vol, wel aanwezig). De machine werkt niet totdat de lekbak terug is geplaatst.",
-        "de": "Aktiv, wenn die Restwasserschale gar nicht eingesetzt ist. Das ist etwas anderes als „Restwasserschale voll“ (voll, aber vorhanden). Das Gerät arbeitet erst wieder, wenn sie eingesetzt ist."
+        "de": "Aktiv, wenn die Restwasserschale gar nicht eingesetzt ist. Das ist etwas anderes als „Restwasserschale voll“ (voll, aber vorhanden). Das Gerät arbeitet erst wieder, wenn sie eingesetzt ist.",
+        "da": "Aktiv, når drypbakken slet ikke er sat i. Det er noget andet end »Drypbakke fuld« (fuld, men på plads). Maskinen virker først igen, når drypbakken er sat i igen.",
+        "fr": "Cette alarme s’active lorsque le bac d’égouttage est absent. À ne pas confondre avec « Bac d’égouttage plein » (plein, mais présent). La machine ne fonctionne pas tant que le bac n’est pas remis en place.",
+        "no": "Aktiv når restvannsskålen ikke er satt inn i det hele tatt. Dette er noe annet enn «Restvannsskål full» (full, men på plass). Maskinen fungerer ikke før skålen er satt inn igjen.",
+        "sv": "Aktiveras när droppbrickan inte finns på plats alls. Det är inte samma sak som ”Droppbrickan full” (full men på plats). Maskinen fungerar inte förrän droppbrickan sitter på plats igen."
       },
       "getable": true,
       "setable": false,
@@ -174,12 +246,20 @@
       "title": {
         "en": "Outlet missing",
         "nl": "Uitloop ontbreekt",
-        "de": "Auslauf fehlt"
+        "de": "Auslauf fehlt",
+        "da": "Udløb mangler",
+        "fr": "Écoulement absent",
+        "no": "Utløp mangler",
+        "sv": "Utloppet saknas"
       },
       "desc": {
         "en": "On when the removable coffee-dispensing spout isn't attached. Not present on every bundled profile (about 97% coverage).",
         "nl": "Actief wanneer de afneembare koffie-uitloop niet is bevestigd. Niet op elk gebundeld profiel aanwezig (circa 97% dekking).",
-        "de": "Aktiv, wenn der abnehmbare Kaffeeauslauf nicht angebracht ist. Nicht in jedem mitgelieferten Profil vorhanden (etwa 97 % Abdeckung)."
+        "de": "Aktiv, wenn der abnehmbare Kaffeeauslauf nicht angebracht ist. Nicht in jedem mitgelieferten Profil vorhanden (etwa 97 % Abdeckung).",
+        "da": "Aktiv, når det aftagelige kaffeudløb ikke er sat på. Findes ikke i alle medfølgende profiler (ca. 97 % dækning).",
+        "fr": "Cette alarme s’active lorsque l’écoulement de café amovible n’est pas en place. Ne figure pas dans tous les profils fournis (environ 97 % de couverture).",
+        "no": "Aktiv når det avtakbare kaffeutløpet ikke er satt på. Finnes ikke i alle medfølgende profiler (omtrent 97 % dekning).",
+        "sv": "Aktiveras när det avtagbara kaffeutloppet inte är påsatt. Finns inte i alla medföljande profiler (cirka 97 % täckning)."
       },
       "getable": true,
       "setable": false,
@@ -191,12 +271,20 @@
       "title": {
         "en": "Rear cover missing",
         "nl": "Achterklep ontbreekt",
-        "de": "Rückwand fehlt"
+        "de": "Rückwand fehlt",
+        "da": "Bagplade mangler",
+        "fr": "Cache arrière absent",
+        "no": "Bakdeksel mangler",
+        "sv": "Bakre luckan saknas"
       },
       "desc": {
         "en": "On when the removable rear access panel isn't attached. Not present on every bundled profile (about 96% coverage).",
         "nl": "Actief wanneer de afneembare achterklep niet is bevestigd. Niet op elk gebundeld profiel aanwezig (circa 96% dekking).",
-        "de": "Aktiv, wenn die abnehmbare Rückwand nicht angebracht ist. Nicht in jedem mitgelieferten Profil vorhanden (etwa 96 % Abdeckung)."
+        "de": "Aktiv, wenn die abnehmbare Rückwand nicht angebracht ist. Nicht in jedem mitgelieferten Profil vorhanden (etwa 96 % Abdeckung).",
+        "da": "Aktiv, når den aftagelige bagplade ikke er sat på. Findes ikke i alle medfølgende profiler (ca. 96 % dækning).",
+        "fr": "Cette alarme s’active lorsque le cache arrière amovible n’est pas en place. Ne figure pas dans tous les profils fournis (environ 96 % de couverture).",
+        "no": "Aktiv når det avtakbare bakdekselet ikke er satt på. Finnes ikke i alle medfølgende profiler (omtrent 96 % dekning).",
+        "sv": "Aktiveras när den avtagbara bakre luckan inte är påsatt. Finns inte i alla medföljande profiler (cirka 96 % täckning)."
       },
       "getable": true,
       "setable": false,
@@ -208,12 +296,20 @@
       "title": {
         "en": "Brew coffee",
         "nl": "Zet koffie",
-        "de": "Kaffee zubereiten"
+        "de": "Kaffee zubereiten",
+        "da": "Tilbered kaffe",
+        "fr": "Préparer un café",
+        "no": "Tilbered kaffe",
+        "sv": "Tillred kaffe"
       },
       "desc": {
         "en": "Starts brewing a regular coffee immediately. No remote abort once started -- make sure a cup is in place.",
         "nl": "Start direct het zetten van een gewone koffie. Geen externe stop mogelijk zodra gestart -- zorg dat er een kopje onder staat.",
-        "de": "Startet sofort die Zubereitung eines normalen Kaffees. Nach dem Start ist kein Abbruch aus der Ferne möglich: Achte darauf, dass eine Tasse daruntersteht."
+        "de": "Startet sofort die Zubereitung eines normalen Kaffees. Nach dem Start ist kein Abbruch aus der Ferne möglich: Achte darauf, dass eine Tasse daruntersteht.",
+        "da": "Starter straks tilberedningen af en almindelig kaffe. Når tilberedningen er startet, kan den ikke afbrydes på afstand, så sørg for, at der står en kop under udløbet.",
+        "fr": "Lance immédiatement la préparation d’un café normal. Une fois lancée, la préparation ne peut pas être interrompue à distance : assurez-vous qu’une tasse est placée sous l’écoulement.",
+        "no": "Starter tilberedning av en vanlig kaffe med en gang. Etter start kan den ikke stoppes på avstand: sørg for at det står en kopp under utløpet.",
+        "sv": "Startar direkt tillredningen av en vanlig kopp kaffe. När den har startat kan den inte avbrytas på distans: se till att en kopp står på plats."
       },
       "getable": false,
       "setable": true,
@@ -225,12 +321,20 @@
       "title": {
         "en": "Brew espresso",
         "nl": "Zet espresso",
-        "de": "Espresso zubereiten"
+        "de": "Espresso zubereiten",
+        "da": "Tilbered espresso",
+        "fr": "Préparer un espresso",
+        "no": "Tilbered espresso",
+        "sv": "Tillred espresso"
       },
       "desc": {
         "en": "Starts brewing an espresso immediately. No remote abort once started -- make sure a cup is in place.",
         "nl": "Start direct het zetten van een espresso. Geen externe stop mogelijk zodra gestart -- zorg dat er een kopje onder staat.",
-        "de": "Startet sofort die Zubereitung eines Espressos. Nach dem Start ist kein Abbruch aus der Ferne möglich: Achte darauf, dass eine Tasse daruntersteht."
+        "de": "Startet sofort die Zubereitung eines Espressos. Nach dem Start ist kein Abbruch aus der Ferne möglich: Achte darauf, dass eine Tasse daruntersteht.",
+        "da": "Starter straks tilberedningen af en espresso. Når tilberedningen er startet, kan den ikke afbrydes på afstand, så sørg for, at der står en kop under udløbet.",
+        "fr": "Lance immédiatement la préparation d’un espresso. Une fois lancée, la préparation ne peut pas être interrompue à distance : assurez-vous qu’une tasse est placée sous l’écoulement.",
+        "no": "Starter tilberedning av en espresso med en gang. Etter start kan den ikke stoppes på avstand: sørg for at det står en kopp under utløpet.",
+        "sv": "Startar direkt tillredningen av en espresso. När den har startat kan den inte avbrytas på distans: se till att en kopp står på plats."
       },
       "getable": false,
       "setable": true,
@@ -242,12 +346,20 @@
       "title": {
         "en": "Brew hot water",
         "nl": "Zet warm water",
-        "de": "Heißwasser zubereiten"
+        "de": "Heißwasser zubereiten",
+        "da": "Tilbered varmt vand",
+        "fr": "Préparer de l’eau chaude",
+        "no": "Tilbered varmtvann",
+        "sv": "Tillred varmvatten"
       },
       "desc": {
         "en": "Starts dispensing hot water immediately. No remote abort once started -- make sure a cup is in place. Only shown on devices whose machine actually has a hot water product (most, not all).",
         "nl": "Start direct het afgeven van warm water. Geen externe stop mogelijk zodra gestart -- zorg dat er een kopje onder staat. Wordt alleen getoond op apparaten waarvan de machine daadwerkelijk warm water heeft (de meeste, niet alle).",
-        "de": "Startet sofort die Ausgabe von Heißwasser. Nach dem Start ist kein Abbruch aus der Ferne möglich: Achte darauf, dass eine Tasse daruntersteht. Wird nur bei Geräten angezeigt, die tatsächlich ein Heißwasser-Produkt haben (bei den meisten, nicht bei allen)."
+        "de": "Startet sofort die Ausgabe von Heißwasser. Nach dem Start ist kein Abbruch aus der Ferne möglich: Achte darauf, dass eine Tasse daruntersteht. Wird nur bei Geräten angezeigt, die tatsächlich ein Heißwasser-Produkt haben (bei den meisten, nicht bei allen).",
+        "da": "Starter straks tilberedningen af varmt vand. Når tilberedningen er startet, kan den ikke afbrydes på afstand, så sørg for, at der står en kop under udløbet. Vises kun på enheder, hvor maskinen faktisk har produktet »Varmt vand« (de fleste, ikke alle).",
+        "fr": "Lance immédiatement la préparation d’eau chaude. Une fois lancée, la préparation ne peut pas être interrompue à distance : assurez-vous qu’une tasse est placée sous l’écoulement. Affiché uniquement sur les appareils dont la machine dispose vraiment d’un produit eau chaude (la plupart, mais pas tous).",
+        "no": "Starter tilberedning av varmtvann med en gang. Etter start kan den ikke stoppes på avstand: sørg for at det står en kopp under utløpet. Vises bare på enheter der maskinen faktisk har varmtvann som produkt (de fleste, ikke alle).",
+        "sv": "Startar direkt tillredningen av varmvatten. När den har startat kan den inte avbrytas på distans: se till att en kopp står på plats. Visas bara för enheter vars maskin faktiskt har varmvatten (de flesta, men inte alla)."
       },
       "getable": false,
       "setable": true,
@@ -259,12 +371,20 @@
       "title": {
         "en": "Brew 2x espresso",
         "nl": "Zet 2x espresso",
-        "de": "2x Espresso zubereiten"
+        "de": "2x Espresso zubereiten",
+        "da": "Tilbered 2x espresso",
+        "fr": "Préparer deux espressi",
+        "no": "Tilbered 2x espresso",
+        "sv": "Tillred 2x espresso"
       },
       "desc": {
         "en": "Starts the machine's own 2-cup espresso product (called 2 Espressi or 2x Espresso, depending on the model). The amount comes from \"2x Espresso (ml)\" (0 = the default from the machine data) and the strength stays the default from the machine data; the Coffee (ml), Espresso (ml) and strength settings do not apply. No remote abort once started: make sure cups are in place. Only shown on machines that have this product.",
         "nl": "Start het eigen 2-kops espressoproduct van de machine (heet 2 Espressi of 2x Espresso, afhankelijk van het model). De hoeveelheid komt uit \"2x espresso (ml)\" (0 = de standaard uit de machinegegevens) en de sterkte blijft de standaard uit de machinegegevens; de instellingen Koffie (ml), Espresso (ml) en de sterkte-instellingen gelden hier niet. Geen externe stop mogelijk zodra gestart: zorg dat er kopjes klaarstaan. Wordt alleen getoond op machines die dit product hebben.",
-        "de": "Startet das eigene 2-Tassen-Espresso-Produkt der Kaffeemaschine (je nach Modell 2 Espressi oder 2x Espresso genannt). Die Menge kommt aus „2x Espresso (ml)“ (0 = der Standard aus den Gerätedaten), die Stärke bleibt der Standard aus den Gerätedaten; die Einstellungen „Kaffee (ml)“, „Espresso (ml)“, „Kaffeestärke (Stufe)“ und „Espressostärke (Stufe)“ gelten hier nicht. Nach dem Start ist kein Abbruch aus der Ferne möglich: Achte darauf, dass Tassen bereitstehen. Wird nur bei Geräten angezeigt, die dieses Produkt haben."
+        "de": "Startet das eigene 2-Tassen-Espresso-Produkt der Kaffeemaschine (je nach Modell 2 Espressi oder 2x Espresso genannt). Die Menge kommt aus „2x Espresso (ml)“ (0 = der Standard aus den Gerätedaten), die Stärke bleibt der Standard aus den Gerätedaten; die Einstellungen „Kaffee (ml)“, „Espresso (ml)“, „Kaffeestärke (Stufe)“ und „Espressostärke (Stufe)“ gelten hier nicht. Nach dem Start ist kein Abbruch aus der Ferne möglich: Achte darauf, dass Tassen bereitstehen. Wird nur bei Geräten angezeigt, die dieses Produkt haben.",
+        "da": "Starter maskinens eget espressoprodukt til 2 kopper (hedder 2 Espressi eller 2x Espresso afhængigt af modellen). Mængden kommer fra »2x espresso (ml)« (0 = standardværdien i maskinens data), og styrken forbliver standardværdien i maskinens data; indstillingerne »Kaffe (ml)«, »Espresso (ml)«, »Kaffestyrke (trin)« og »Espressostyrke (trin)« gælder ikke her. Når tilberedningen er startet, kan den ikke afbrydes på afstand, så sørg for, at der står kopper klar. Vises kun på maskiner, der har dette produkt.",
+        "fr": "Lance le produit deux espressi de la machine (appelé 2 Espressi ou 2x Espresso selon le modèle). La quantité est celle du paramètre « Deux espressi (ml) » (0 = la valeur par défaut des données de la machine) et l’intensité reste celle définie par défaut dans les données de la machine ; les paramètres « Café (ml) », « Espresso (ml) », « Intensité du café (niveau) » et « Intensité de l’espresso (niveau) » ne s’appliquent pas ici. Une fois lancée, la préparation ne peut pas être interrompue à distance : assurez-vous que des tasses sont en place. Affiché uniquement sur les machines qui disposent de ce produit.",
+        "no": "Starter maskinens eget produkt med espresso i 2 kopper (kalt 2 Espressi eller 2x Espresso, avhengig av modellen). Mengden hentes fra «2x espresso (ml)» (0 = standarden fra maskindataene), og styrken forblir standarden fra maskindataene; innstillingene «Kaffe (ml)», «Espresso (ml)», «Kaffestyrke (nivå)» og «Espressostyrke (nivå)» gjelder ikke her. Etter start kan tilberedningen ikke stoppes på avstand: sørg for at det står kopper under utløpet. Vises bare på maskiner som har dette produktet.",
+        "sv": "Startar maskinens egen espressoprodukt för 2 koppar (heter 2 Espressi eller 2x Espresso beroende på modell). Mängden kommer från ”2x espresso (ml)” (0 = standardvärdet från maskinens data) och styrkan är alltid standardvärdet från maskinens data; inställningarna ”Kaffe (ml)”, ”Espresso (ml)”, ”Kaffestyrka (nivå)” och ”Espressostyrka (nivå)” gäller inte här. När den har startat kan den inte avbrytas på distans: se till att koppar står på plats. Visas bara på maskiner som har den här produkten."
       },
       "getable": false,
       "setable": true,
@@ -276,12 +396,20 @@
       "title": {
         "en": "Brew 2x coffee",
         "nl": "Zet 2x koffie",
-        "de": "2x Kaffee zubereiten"
+        "de": "2x Kaffee zubereiten",
+        "da": "Tilbered 2x kaffe",
+        "fr": "Préparer deux cafés",
+        "no": "Tilbered 2x kaffe",
+        "sv": "Tillred 2x kaffe"
       },
       "desc": {
         "en": "Starts the machine's own 2-cup coffee product (called 2 Coffee or 2x Coffee, depending on the model). The amount comes from \"2x Coffee (ml)\" (0 = the default from the machine data) and the strength stays the default from the machine data; the Coffee (ml), Espresso (ml) and strength settings do not apply. No remote abort once started: make sure cups are in place. Only shown on machines that have this product.",
         "nl": "Start het eigen 2-kops koffieproduct van de machine (heet 2 Coffee of 2x Coffee, afhankelijk van het model). De hoeveelheid komt uit \"2x koffie (ml)\" (0 = de standaard uit de machinegegevens) en de sterkte blijft de standaard uit de machinegegevens; de instellingen Koffie (ml), Espresso (ml) en de sterkte-instellingen gelden hier niet. Geen externe stop mogelijk zodra gestart: zorg dat er kopjes klaarstaan. Wordt alleen getoond op machines die dit product hebben.",
-        "de": "Startet das eigene 2-Tassen-Kaffee-Produkt der Kaffeemaschine (je nach Modell 2 Coffee oder 2x Coffee genannt). Die Menge kommt aus „2x Kaffee (ml)“ (0 = der Standard aus den Gerätedaten), die Stärke bleibt der Standard aus den Gerätedaten; die Einstellungen „Kaffee (ml)“, „Espresso (ml)“, „Kaffeestärke (Stufe)“ und „Espressostärke (Stufe)“ gelten hier nicht. Nach dem Start ist kein Abbruch aus der Ferne möglich: Achte darauf, dass Tassen bereitstehen. Wird nur bei Geräten angezeigt, die dieses Produkt haben."
+        "de": "Startet das eigene 2-Tassen-Kaffee-Produkt der Kaffeemaschine (je nach Modell 2 Coffee oder 2x Coffee genannt). Die Menge kommt aus „2x Kaffee (ml)“ (0 = der Standard aus den Gerätedaten), die Stärke bleibt der Standard aus den Gerätedaten; die Einstellungen „Kaffee (ml)“, „Espresso (ml)“, „Kaffeestärke (Stufe)“ und „Espressostärke (Stufe)“ gelten hier nicht. Nach dem Start ist kein Abbruch aus der Ferne möglich: Achte darauf, dass Tassen bereitstehen. Wird nur bei Geräten angezeigt, die dieses Produkt haben.",
+        "da": "Starter maskinens eget kaffeprodukt til 2 kopper (hedder 2 Coffee eller 2x Coffee afhængigt af modellen). Mængden kommer fra »2x kaffe (ml)« (0 = standardværdien i maskinens data), og styrken forbliver standardværdien i maskinens data; indstillingerne »Kaffe (ml)«, »Espresso (ml)«, »Kaffestyrke (trin)« og »Espressostyrke (trin)« gælder ikke her. Når tilberedningen er startet, kan den ikke afbrydes på afstand, så sørg for, at der står kopper klar. Vises kun på maskiner, der har dette produkt.",
+        "fr": "Lance le produit deux cafés de la machine (appelé 2 Coffee ou 2x Coffee selon le modèle). La quantité est celle du paramètre « Deux cafés (ml) » (0 = la valeur par défaut des données de la machine) et l’intensité reste celle définie par défaut dans les données de la machine ; les paramètres « Café (ml) », « Espresso (ml) », « Intensité du café (niveau) » et « Intensité de l’espresso (niveau) » ne s’appliquent pas ici. Une fois lancée, la préparation ne peut pas être interrompue à distance : assurez-vous que des tasses sont en place. Affiché uniquement sur les machines qui disposent de ce produit.",
+        "no": "Starter maskinens eget produkt med kaffe i 2 kopper (kalt 2 Coffee eller 2x Coffee, avhengig av modellen). Mengden hentes fra «2x kaffe (ml)» (0 = standarden fra maskindataene), og styrken forblir standarden fra maskindataene; innstillingene «Kaffe (ml)», «Espresso (ml)», «Kaffestyrke (nivå)» og «Espressostyrke (nivå)» gjelder ikke her. Etter start kan tilberedningen ikke stoppes på avstand: sørg for at det står kopper under utløpet. Vises bare på maskiner som har dette produktet.",
+        "sv": "Startar maskinens egen kaffeprodukt för 2 koppar (heter 2 Coffee eller 2x Coffee beroende på modell). Mängden kommer från ”2x kaffe (ml)” (0 = standardvärdet från maskinens data) och styrkan är alltid standardvärdet från maskinens data; inställningarna ”Kaffe (ml)”, ”Espresso (ml)”, ”Kaffestyrka (nivå)” och ”Espressostyrka (nivå)” gäller inte här. När den har startat kan den inte avbrytas på distans: se till att koppar står på plats. Visas bara på maskiner som har den här produkten."
       },
       "getable": false,
       "setable": true,
@@ -295,7 +423,11 @@
       "name": {
         "en": "Jura Coffee Machine",
         "nl": "Jura Koffiemachine",
-        "de": "Jura-Kaffeemaschine"
+        "de": "Jura-Kaffeemaschine",
+        "da": "Jura-kaffemaskine",
+        "fr": "Machine à café Jura",
+        "no": "Jura-kaffemaskin",
+        "sv": "Jura-kaffemaskin"
       },
       "class": "other",
       "capabilities": [
@@ -331,7 +463,11 @@
           "label": {
             "en": "Connection",
             "nl": "Verbinding",
-            "de": "Verbindung"
+            "de": "Verbindung",
+            "da": "Forbindelse",
+            "fr": "Connexion",
+            "no": "Tilkobling",
+            "sv": "Anslutning"
           },
           "children": [
             {
@@ -340,12 +476,20 @@
               "label": {
                 "en": "Machine IP address",
                 "nl": "IP-adres machine",
-                "de": "IP-Adresse des Geräts"
+                "de": "IP-Adresse des Geräts",
+                "da": "Maskinens IP-adresse",
+                "fr": "Adresse IP de la machine",
+                "no": "Maskinens IP-adresse",
+                "sv": "Maskinens IP-adress"
               },
               "hint": {
                 "en": "Set automatically at pairing. Change if your router gave the machine a new IP.",
                 "nl": "Wordt automatisch gezet bij het koppelen. Aanpassen als de router een nieuw IP gaf.",
-                "de": "Wird beim Hinzufügen automatisch gesetzt. Ändere sie, wenn dein Router dem Gerät eine neue IP-Adresse zugewiesen hat."
+                "de": "Wird beim Hinzufügen automatisch gesetzt. Ändere sie, wenn dein Router dem Gerät eine neue IP-Adresse zugewiesen hat.",
+                "da": "Indstilles automatisk, når enheden tilføjes. Ret den, hvis din router har givet maskinen en ny IP-adresse.",
+                "fr": "Réglée automatiquement lors de l’ajout de l’appareil. Modifiez-la si votre routeur a attribué une nouvelle adresse IP à la machine.",
+                "no": "Settes automatisk ved sammenkobling. Endre den hvis ruteren din har gitt maskinen en ny IP-adresse.",
+                "sv": "Ställs in automatiskt när enheten läggs till. Ändra den om din router har gett maskinen en ny IP-adress."
               },
               "value": ""
             },
@@ -355,12 +499,20 @@
               "label": {
                 "en": "Machine profile",
                 "nl": "Machineprofiel",
-                "de": "Geräteprofil"
+                "de": "Geräteprofil",
+                "da": "Maskinprofil",
+                "fr": "Profil de la machine",
+                "no": "Maskinprofil",
+                "sv": "Maskinprofil"
               },
               "hint": {
                 "en": "Auto-detected at pairing when possible. Only change this if brewing/product names look wrong. The EF code in each option matches what the machine itself reports (hwId/data plate).",
                 "nl": "Waar mogelijk automatisch gedetecteerd bij het koppelen. Alleen aanpassen als zetten/productnamen niet kloppen. De EF-code in elke optie komt overeen met wat de machine zelf rapporteert (hwId/typeplaatje).",
-                "de": "Wird beim Hinzufügen nach Möglichkeit automatisch erkannt. Ändere es nur, wenn die Zubereitung oder die Produktnamen nicht stimmen. Der EF-Code in jeder Option entspricht dem, was das Gerät selbst meldet (hwId/Typenschild)."
+                "de": "Wird beim Hinzufügen nach Möglichkeit automatisch erkannt. Ändere es nur, wenn die Zubereitung oder die Produktnamen nicht stimmen. Der EF-Code in jeder Option entspricht dem, was das Gerät selbst meldet (hwId/Typenschild).",
+                "da": "Genkendes om muligt automatisk, når enheden tilføjes. Ret den kun, hvis tilberedningen eller produktnavnene ikke stemmer. EF-koden i hver mulighed svarer til det, maskinen selv melder (hwId/typeskilt).",
+                "fr": "Détecté automatiquement lors de l’ajout de l’appareil, si possible. Ne le modifiez que si la préparation ou les noms des produits semblent incorrects. Le code EF de chaque option correspond à ce que la machine indique elle-même (hwId/plaque signalétique).",
+                "no": "Gjenkjennes automatisk ved sammenkobling når det er mulig. Endre den bare hvis tilberedningen eller produktnavnene ikke stemmer. EF-koden i hvert valg tilsvarer det maskinen selv rapporterer (hwId/typeskilt).",
+                "sv": "Identifieras automatiskt när enheten läggs till, om det går. Ändra den bara om tillredningen eller produktnamnen inte stämmer. EF-koden i varje alternativ motsvarar det som maskinen själv rapporterar (hwId/typskylt)."
               },
               "value": "EF538",
               "values": [
@@ -369,7 +521,11 @@
                   "label": {
                     "en": "C3 (EA) (EF1089)",
                     "nl": "C3 (EA) (EF1089)",
-                    "de": "C3 (EA) (EF1089)"
+                    "de": "C3 (EA) (EF1089)",
+                    "da": "C3 (EA) (EF1089)",
+                    "fr": "C3 (EA) (EF1089)",
+                    "no": "C3 (EA) (EF1089)",
+                    "sv": "C3 (EA) (EF1089)"
                   }
                 },
                 {
@@ -377,7 +533,11 @@
                   "label": {
                     "en": "C8 (EA) (EF1090), experimental, untested",
                     "nl": "C8 (EA) (EF1090), experimenteel, ongetest",
-                    "de": "C8 (EA) (EF1090), experimentell, ungetestet"
+                    "de": "C8 (EA) (EF1090), experimentell, ungetestet",
+                    "da": "C8 (EA) (EF1090), eksperimentel, ikke testet",
+                    "fr": "C8 (EA) (EF1090), expérimental, non testé",
+                    "no": "C8 (EA) (EF1090), eksperimentell, ikke testet",
+                    "sv": "C8 (EA) (EF1090), experimentell, otestad"
                   }
                 },
                 {
@@ -385,7 +545,11 @@
                   "label": {
                     "en": "C9 (EA) (EF1184), experimental, untested",
                     "nl": "C9 (EA) (EF1184), experimenteel, ongetest",
-                    "de": "C9 (EA) (EF1184), experimentell, ungetestet"
+                    "de": "C9 (EA) (EF1184), experimentell, ungetestet",
+                    "da": "C9 (EA) (EF1184), eksperimentel, ikke testet",
+                    "fr": "C9 (EA) (EF1184), expérimental, non testé",
+                    "no": "C9 (EA) (EF1184), eksperimentell, ikke testet",
+                    "sv": "C9 (EA) (EF1184), experimentell, otestad"
                   }
                 },
                 {
@@ -393,7 +557,11 @@
                   "label": {
                     "en": "D4 (EF529), experimental, untested",
                     "nl": "D4 (EF529), experimenteel, ongetest",
-                    "de": "D4 (EF529), experimentell, ungetestet"
+                    "de": "D4 (EF529), experimentell, ungetestet",
+                    "da": "D4 (EF529), eksperimentel, ikke testet",
+                    "fr": "D4 (EF529), expérimental, non testé",
+                    "no": "D4 (EF529), eksperimentell, ikke testet",
+                    "sv": "D4 (EF529), experimentell, otestad"
                   }
                 },
                 {
@@ -401,7 +569,11 @@
                   "label": {
                     "en": "D6 (EF526), experimental, untested",
                     "nl": "D6 (EF526), experimenteel, ongetest",
-                    "de": "D6 (EF526), experimentell, ungetestet"
+                    "de": "D6 (EF526), experimentell, ungetestet",
+                    "da": "D6 (EF526), eksperimentel, ikke testet",
+                    "fr": "D6 (EF526), expérimental, non testé",
+                    "no": "D6 (EF526), eksperimentell, ikke testet",
+                    "sv": "D6 (EF526), experimentell, otestad"
                   }
                 },
                 {
@@ -409,7 +581,11 @@
                   "label": {
                     "en": "E10 (EA) (EF1119), experimental, untested",
                     "nl": "E10 (EA) (EF1119), experimenteel, ongetest",
-                    "de": "E10 (EA) (EF1119), experimentell, ungetestet"
+                    "de": "E10 (EA) (EF1119), experimentell, ungetestet",
+                    "da": "E10 (EA) (EF1119), eksperimentel, ikke testet",
+                    "fr": "E10 (EA) (EF1119), expérimental, non testé",
+                    "no": "E10 (EA) (EF1119), eksperimentell, ikke testet",
+                    "sv": "E10 (EA) (EF1119), experimentell, otestad"
                   }
                 },
                 {
@@ -417,7 +593,11 @@
                   "label": {
                     "en": "E4 (EA/SA/etc.) (EF1031), experimental, untested",
                     "nl": "E4 (EA/SA/etc.) (EF1031), experimenteel, ongetest",
-                    "de": "E4 (EA/SA/etc.) (EF1031), experimentell, ungetestet"
+                    "de": "E4 (EA/SA/etc.) (EF1031), experimentell, ungetestet",
+                    "da": "E4 (EA/SA/etc.) (EF1031), eksperimentel, ikke testet",
+                    "fr": "E4 (EA/SA/etc.) (EF1031), expérimental, non testé",
+                    "no": "E4 (EA/SA/etc.) (EF1031), eksperimentell, ikke testet",
+                    "sv": "E4 (EA/SA/etc.) (EF1031), experimentell, otestad"
                   }
                 },
                 {
@@ -425,7 +605,11 @@
                   "label": {
                     "en": "E6 (EB) (EF532V2), experimental, untested",
                     "nl": "E6 (EB) (EF532V2), experimenteel, ongetest",
-                    "de": "E6 (EB) (EF532V2), experimentell, ungetestet"
+                    "de": "E6 (EB) (EF532V2), experimentell, ungetestet",
+                    "da": "E6 (EB) (EF532V2), eksperimentel, ikke testet",
+                    "fr": "E6 (EB) (EF532V2), expérimental, non testé",
+                    "no": "E6 (EB) (EF532V2), eksperimentell, ikke testet",
+                    "sv": "E6 (EB) (EF532V2), experimentell, otestad"
                   }
                 },
                 {
@@ -433,7 +617,11 @@
                   "label": {
                     "en": "E6 (EC) (EF1030), experimental, untested",
                     "nl": "E6 (EC) (EF1030), experimenteel, ongetest",
-                    "de": "E6 (EC) (EF1030), experimentell, ungetestet"
+                    "de": "E6 (EC) (EF1030), experimentell, ungetestet",
+                    "da": "E6 (EC) (EF1030), eksperimentel, ikke testet",
+                    "fr": "E6 (EC) (EF1030), expérimental, non testé",
+                    "no": "E6 (EC) (EF1030), eksperimentell, ikke testet",
+                    "sv": "E6 (EC) (EF1030), experimentell, otestad"
                   }
                 },
                 {
@@ -441,7 +629,11 @@
                   "label": {
                     "en": "E6 (EF532), experimental, untested",
                     "nl": "E6 (EF532), experimenteel, ongetest",
-                    "de": "E6 (EF532), experimentell, ungetestet"
+                    "de": "E6 (EF532), experimentell, ungetestet",
+                    "da": "E6 (EF532), eksperimentel, ikke testet",
+                    "fr": "E6 (EF532), expérimental, non testé",
+                    "no": "E6 (EF532), eksperimentell, ikke testet",
+                    "sv": "E6 (EF532), experimentell, otestad"
                   }
                 },
                 {
@@ -449,7 +641,11 @@
                   "label": {
                     "en": "E6 (EF532coffeeonly), experimental, untested",
                     "nl": "E6 (EF532coffeeonly), experimenteel, ongetest",
-                    "de": "E6 (EF532coffeeonly), experimentell, ungetestet"
+                    "de": "E6 (EF532coffeeonly), experimentell, ungetestet",
+                    "da": "E6 (EF532coffeeonly), eksperimentel, ikke testet",
+                    "fr": "E6 (EF532coffeeonly), expérimental, non testé",
+                    "no": "E6 (EF532coffeeonly), eksperimentell, ikke testet",
+                    "sv": "E6 (EF532coffeeonly), experimentell, otestad"
                   }
                 },
                 {
@@ -457,7 +653,11 @@
                   "label": {
                     "en": "E6 (SD) (EF1121), experimental, untested",
                     "nl": "E6 (SD) (EF1121), experimenteel, ongetest",
-                    "de": "E6 (SD) (EF1121), experimentell, ungetestet"
+                    "de": "E6 (SD) (EF1121), experimentell, ungetestet",
+                    "da": "E6 (SD) (EF1121), eksperimentel, ikke testet",
+                    "fr": "E6 (SD) (EF1121), expérimental, non testé",
+                    "no": "E6 (SD) (EF1121), eksperimentell, ikke testet",
+                    "sv": "E6 (SD) (EF1121), experimentell, otestad"
                   }
                 },
                 {
@@ -465,7 +665,11 @@
                   "label": {
                     "en": "E8 (EA) (EF537), experimental, untested",
                     "nl": "E8 (EA) (EF537), experimenteel, ongetest",
-                    "de": "E8 (EA) (EF537), experimentell, ungetestet"
+                    "de": "E8 (EA) (EF537), experimentell, ungetestet",
+                    "da": "E8 (EA) (EF537), eksperimentel, ikke testet",
+                    "fr": "E8 (EA) (EF537), expérimental, non testé",
+                    "no": "E8 (EA) (EF537), eksperimentell, ikke testet",
+                    "sv": "E8 (EA) (EF537), experimentell, otestad"
                   }
                 },
                 {
@@ -473,7 +677,11 @@
                   "label": {
                     "en": "E8 (EB) (EF538)",
                     "nl": "E8 (EB) (EF538)",
-                    "de": "E8 (EB) (EF538)"
+                    "de": "E8 (EB) (EF538)",
+                    "da": "E8 (EB) (EF538)",
+                    "fr": "E8 (EB) (EF538)",
+                    "no": "E8 (EB) (EF538)",
+                    "sv": "E8 (EB) (EF538)"
                   }
                 },
                 {
@@ -481,7 +689,11 @@
                   "label": {
                     "en": "E8 (EC) (EF1092), experimental, untested",
                     "nl": "E8 (EC) (EF1092), experimenteel, ongetest",
-                    "de": "E8 (EC) (EF1092), experimentell, ungetestet"
+                    "de": "E8 (EC) (EF1092), experimentell, ungetestet",
+                    "da": "E8 (EC) (EF1092), eksperimentel, ikke testet",
+                    "fr": "E8 (EC) (EF1092), expérimental, non testé",
+                    "no": "E8 (EC) (EF1092), eksperimentell, ikke testet",
+                    "sv": "E8 (EC) (EF1092), experimentell, otestad"
                   }
                 },
                 {
@@ -489,7 +701,11 @@
                   "label": {
                     "en": "E8 (EF533), experimental, untested",
                     "nl": "E8 (EF533), experimenteel, ongetest",
-                    "de": "E8 (EF533), experimentell, ungetestet"
+                    "de": "E8 (EF533), experimentell, ungetestet",
+                    "da": "E8 (EF533), eksperimentel, ikke testet",
+                    "fr": "E8 (EF533), expérimental, non testé",
+                    "no": "E8 (EF533), eksperimentell, ikke testet",
+                    "sv": "E8 (EF533), experimentell, otestad"
                   }
                 },
                 {
@@ -497,7 +713,11 @@
                   "label": {
                     "en": "E8 (EF533V2), experimental, untested",
                     "nl": "E8 (EF533V2), experimenteel, ongetest",
-                    "de": "E8 (EF533V2), experimentell, ungetestet"
+                    "de": "E8 (EF533V2), experimentell, ungetestet",
+                    "da": "E8 (EF533V2), eksperimentel, ikke testet",
+                    "fr": "E8 (EF533V2), expérimental, non testé",
+                    "no": "E8 (EF533V2), eksperimentell, ikke testet",
+                    "sv": "E8 (EF533V2), experimentell, otestad"
                   }
                 },
                 {
@@ -505,7 +725,11 @@
                   "label": {
                     "en": "E8 (SD) (EF1120), experimental, untested",
                     "nl": "E8 (SD) (EF1120), experimenteel, ongetest",
-                    "de": "E8 (SD) (EF1120), experimentell, ungetestet"
+                    "de": "E8 (SD) (EF1120), experimentell, ungetestet",
+                    "da": "E8 (SD) (EF1120), eksperimentel, ikke testet",
+                    "fr": "E8 (SD) (EF1120), expérimental, non testé",
+                    "no": "E8 (SD) (EF1120), eksperimentell, ikke testet",
+                    "sv": "E8 (SD) (EF1120), experimentell, otestad"
                   }
                 },
                 {
@@ -513,7 +737,11 @@
                   "label": {
                     "en": "ENA 4 (EA) (EF1013)",
                     "nl": "ENA 4 (EA) (EF1013)",
-                    "de": "ENA 4 (EA) (EF1013)"
+                    "de": "ENA 4 (EA) (EF1013)",
+                    "da": "ENA 4 (EA) (EF1013)",
+                    "fr": "ENA 4 (EA) (EF1013)",
+                    "no": "ENA 4 (EA) (EF1013)",
+                    "sv": "ENA 4 (EA) (EF1013)"
                   }
                 },
                 {
@@ -521,7 +749,11 @@
                   "label": {
                     "en": "ENA 5 (EA) (EF1148), experimental, untested",
                     "nl": "ENA 5 (EA) (EF1148), experimenteel, ongetest",
-                    "de": "ENA 5 (EA) (EF1148), experimentell, ungetestet"
+                    "de": "ENA 5 (EA) (EF1148), experimentell, ungetestet",
+                    "da": "ENA 5 (EA) (EF1148), eksperimentel, ikke testet",
+                    "fr": "ENA 5 (EA) (EF1148), expérimental, non testé",
+                    "no": "ENA 5 (EA) (EF1148), eksperimentell, ikke testet",
+                    "sv": "ENA 5 (EA) (EF1148), experimentell, otestad"
                   }
                 },
                 {
@@ -529,7 +761,11 @@
                   "label": {
                     "en": "ENA 8 (EA) (EF1012), experimental, untested",
                     "nl": "ENA 8 (EA) (EF1012), experimenteel, ongetest",
-                    "de": "ENA 8 (EA) (EF1012), experimentell, ungetestet"
+                    "de": "ENA 8 (EA) (EF1012), experimentell, ungetestet",
+                    "da": "ENA 8 (EA) (EF1012), eksperimentel, ikke testet",
+                    "fr": "ENA 8 (EA) (EF1012), expérimental, non testé",
+                    "no": "ENA 8 (EA) (EF1012), eksperimentell, ikke testet",
+                    "sv": "ENA 8 (EA) (EF1012), experimentell, otestad"
                   }
                 },
                 {
@@ -537,7 +773,11 @@
                   "label": {
                     "en": "ENA 8 (EC) (EF1070), experimental, untested",
                     "nl": "ENA 8 (EC) (EF1070), experimenteel, ongetest",
-                    "de": "ENA 8 (EC) (EF1070), experimentell, ungetestet"
+                    "de": "ENA 8 (EC) (EF1070), experimentell, ungetestet",
+                    "da": "ENA 8 (EC) (EF1070), eksperimentel, ikke testet",
+                    "fr": "ENA 8 (EC) (EF1070), expérimental, non testé",
+                    "no": "ENA 8 (EC) (EF1070), eksperimentell, ikke testet",
+                    "sv": "ENA 8 (EC) (EF1070), experimentell, otestad"
                   }
                 },
                 {
@@ -545,7 +785,11 @@
                   "label": {
                     "en": "ENA 8 (EF555), experimental, untested",
                     "nl": "ENA 8 (EF555), experimenteel, ongetest",
-                    "de": "ENA 8 (EF555), experimentell, ungetestet"
+                    "de": "ENA 8 (EF555), experimentell, ungetestet",
+                    "da": "ENA 8 (EF555), eksperimentel, ikke testet",
+                    "fr": "ENA 8 (EF555), expérimental, non testé",
+                    "no": "ENA 8 (EF555), eksperimentell, ikke testet",
+                    "sv": "ENA 8 (EF555), experimentell, otestad"
                   }
                 },
                 {
@@ -553,7 +797,11 @@
                   "label": {
                     "en": "GIGA 10 (EA) (EF1065), experimental, untested",
                     "nl": "GIGA 10 (EA) (EF1065), experimenteel, ongetest",
-                    "de": "GIGA 10 (EA) (EF1065), experimentell, ungetestet"
+                    "de": "GIGA 10 (EA) (EF1065), experimentell, ungetestet",
+                    "da": "GIGA 10 (EA) (EF1065), eksperimentel, ikke testet",
+                    "fr": "GIGA 10 (EA) (EF1065), expérimental, non testé",
+                    "no": "GIGA 10 (EA) (EF1065), eksperimentell, ikke testet",
+                    "sv": "GIGA 10 (EA) (EF1065), experimentell, otestad"
                   }
                 },
                 {
@@ -561,7 +809,11 @@
                   "label": {
                     "en": "GIGA 5 (EF657), experimental, untested",
                     "nl": "GIGA 5 (EF657), experimenteel, ongetest",
-                    "de": "GIGA 5 (EF657), experimentell, ungetestet"
+                    "de": "GIGA 5 (EF657), experimentell, ungetestet",
+                    "da": "GIGA 5 (EF657), eksperimentel, ikke testet",
+                    "fr": "GIGA 5 (EF657), expérimental, non testé",
+                    "no": "GIGA 5 (EF657), eksperimentell, ikke testet",
+                    "sv": "GIGA 5 (EF657), experimentell, otestad"
                   }
                 },
                 {
@@ -569,7 +821,11 @@
                   "label": {
                     "en": "GIGA 6 (EF566), experimental, untested",
                     "nl": "GIGA 6 (EF566), experimenteel, ongetest",
-                    "de": "GIGA 6 (EF566), experimentell, ungetestet"
+                    "de": "GIGA 6 (EF566), experimentell, ungetestet",
+                    "da": "GIGA 6 (EF566), eksperimentel, ikke testet",
+                    "fr": "GIGA 6 (EF566), expérimental, non testé",
+                    "no": "GIGA 6 (EF566), eksperimentell, ikke testet",
+                    "sv": "GIGA 6 (EF566), experimentell, otestad"
                   }
                 },
                 {
@@ -577,7 +833,11 @@
                   "label": {
                     "en": "GIGA 6 (EF566UL), experimental, untested",
                     "nl": "GIGA 6 (EF566UL), experimenteel, ongetest",
-                    "de": "GIGA 6 (EF566UL), experimentell, ungetestet"
+                    "de": "GIGA 6 (EF566UL), experimentell, ungetestet",
+                    "da": "GIGA 6 (EF566UL), eksperimentel, ikke testet",
+                    "fr": "GIGA 6 (EF566UL), expérimental, non testé",
+                    "no": "GIGA 6 (EF566UL), eksperimentell, ikke testet",
+                    "sv": "GIGA 6 (EF566UL), experimentell, otestad"
                   }
                 },
                 {
@@ -585,7 +845,11 @@
                   "label": {
                     "en": "GIGA W10 (SA) (EF1097), experimental, untested",
                     "nl": "GIGA W10 (SA) (EF1097), experimenteel, ongetest",
-                    "de": "GIGA W10 (SA) (EF1097), experimentell, ungetestet"
+                    "de": "GIGA W10 (SA) (EF1097), experimentell, ungetestet",
+                    "da": "GIGA W10 (SA) (EF1097), eksperimentel, ikke testet",
+                    "fr": "GIGA W10 (SA) (EF1097), expérimental, non testé",
+                    "no": "GIGA W10 (SA) (EF1097), eksperimentell, ikke testet",
+                    "sv": "GIGA W10 (SA) (EF1097), experimentell, otestad"
                   }
                 },
                 {
@@ -593,7 +857,11 @@
                   "label": {
                     "en": "GIGA W3 Professional (EF722UL_W), experimental, untested",
                     "nl": "GIGA W3 Professional (EF722UL_W), experimenteel, ongetest",
-                    "de": "GIGA W3 Professional (EF722UL_W), experimentell, ungetestet"
+                    "de": "GIGA W3 Professional (EF722UL_W), experimentell, ungetestet",
+                    "da": "GIGA W3 Professional (EF722UL_W), eksperimentel, ikke testet",
+                    "fr": "GIGA W3 Professional (EF722UL_W), expérimental, non testé",
+                    "no": "GIGA W3 Professional (EF722UL_W), eksperimentell, ikke testet",
+                    "sv": "GIGA W3 Professional (EF722UL_W), experimentell, otestad"
                   }
                 },
                 {
@@ -601,7 +869,11 @@
                   "label": {
                     "en": "GIGA W3 Professional (EF722W), experimental, untested",
                     "nl": "GIGA W3 Professional (EF722W), experimenteel, ongetest",
-                    "de": "GIGA W3 Professional (EF722W), experimentell, ungetestet"
+                    "de": "GIGA W3 Professional (EF722W), experimentell, ungetestet",
+                    "da": "GIGA W3 Professional (EF722W), eksperimentel, ikke testet",
+                    "fr": "GIGA W3 Professional (EF722W), expérimental, non testé",
+                    "no": "GIGA W3 Professional (EF722W), eksperimentell, ikke testet",
+                    "sv": "GIGA W3 Professional (EF722W), experimentell, otestad"
                   }
                 },
                 {
@@ -609,7 +881,11 @@
                   "label": {
                     "en": "GIGA X3 (EF567), experimental, untested",
                     "nl": "GIGA X3 (EF567), experimenteel, ongetest",
-                    "de": "GIGA X3 (EF567), experimentell, ungetestet"
+                    "de": "GIGA X3 (EF567), experimentell, ungetestet",
+                    "da": "GIGA X3 (EF567), eksperimentel, ikke testet",
+                    "fr": "GIGA X3 (EF567), expérimental, non testé",
+                    "no": "GIGA X3 (EF567), eksperimentell, ikke testet",
+                    "sv": "GIGA X3 (EF567), experimentell, otestad"
                   }
                 },
                 {
@@ -617,7 +893,11 @@
                   "label": {
                     "en": "GIGA X3 Professional (EF722), experimental, untested",
                     "nl": "GIGA X3 Professional (EF722), experimenteel, ongetest",
-                    "de": "GIGA X3 Professional (EF722), experimentell, ungetestet"
+                    "de": "GIGA X3 Professional (EF722), experimentell, ungetestet",
+                    "da": "GIGA X3 Professional (EF722), eksperimentel, ikke testet",
+                    "fr": "GIGA X3 Professional (EF722), expérimental, non testé",
+                    "no": "GIGA X3 Professional (EF722), eksperimentell, ikke testet",
+                    "sv": "GIGA X3 Professional (EF722), experimentell, otestad"
                   }
                 },
                 {
@@ -625,7 +905,11 @@
                   "label": {
                     "en": "GIGA X3 Professional (EF722UL), experimental, untested",
                     "nl": "GIGA X3 Professional (EF722UL), experimenteel, ongetest",
-                    "de": "GIGA X3 Professional (EF722UL), experimentell, ungetestet"
+                    "de": "GIGA X3 Professional (EF722UL), experimentell, ungetestet",
+                    "da": "GIGA X3 Professional (EF722UL), eksperimentel, ikke testet",
+                    "fr": "GIGA X3 Professional (EF722UL), expérimental, non testé",
+                    "no": "GIGA X3 Professional (EF722UL), eksperimentell, ikke testet",
+                    "sv": "GIGA X3 Professional (EF722UL), experimentell, otestad"
                   }
                 },
                 {
@@ -633,7 +917,11 @@
                   "label": {
                     "en": "GIGA X3c (EF567_c), experimental, untested",
                     "nl": "GIGA X3c (EF567_c), experimenteel, ongetest",
-                    "de": "GIGA X3c (EF567_c), experimentell, ungetestet"
+                    "de": "GIGA X3c (EF567_c), experimentell, ungetestet",
+                    "da": "GIGA X3c (EF567_c), eksperimentel, ikke testet",
+                    "fr": "GIGA X3c (EF567_c), expérimental, non testé",
+                    "no": "GIGA X3c (EF567_c), eksperimentell, ikke testet",
+                    "sv": "GIGA X3c (EF567_c), experimentell, otestad"
                   }
                 },
                 {
@@ -641,7 +929,11 @@
                   "label": {
                     "en": "GIGA X3c Professional (EF722_c), experimental, untested",
                     "nl": "GIGA X3c Professional (EF722_c), experimenteel, ongetest",
-                    "de": "GIGA X3c Professional (EF722_c), experimentell, ungetestet"
+                    "de": "GIGA X3c Professional (EF722_c), experimentell, ungetestet",
+                    "da": "GIGA X3c Professional (EF722_c), eksperimentel, ikke testet",
+                    "fr": "GIGA X3c Professional (EF722_c), expérimental, non testé",
+                    "no": "GIGA X3c Professional (EF722_c), eksperimentell, ikke testet",
+                    "sv": "GIGA X3c Professional (EF722_c), experimentell, otestad"
                   }
                 },
                 {
@@ -649,7 +941,11 @@
                   "label": {
                     "en": "GIGA X7 Professional (EF659), experimental, untested",
                     "nl": "GIGA X7 Professional (EF659), experimenteel, ongetest",
-                    "de": "GIGA X7 Professional (EF659), experimentell, ungetestet"
+                    "de": "GIGA X7 Professional (EF659), experimentell, ungetestet",
+                    "da": "GIGA X7 Professional (EF659), eksperimentel, ikke testet",
+                    "fr": "GIGA X7 Professional (EF659), expérimental, non testé",
+                    "no": "GIGA X7 Professional (EF659), eksperimentell, ikke testet",
+                    "sv": "GIGA X7 Professional (EF659), experimentell, otestad"
                   }
                 },
                 {
@@ -657,7 +953,11 @@
                   "label": {
                     "en": "GIGA X7c Professional (EF659_c), experimental, untested",
                     "nl": "GIGA X7c Professional (EF659_c), experimenteel, ongetest",
-                    "de": "GIGA X7c Professional (EF659_c), experimentell, ungetestet"
+                    "de": "GIGA X7c Professional (EF659_c), experimentell, ungetestet",
+                    "da": "GIGA X7c Professional (EF659_c), eksperimentel, ikke testet",
+                    "fr": "GIGA X7c Professional (EF659_c), expérimental, non testé",
+                    "no": "GIGA X7c Professional (EF659_c), eksperimentell, ikke testet",
+                    "sv": "GIGA X7c Professional (EF659_c), experimentell, otestad"
                   }
                 },
                 {
@@ -665,7 +965,11 @@
                   "label": {
                     "en": "GIGA X8 (EF565), experimental, untested",
                     "nl": "GIGA X8 (EF565), experimenteel, ongetest",
-                    "de": "GIGA X8 (EF565), experimentell, ungetestet"
+                    "de": "GIGA X8 (EF565), experimentell, ungetestet",
+                    "da": "GIGA X8 (EF565), eksperimentel, ikke testet",
+                    "fr": "GIGA X8 (EF565), expérimental, non testé",
+                    "no": "GIGA X8 (EF565), eksperimentell, ikke testet",
+                    "sv": "GIGA X8 (EF565), experimentell, otestad"
                   }
                 },
                 {
@@ -673,7 +977,11 @@
                   "label": {
                     "en": "GIGA X8 (NAA) (EF565UL), experimental, untested",
                     "nl": "GIGA X8 (NAA) (EF565UL), experimenteel, ongetest",
-                    "de": "GIGA X8 (NAA) (EF565UL), experimentell, ungetestet"
+                    "de": "GIGA X8 (NAA) (EF565UL), experimentell, ungetestet",
+                    "da": "GIGA X8 (NAA) (EF565UL), eksperimentel, ikke testet",
+                    "fr": "GIGA X8 (NAA) (EF565UL), expérimental, non testé",
+                    "no": "GIGA X8 (NAA) (EF565UL), eksperimentell, ikke testet",
+                    "sv": "GIGA X8 (NAA) (EF565UL), experimentell, otestad"
                   }
                 },
                 {
@@ -681,7 +989,11 @@
                   "label": {
                     "en": "GIGA X8 Professional (EF658S), experimental, untested",
                     "nl": "GIGA X8 Professional (EF658S), experimenteel, ongetest",
-                    "de": "GIGA X8 Professional (EF658S), experimentell, ungetestet"
+                    "de": "GIGA X8 Professional (EF658S), experimentell, ungetestet",
+                    "da": "GIGA X8 Professional (EF658S), eksperimentel, ikke testet",
+                    "fr": "GIGA X8 Professional (EF658S), expérimental, non testé",
+                    "no": "GIGA X8 Professional (EF658S), eksperimentell, ikke testet",
+                    "sv": "GIGA X8 Professional (EF658S), experimentell, otestad"
                   }
                 },
                 {
@@ -689,7 +1001,11 @@
                   "label": {
                     "en": "GIGA X8c (EF565_c), experimental, untested",
                     "nl": "GIGA X8c (EF565_c), experimenteel, ongetest",
-                    "de": "GIGA X8c (EF565_c), experimentell, ungetestet"
+                    "de": "GIGA X8c (EF565_c), experimentell, ungetestet",
+                    "da": "GIGA X8c (EF565_c), eksperimentel, ikke testet",
+                    "fr": "GIGA X8c (EF565_c), expérimental, non testé",
+                    "no": "GIGA X8c (EF565_c), eksperimentell, ikke testet",
+                    "sv": "GIGA X8c (EF565_c), experimentell, otestad"
                   }
                 },
                 {
@@ -697,7 +1013,11 @@
                   "label": {
                     "en": "GIGA X8c Professional (EF658S_c), experimental, untested",
                     "nl": "GIGA X8c Professional (EF658S_c), experimenteel, ongetest",
-                    "de": "GIGA X8c Professional (EF658S_c), experimentell, ungetestet"
+                    "de": "GIGA X8c Professional (EF658S_c), experimentell, ungetestet",
+                    "da": "GIGA X8c Professional (EF658S_c), eksperimentel, ikke testet",
+                    "fr": "GIGA X8c Professional (EF658S_c), expérimental, non testé",
+                    "no": "GIGA X8c Professional (EF658S_c), eksperimentell, ikke testet",
+                    "sv": "GIGA X8c Professional (EF658S_c), experimentell, otestad"
                   }
                 },
                 {
@@ -705,7 +1025,11 @@
                   "label": {
                     "en": "GIGA X9 Professional (EF658), experimental, untested",
                     "nl": "GIGA X9 Professional (EF658), experimenteel, ongetest",
-                    "de": "GIGA X9 Professional (EF658), experimentell, ungetestet"
+                    "de": "GIGA X9 Professional (EF658), experimentell, ungetestet",
+                    "da": "GIGA X9 Professional (EF658), eksperimentel, ikke testet",
+                    "fr": "GIGA X9 Professional (EF658), expérimental, non testé",
+                    "no": "GIGA X9 Professional (EF658), eksperimentell, ikke testet",
+                    "sv": "GIGA X9 Professional (EF658), experimentell, otestad"
                   }
                 },
                 {
@@ -713,7 +1037,11 @@
                   "label": {
                     "en": "GIGA X9c Professional (EF658_c), experimental, untested",
                     "nl": "GIGA X9c Professional (EF658_c), experimenteel, ongetest",
-                    "de": "GIGA X9c Professional (EF658_c), experimentell, ungetestet"
+                    "de": "GIGA X9c Professional (EF658_c), experimentell, ungetestet",
+                    "da": "GIGA X9c Professional (EF658_c), eksperimentel, ikke testet",
+                    "fr": "GIGA X9c Professional (EF658_c), expérimental, non testé",
+                    "no": "GIGA X9c Professional (EF658_c), eksperimentell, ikke testet",
+                    "sv": "GIGA X9c Professional (EF658_c), experimentell, otestad"
                   }
                 },
                 {
@@ -721,7 +1049,11 @@
                   "label": {
                     "en": "J10 (EA) (EF539), experimental, untested",
                     "nl": "J10 (EA) (EF539), experimenteel, ongetest",
-                    "de": "J10 (EA) (EF539), experimentell, ungetestet"
+                    "de": "J10 (EA) (EF539), experimentell, ungetestet",
+                    "da": "J10 (EA) (EF539), eksperimentel, ikke testet",
+                    "fr": "J10 (EA) (EF539), expérimental, non testé",
+                    "no": "J10 (EA) (EF539), eksperimentell, ikke testet",
+                    "sv": "J10 (EA) (EF539), experimentell, otestad"
                   }
                 },
                 {
@@ -729,7 +1061,11 @@
                   "label": {
                     "en": "J10 twin (NAA) (EF1139), experimental, untested",
                     "nl": "J10 twin (NAA) (EF1139), experimenteel, ongetest",
-                    "de": "J10 twin (NAA) (EF1139), experimentell, ungetestet"
+                    "de": "J10 twin (NAA) (EF1139), experimentell, ungetestet",
+                    "da": "J10 twin (NAA) (EF1139), eksperimentel, ikke testet",
+                    "fr": "J10 twin (NAA) (EF1139), expérimental, non testé",
+                    "no": "J10 twin (NAA) (EF1139), eksperimentell, ikke testet",
+                    "sv": "J10 twin (NAA) (EF1139), experimentell, otestad"
                   }
                 },
                 {
@@ -737,7 +1073,11 @@
                   "label": {
                     "en": "J6 (EF557), experimental, untested",
                     "nl": "J6 (EF557), experimenteel, ongetest",
-                    "de": "J6 (EF557), experimentell, ungetestet"
+                    "de": "J6 (EF557), experimentell, ungetestet",
+                    "da": "J6 (EF557), eksperimentel, ikke testet",
+                    "fr": "J6 (EF557), expérimental, non testé",
+                    "no": "J6 (EF557), eksperimentell, ikke testet",
+                    "sv": "J6 (EF557), experimentell, otestad"
                   }
                 },
                 {
@@ -745,7 +1085,11 @@
                   "label": {
                     "en": "J8 (EA) (EF1069), experimental, untested",
                     "nl": "J8 (EA) (EF1069), experimenteel, ongetest",
-                    "de": "J8 (EA) (EF1069), experimentell, ungetestet"
+                    "de": "J8 (EA) (EF1069), experimentell, ungetestet",
+                    "da": "J8 (EA) (EF1069), eksperimentel, ikke testet",
+                    "fr": "J8 (EA) (EF1069), expérimental, non testé",
+                    "no": "J8 (EA) (EF1069), eksperimentell, ikke testet",
+                    "sv": "J8 (EA) (EF1069), experimentell, otestad"
                   }
                 },
                 {
@@ -753,7 +1097,11 @@
                   "label": {
                     "en": "J8 twin (NAA) (EF1060), experimental, untested",
                     "nl": "J8 twin (NAA) (EF1060), experimenteel, ongetest",
-                    "de": "J8 twin (NAA) (EF1060), experimentell, ungetestet"
+                    "de": "J8 twin (NAA) (EF1060), experimentell, ungetestet",
+                    "da": "J8 twin (NAA) (EF1060), eksperimentel, ikke testet",
+                    "fr": "J8 twin (NAA) (EF1060), expérimental, non testé",
+                    "no": "J8 twin (NAA) (EF1060), eksperimentell, ikke testet",
+                    "sv": "J8 twin (NAA) (EF1060), experimentell, otestad"
                   }
                 },
                 {
@@ -761,7 +1109,11 @@
                   "label": {
                     "en": "S10 (EA) (EF1123), experimental, untested",
                     "nl": "S10 (EA) (EF1123), experimenteel, ongetest",
-                    "de": "S10 (EA) (EF1123), experimentell, ungetestet"
+                    "de": "S10 (EA) (EF1123), experimentell, ungetestet",
+                    "da": "S10 (EA) (EF1123), eksperimentel, ikke testet",
+                    "fr": "S10 (EA) (EF1123), expérimental, non testé",
+                    "no": "S10 (EA) (EF1123), eksperimentell, ikke testet",
+                    "sv": "S10 (EA) (EF1123), experimentell, otestad"
                   }
                 },
                 {
@@ -769,7 +1121,11 @@
                   "label": {
                     "en": "S8 (EB) (EF1091), experimental, untested",
                     "nl": "S8 (EB) (EF1091), experimenteel, ongetest",
-                    "de": "S8 (EB) (EF1091), experimentell, ungetestet"
+                    "de": "S8 (EB) (EF1091), experimentell, ungetestet",
+                    "da": "S8 (EB) (EF1091), eksperimentel, ikke testet",
+                    "fr": "S8 (EB) (EF1091), expérimental, non testé",
+                    "no": "S8 (EB) (EF1091), eksperimentell, ikke testet",
+                    "sv": "S8 (EB) (EF1091), experimentell, otestad"
                   }
                 },
                 {
@@ -777,7 +1133,11 @@
                   "label": {
                     "en": "S8 (EF536), experimental, untested",
                     "nl": "S8 (EF536), experimenteel, ongetest",
-                    "de": "S8 (EF536), experimentell, ungetestet"
+                    "de": "S8 (EF536), experimentell, ungetestet",
+                    "da": "S8 (EF536), eksperimentel, ikke testet",
+                    "fr": "S8 (EF536), expérimental, non testé",
+                    "no": "S8 (EF536), eksperimentell, ikke testet",
+                    "sv": "S8 (EF536), experimentell, otestad"
                   }
                 },
                 {
@@ -785,7 +1145,11 @@
                   "label": {
                     "en": "S8 (NAB) (EF1151), experimental, untested",
                     "nl": "S8 (NAB) (EF1151), experimenteel, ongetest",
-                    "de": "S8 (NAB) (EF1151), experimentell, ungetestet"
+                    "de": "S8 (NAB) (EF1151), experimentell, ungetestet",
+                    "da": "S8 (NAB) (EF1151), eksperimentel, ikke testet",
+                    "fr": "S8 (NAB) (EF1151), expérimental, non testé",
+                    "no": "S8 (NAB) (EF1151), eksperimentell, ikke testet",
+                    "sv": "S8 (NAB) (EF1151), experimentell, otestad"
                   }
                 },
                 {
@@ -793,7 +1157,11 @@
                   "label": {
                     "en": "W4 (SA) (EF1115), experimental, untested",
                     "nl": "W4 (SA) (EF1115), experimenteel, ongetest",
-                    "de": "W4 (SA) (EF1115), experimentell, ungetestet"
+                    "de": "W4 (SA) (EF1115), experimentell, ungetestet",
+                    "da": "W4 (SA) (EF1115), eksperimentel, ikke testet",
+                    "fr": "W4 (SA) (EF1115), expérimental, non testé",
+                    "no": "W4 (SA) (EF1115), eksperimentell, ikke testet",
+                    "sv": "W4 (SA) (EF1115), experimentell, otestad"
                   }
                 },
                 {
@@ -801,7 +1169,11 @@
                   "label": {
                     "en": "W8 (EA) (EF1096), experimental, untested",
                     "nl": "W8 (EA) (EF1096), experimenteel, ongetest",
-                    "de": "W8 (EA) (EF1096), experimentell, ungetestet"
+                    "de": "W8 (EA) (EF1096), experimentell, ungetestet",
+                    "da": "W8 (EA) (EF1096), eksperimentel, ikke testet",
+                    "fr": "W8 (EA) (EF1096), expérimental, non testé",
+                    "no": "W8 (EA) (EF1096), eksperimentell, ikke testet",
+                    "sv": "W8 (EA) (EF1096), experimentell, otestad"
                   }
                 },
                 {
@@ -809,7 +1181,11 @@
                   "label": {
                     "en": "WE6 (EF534), experimental, untested",
                     "nl": "WE6 (EF534), experimenteel, ongetest",
-                    "de": "WE6 (EF534), experimentell, ungetestet"
+                    "de": "WE6 (EF534), experimentell, ungetestet",
+                    "da": "WE6 (EF534), eksperimentel, ikke testet",
+                    "fr": "WE6 (EF534), expérimental, non testé",
+                    "no": "WE6 (EF534), eksperimentell, ikke testet",
+                    "sv": "WE6 (EF534), experimentell, otestad"
                   }
                 },
                 {
@@ -817,7 +1193,11 @@
                   "label": {
                     "en": "WE8 (EF535), experimental, untested",
                     "nl": "WE8 (EF535), experimenteel, ongetest",
-                    "de": "WE8 (EF535), experimentell, ungetestet"
+                    "de": "WE8 (EF535), experimentell, ungetestet",
+                    "da": "WE8 (EF535), eksperimentel, ikke testet",
+                    "fr": "WE8 (EF535), expérimental, non testé",
+                    "no": "WE8 (EF535), eksperimentell, ikke testet",
+                    "sv": "WE8 (EF535), experimentell, otestad"
                   }
                 },
                 {
@@ -825,7 +1205,11 @@
                   "label": {
                     "en": "WE8 (EF535V2), experimental, untested",
                     "nl": "WE8 (EF535V2), experimenteel, ongetest",
-                    "de": "WE8 (EF535V2), experimentell, ungetestet"
+                    "de": "WE8 (EF535V2), experimentell, ungetestet",
+                    "da": "WE8 (EF535V2), eksperimentel, ikke testet",
+                    "fr": "WE8 (EF535V2), expérimental, non testé",
+                    "no": "WE8 (EF535V2), eksperimentell, ikke testet",
+                    "sv": "WE8 (EF535V2), experimentell, otestad"
                   }
                 },
                 {
@@ -833,7 +1217,11 @@
                   "label": {
                     "en": "X10 (EF561), experimental, untested",
                     "nl": "X10 (EF561), experimenteel, ongetest",
-                    "de": "X10 (EF561), experimentell, ungetestet"
+                    "de": "X10 (EF561), experimentell, ungetestet",
+                    "da": "X10 (EF561), eksperimentel, ikke testet",
+                    "fr": "X10 (EF561), expérimental, non testé",
+                    "no": "X10 (EF561), eksperimentell, ikke testet",
+                    "sv": "X10 (EF561), experimentell, otestad"
                   }
                 },
                 {
@@ -841,7 +1229,11 @@
                   "label": {
                     "en": "X10 (SA) (EF1100), experimental, untested",
                     "nl": "X10 (SA) (EF1100), experimenteel, ongetest",
-                    "de": "X10 (SA) (EF1100), experimentell, ungetestet"
+                    "de": "X10 (SA) (EF1100), experimentell, ungetestet",
+                    "da": "X10 (SA) (EF1100), eksperimentel, ikke testet",
+                    "fr": "X10 (SA) (EF1100), expérimental, non testé",
+                    "no": "X10 (SA) (EF1100), eksperimentell, ikke testet",
+                    "sv": "X10 (SA) (EF1100), experimentell, otestad"
                   }
                 },
                 {
@@ -849,7 +1241,11 @@
                   "label": {
                     "en": "X10c (EA) (EF1127), experimental, untested",
                     "nl": "X10c (EA) (EF1127), experimenteel, ongetest",
-                    "de": "X10c (EA) (EF1127), experimentell, ungetestet"
+                    "de": "X10c (EA) (EF1127), experimentell, ungetestet",
+                    "da": "X10c (EA) (EF1127), eksperimentel, ikke testet",
+                    "fr": "X10c (EA) (EF1127), expérimental, non testé",
+                    "no": "X10c (EA) (EF1127), eksperimentell, ikke testet",
+                    "sv": "X10c (EA) (EF1127), experimentell, otestad"
                   }
                 },
                 {
@@ -857,7 +1253,11 @@
                   "label": {
                     "en": "X4 (SA) (EF1105), experimental, untested",
                     "nl": "X4 (SA) (EF1105), experimenteel, ongetest",
-                    "de": "X4 (SA) (EF1105), experimentell, ungetestet"
+                    "de": "X4 (SA) (EF1105), experimentell, ungetestet",
+                    "da": "X4 (SA) (EF1105), eksperimentel, ikke testet",
+                    "fr": "X4 (SA) (EF1105), expérimental, non testé",
+                    "no": "X4 (SA) (EF1105), eksperimentell, ikke testet",
+                    "sv": "X4 (SA) (EF1105), experimentell, otestad"
                   }
                 },
                 {
@@ -865,7 +1265,11 @@
                   "label": {
                     "en": "X4c (EA) (EF1128), experimental, untested",
                     "nl": "X4c (EA) (EF1128), experimenteel, ongetest",
-                    "de": "X4c (EA) (EF1128), experimentell, ungetestet"
+                    "de": "X4c (EA) (EF1128), experimentell, ungetestet",
+                    "da": "X4c (EA) (EF1128), eksperimentel, ikke testet",
+                    "fr": "X4c (EA) (EF1128), expérimental, non testé",
+                    "no": "X4c (EA) (EF1128), eksperimentell, ikke testet",
+                    "sv": "X4c (EA) (EF1128), experimentell, otestad"
                   }
                 },
                 {
@@ -873,7 +1277,11 @@
                   "label": {
                     "en": "X6 (EF562), experimental, untested",
                     "nl": "X6 (EF562), experimenteel, ongetest",
-                    "de": "X6 (EF562), experimentell, ungetestet"
+                    "de": "X6 (EF562), experimentell, ungetestet",
+                    "da": "X6 (EF562), eksperimentel, ikke testet",
+                    "fr": "X6 (EF562), expérimental, non testé",
+                    "no": "X6 (EF562), eksperimentell, ikke testet",
+                    "sv": "X6 (EF562), experimentell, otestad"
                   }
                 },
                 {
@@ -881,7 +1289,11 @@
                   "label": {
                     "en": "X8 (EF560), experimental, untested",
                     "nl": "X8 (EF560), experimenteel, ongetest",
-                    "de": "X8 (EF560), experimentell, ungetestet"
+                    "de": "X8 (EF560), experimentell, ungetestet",
+                    "da": "X8 (EF560), eksperimentel, ikke testet",
+                    "fr": "X8 (EF560), expérimental, non testé",
+                    "no": "X8 (EF560), eksperimentell, ikke testet",
+                    "sv": "X8 (EF560), experimentell, otestad"
                   }
                 },
                 {
@@ -889,7 +1301,11 @@
                   "label": {
                     "en": "Z10 (EB) (EF1106), experimental, untested",
                     "nl": "Z10 (EB) (EF1106), experimenteel, ongetest",
-                    "de": "Z10 (EB) (EF1106), experimentell, ungetestet"
+                    "de": "Z10 (EB) (EF1106), experimentell, ungetestet",
+                    "da": "Z10 (EB) (EF1106), eksperimentel, ikke testet",
+                    "fr": "Z10 (EB) (EF1106), expérimental, non testé",
+                    "no": "Z10 (EB) (EF1106), eksperimentell, ikke testet",
+                    "sv": "Z10 (EB) (EF1106), experimentell, otestad"
                   }
                 },
                 {
@@ -897,7 +1313,11 @@
                   "label": {
                     "en": "Z10 (EC) (EF1208), experimental, untested",
                     "nl": "Z10 (EC) (EF1208), experimenteel, ongetest",
-                    "de": "Z10 (EC) (EF1208), experimentell, ungetestet"
+                    "de": "Z10 (EC) (EF1208), experimentell, ungetestet",
+                    "da": "Z10 (EC) (EF1208), eksperimentel, ikke testet",
+                    "fr": "Z10 (EC) (EF1208), expérimental, non testé",
+                    "no": "Z10 (EC) (EF1208), eksperimentell, ikke testet",
+                    "sv": "Z10 (EC) (EF1208), experimentell, otestad"
                   }
                 },
                 {
@@ -905,7 +1325,11 @@
                   "label": {
                     "en": "Z10 (NAA) (EF545), experimental, untested",
                     "nl": "Z10 (NAA) (EF545), experimenteel, ongetest",
-                    "de": "Z10 (NAA) (EF545), experimentell, ungetestet"
+                    "de": "Z10 (NAA) (EF545), experimentell, ungetestet",
+                    "da": "Z10 (NAA) (EF545), eksperimentel, ikke testet",
+                    "fr": "Z10 (NAA) (EF545), expérimental, non testé",
+                    "no": "Z10 (NAA) (EF545), eksperimentell, ikke testet",
+                    "sv": "Z10 (NAA) (EF545), experimentell, otestad"
                   }
                 },
                 {
@@ -913,7 +1337,11 @@
                   "label": {
                     "en": "Z6 (EF540), experimental, untested",
                     "nl": "Z6 (EF540), experimenteel, ongetest",
-                    "de": "Z6 (EF540), experimentell, ungetestet"
+                    "de": "Z6 (EF540), experimentell, ungetestet",
+                    "da": "Z6 (EF540), eksperimentel, ikke testet",
+                    "fr": "Z6 (EF540), expérimental, non testé",
+                    "no": "Z6 (EF540), eksperimentell, ikke testet",
+                    "sv": "Z6 (EF540), experimentell, otestad"
                   }
                 },
                 {
@@ -921,7 +1349,11 @@
                   "label": {
                     "en": "Z6 (EF542), experimental, untested",
                     "nl": "Z6 (EF542), experimenteel, ongetest",
-                    "de": "Z6 (EF542), experimentell, ungetestet"
+                    "de": "Z6 (EF542), experimentell, ungetestet",
+                    "da": "Z6 (EF542), eksperimentel, ikke testet",
+                    "fr": "Z6 (EF542), expérimental, non testé",
+                    "no": "Z6 (EF542), eksperimentell, ikke testet",
+                    "sv": "Z6 (EF542), experimentell, otestad"
                   }
                 },
                 {
@@ -929,7 +1361,11 @@
                   "label": {
                     "en": "Z8 (EF541), experimental, untested",
                     "nl": "Z8 (EF541), experimenteel, ongetest",
-                    "de": "Z8 (EF541), experimentell, ungetestet"
+                    "de": "Z8 (EF541), experimentell, ungetestet",
+                    "da": "Z8 (EF541), eksperimentel, ikke testet",
+                    "fr": "Z8 (EF541), expérimental, non testé",
+                    "no": "Z8 (EF541), eksperimentell, ikke testet",
+                    "sv": "Z8 (EF541), experimentell, otestad"
                   }
                 },
                 {
@@ -937,7 +1373,11 @@
                   "label": {
                     "en": "Z8 (EF541UL), experimental, untested",
                     "nl": "Z8 (EF541UL), experimenteel, ongetest",
-                    "de": "Z8 (EF541UL), experimentell, ungetestet"
+                    "de": "Z8 (EF541UL), experimentell, ungetestet",
+                    "da": "Z8 (EF541UL), eksperimentel, ikke testet",
+                    "fr": "Z8 (EF541UL), expérimental, non testé",
+                    "no": "Z8 (EF541UL), eksperimentell, ikke testet",
+                    "sv": "Z8 (EF541UL), experimentell, otestad"
                   }
                 }
               ]
@@ -949,7 +1389,11 @@
           "label": {
             "en": "Brew amounts & strength",
             "nl": "Zethoeveelheden & sterkte",
-            "de": "Mengen & Stärke"
+            "de": "Mengen & Stärke",
+            "da": "Mængder og styrke",
+            "fr": "Quantités et intensité",
+            "no": "Mengder og styrke",
+            "sv": "Mängder och styrka"
           },
           "children": [
             {
@@ -958,12 +1402,20 @@
               "label": {
                 "en": "Coffee (ml)",
                 "nl": "Koffie (ml)",
-                "de": "Kaffee (ml)"
+                "de": "Kaffee (ml)",
+                "da": "Kaffe (ml)",
+                "fr": "Café (ml)",
+                "no": "Kaffe (ml)",
+                "sv": "Kaffe (ml)"
               },
               "hint": {
                 "en": "The amount for a single coffee: the \"Brew coffee\" button, and coffee in the \"Brew a product\" cards when you leave the amount empty. The \"Brew 2x coffee\" button has its own setting, \"2x Coffee (ml)\". 0 = Jura's standard amount for your model, not the amount you set on the machine itself.",
                 "nl": "De hoeveelheid voor een losse koffie: de knop \"Zet koffie\", en koffie in de kaarten \"Zet een product\" als je daar geen hoeveelheid invult. De knop \"Zet 2x koffie\" heeft een eigen instelling, \"2x koffie (ml)\". 0 = de standaardhoeveelheid van Jura voor jouw model, niet wat je op de machine zelf hebt ingesteld.",
-                "de": "Die Menge für einen einzelnen Kaffee: die Taste „Kaffee zubereiten“ und Kaffee in den Karten „Produkt (mehrmals) zubereiten“, wenn du die Menge leer lässt. Die Taste „2x Kaffee zubereiten“ hat eine eigene Einstellung, „2x Kaffee (ml)“. 0 = die Standardmenge von Jura für dein Modell, nicht die Menge, die du am Gerät selbst eingestellt hast."
+                "de": "Die Menge für einen einzelnen Kaffee: die Taste „Kaffee zubereiten“ und Kaffee in den Karten „Produkt (mehrmals) zubereiten“, wenn du die Menge leer lässt. Die Taste „2x Kaffee zubereiten“ hat eine eigene Einstellung, „2x Kaffee (ml)“. 0 = die Standardmenge von Jura für dein Modell, nicht die Menge, die du am Gerät selbst eingestellt hast.",
+                "da": "Mængden for en enkelt kaffe: knappen »Tilbered kaffe« og kaffe i kortene »Tilbered et produkt (flere gange)«, når du ikke angiver en mængde. Knappen »Tilbered 2x kaffe« har sin egen indstilling, »2x kaffe (ml)«. 0 = Juras standardmængde for din model, ikke den mængde, du har indstillet på selve maskinen.",
+                "fr": "La quantité pour un seul café : le bouton « Préparer un café », et le café dans les cartes « Préparer un produit » lorsque vous laissez la quantité vide. Le bouton « Préparer deux cafés » a son propre paramètre, « Deux cafés (ml) ». 0 = la quantité standard de Jura pour votre modèle, pas la quantité réglée sur la machine elle-même.",
+                "no": "Mengden for én kaffe: knappen «Tilbered kaffe», og kaffe i kortene «Tilbered et produkt (flere ganger)» når du lar feltet Mengde stå tomt. Knappen «Tilbered 2x kaffe» har sin egen innstilling, «2x kaffe (ml)». 0 = Juras standardmengde for modellen din, ikke mengden du har stilt inn på selve maskinen.",
+                "sv": "Mängden för en enkel kopp kaffe: knappen ”Tillred kaffe” och kaffe i korten ”Tillred en produkt (flera gånger)” när du lämnar mängden tom. Knappen ”Tillred 2x kaffe” har en egen inställning, ”2x kaffe (ml)”. 0 = standardmängden från Jura för din modell, inte den mängd du har ställt in på själva maskinen."
               },
               "value": 0,
               "min": 0,
@@ -975,12 +1427,20 @@
               "label": {
                 "en": "2x Coffee (ml)",
                 "nl": "2x koffie (ml)",
-                "de": "2x Kaffee (ml)"
+                "de": "2x Kaffee (ml)",
+                "da": "2x kaffe (ml)",
+                "fr": "Deux cafés (ml)",
+                "no": "2x kaffe (ml)",
+                "sv": "2x kaffe (ml)"
               },
               "hint": {
                 "en": "The amount for the \"Brew 2x coffee\" button, also used for 2x coffee in the \"Brew a product\" cards when you leave the amount empty. On some models each cup gets this amount, on others it may be split over both cups: try it first with cups in place. 0 = Jura's standard amount for your model. Does nothing on machines without the 2x buttons.",
                 "nl": "De hoeveelheid voor de knop \"Zet 2x koffie\", ook voor 2x koffie in de kaarten \"Zet een product\" als je daar geen hoeveelheid invult. Bij sommige modellen krijgt elke kop deze hoeveelheid, bij andere wordt het mogelijk over beide koppen verdeeld: probeer het eerst met kopjes eronder. 0 = de standaardhoeveelheid van Jura voor jouw model. Doet niets op machines zonder 2x-knoppen.",
-                "de": "Die Menge für die Taste „2x Kaffee zubereiten“, auch für 2x Kaffee in den Karten „Produkt (mehrmals) zubereiten“, wenn du die Menge leer lässt. Bei manchen Modellen bekommt jede Tasse diese Menge, bei anderen wird sie möglicherweise auf beide Tassen verteilt: Probiere es zuerst mit Tassen darunter aus. 0 = die Standardmenge von Jura für dein Modell. Hat keine Wirkung bei Geräten ohne die 2x-Tasten."
+                "de": "Die Menge für die Taste „2x Kaffee zubereiten“, auch für 2x Kaffee in den Karten „Produkt (mehrmals) zubereiten“, wenn du die Menge leer lässt. Bei manchen Modellen bekommt jede Tasse diese Menge, bei anderen wird sie möglicherweise auf beide Tassen verteilt: Probiere es zuerst mit Tassen darunter aus. 0 = die Standardmenge von Jura für dein Modell. Hat keine Wirkung bei Geräten ohne die 2x-Tasten.",
+                "da": "Mængden for knappen »Tilbered 2x kaffe«, også for 2x kaffe i kortene »Tilbered et produkt (flere gange)«, når du ikke angiver en mængde. På nogle modeller får hver kop denne mængde, på andre bliver den måske fordelt på de to kopper. Prøv det først med kopper under udløbet. 0 = Juras standardmængde for din model. Har ingen virkning på maskiner uden 2x-knapperne.",
+                "fr": "La quantité pour le bouton « Préparer deux cafés », également utilisée pour deux cafés dans les cartes « Préparer un produit » lorsque vous laissez la quantité vide. Selon le modèle, cette quantité est versée dans chaque tasse ou répartie entre les deux tasses : faites d’abord un essai avec des tasses en place. 0 = la quantité standard de Jura pour votre modèle. Sans effet sur les machines qui n’ont pas les boutons pour deux tasses.",
+                "no": "Mengden for knappen «Tilbered 2x kaffe», også for 2x kaffe i kortene «Tilbered et produkt (flere ganger)» når du lar feltet Mengde stå tomt. På noen modeller får hver kopp denne mengden, på andre kan den bli fordelt på begge koppene: prøv det først med kopper under utløpet. 0 = Juras standardmengde for modellen din. Har ingen virkning på maskiner uten 2x-knappene.",
+                "sv": "Mängden för knappen ”Tillred 2x kaffe” och för 2x kaffe i korten ”Tillred en produkt (flera gånger)” när du lämnar mängden tom. På vissa modeller får varje kopp den här mängden, på andra kan den delas mellan båda kopparna: prova först med koppar på plats. 0 = standardmängden från Jura för din modell. Har ingen effekt på maskiner utan 2x-knapparna."
               },
               "value": 0,
               "min": 0,
@@ -992,12 +1452,20 @@
               "label": {
                 "en": "Espresso (ml)",
                 "nl": "Espresso (ml)",
-                "de": "Espresso (ml)"
+                "de": "Espresso (ml)",
+                "da": "Espresso (ml)",
+                "fr": "Espresso (ml)",
+                "no": "Espresso (ml)",
+                "sv": "Espresso (ml)"
               },
               "hint": {
                 "en": "The amount for a single espresso: the \"Brew espresso\" button, and espresso in the \"Brew a product\" cards when you leave the amount empty. The \"Brew 2x espresso\" button has its own setting, \"2x Espresso (ml)\". 0 = Jura's standard amount for your model, not the amount you set on the machine itself.",
                 "nl": "De hoeveelheid voor een losse espresso: de knop \"Zet espresso\", en espresso in de kaarten \"Zet een product\" als je daar geen hoeveelheid invult. De knop \"Zet 2x espresso\" heeft een eigen instelling, \"2x espresso (ml)\". 0 = de standaardhoeveelheid van Jura voor jouw model, niet wat je op de machine zelf hebt ingesteld.",
-                "de": "Die Menge für einen einzelnen Espresso: die Taste „Espresso zubereiten“ und Espresso in den Karten „Produkt (mehrmals) zubereiten“, wenn du die Menge leer lässt. Die Taste „2x Espresso zubereiten“ hat eine eigene Einstellung, „2x Espresso (ml)“. 0 = die Standardmenge von Jura für dein Modell, nicht die Menge, die du am Gerät selbst eingestellt hast."
+                "de": "Die Menge für einen einzelnen Espresso: die Taste „Espresso zubereiten“ und Espresso in den Karten „Produkt (mehrmals) zubereiten“, wenn du die Menge leer lässt. Die Taste „2x Espresso zubereiten“ hat eine eigene Einstellung, „2x Espresso (ml)“. 0 = die Standardmenge von Jura für dein Modell, nicht die Menge, die du am Gerät selbst eingestellt hast.",
+                "da": "Mængden for en enkelt espresso: knappen »Tilbered espresso« og espresso i kortene »Tilbered et produkt (flere gange)«, når du ikke angiver en mængde. Knappen »Tilbered 2x espresso« har sin egen indstilling, »2x espresso (ml)«. 0 = Juras standardmængde for din model, ikke den mængde, du har indstillet på selve maskinen.",
+                "fr": "La quantité pour un seul espresso : le bouton « Préparer un espresso », et l’espresso dans les cartes « Préparer un produit » lorsque vous laissez la quantité vide. Le bouton « Préparer deux espressi » a son propre paramètre, « Deux espressi (ml) ». 0 = la quantité standard de Jura pour votre modèle, pas la quantité réglée sur la machine elle-même.",
+                "no": "Mengden for én espresso: knappen «Tilbered espresso», og espresso i kortene «Tilbered et produkt (flere ganger)» når du lar feltet Mengde stå tomt. Knappen «Tilbered 2x espresso» har sin egen innstilling, «2x espresso (ml)». 0 = Juras standardmengde for modellen din, ikke mengden du har stilt inn på selve maskinen.",
+                "sv": "Mängden för en enkel espresso: knappen ”Tillred espresso” och espresso i korten ”Tillred en produkt (flera gånger)” när du lämnar mängden tom. Knappen ”Tillred 2x espresso” har en egen inställning, ”2x espresso (ml)”. 0 = standardmängden från Jura för din modell, inte den mängd du har ställt in på själva maskinen."
               },
               "value": 0,
               "min": 0,
@@ -1009,12 +1477,20 @@
               "label": {
                 "en": "2x Espresso (ml)",
                 "nl": "2x espresso (ml)",
-                "de": "2x Espresso (ml)"
+                "de": "2x Espresso (ml)",
+                "da": "2x espresso (ml)",
+                "fr": "Deux espressi (ml)",
+                "no": "2x espresso (ml)",
+                "sv": "2x espresso (ml)"
               },
               "hint": {
                 "en": "The amount for the \"Brew 2x espresso\" button, also used for 2x espresso in the \"Brew a product\" cards when you leave the amount empty. On some models each cup gets this amount, on others it may be split over both cups: try it first with cups in place. 0 = Jura's standard amount for your model. Does nothing on machines without the 2x buttons.",
                 "nl": "De hoeveelheid voor de knop \"Zet 2x espresso\", ook voor 2x espresso in de kaarten \"Zet een product\" als je daar geen hoeveelheid invult. Bij sommige modellen krijgt elke kop deze hoeveelheid, bij andere wordt het mogelijk over beide koppen verdeeld: probeer het eerst met kopjes eronder. 0 = de standaardhoeveelheid van Jura voor jouw model. Doet niets op machines zonder 2x-knoppen.",
-                "de": "Die Menge für die Taste „2x Espresso zubereiten“, auch für 2x Espresso in den Karten „Produkt (mehrmals) zubereiten“, wenn du die Menge leer lässt. Bei manchen Modellen bekommt jede Tasse diese Menge, bei anderen wird sie möglicherweise auf beide Tassen verteilt: Probiere es zuerst mit Tassen darunter aus. 0 = die Standardmenge von Jura für dein Modell. Hat keine Wirkung bei Geräten ohne die 2x-Tasten."
+                "de": "Die Menge für die Taste „2x Espresso zubereiten“, auch für 2x Espresso in den Karten „Produkt (mehrmals) zubereiten“, wenn du die Menge leer lässt. Bei manchen Modellen bekommt jede Tasse diese Menge, bei anderen wird sie möglicherweise auf beide Tassen verteilt: Probiere es zuerst mit Tassen darunter aus. 0 = die Standardmenge von Jura für dein Modell. Hat keine Wirkung bei Geräten ohne die 2x-Tasten.",
+                "da": "Mængden for knappen »Tilbered 2x espresso«, også for 2x espresso i kortene »Tilbered et produkt (flere gange)«, når du ikke angiver en mængde. På nogle modeller får hver kop denne mængde, på andre bliver den måske fordelt på de to kopper. Prøv det først med kopper under udløbet. 0 = Juras standardmængde for din model. Har ingen virkning på maskiner uden 2x-knapperne.",
+                "fr": "La quantité pour le bouton « Préparer deux espressi », également utilisée pour deux espressi dans les cartes « Préparer un produit » lorsque vous laissez la quantité vide. Selon le modèle, cette quantité est versée dans chaque tasse ou répartie entre les deux tasses : faites d’abord un essai avec des tasses en place. 0 = la quantité standard de Jura pour votre modèle. Sans effet sur les machines qui n’ont pas les boutons pour deux tasses.",
+                "no": "Mengden for knappen «Tilbered 2x espresso», også for 2x espresso i kortene «Tilbered et produkt (flere ganger)» når du lar feltet Mengde stå tomt. På noen modeller får hver kopp denne mengden, på andre kan den bli fordelt på begge koppene: prøv det først med kopper under utløpet. 0 = Juras standardmengde for modellen din. Har ingen virkning på maskiner uten 2x-knappene.",
+                "sv": "Mängden för knappen ”Tillred 2x espresso” och för 2x espresso i korten ”Tillred en produkt (flera gånger)” när du lämnar mängden tom. På vissa modeller får varje kopp den här mängden, på andra kan den delas mellan båda kopparna: prova först med koppar på plats. 0 = standardmängden från Jura för din modell. Har ingen effekt på maskiner utan 2x-knapparna."
               },
               "value": 0,
               "min": 0,
@@ -1026,12 +1502,20 @@
               "label": {
                 "en": "Valid coffee strength levels on this machine",
                 "nl": "Geldige koffiesterkteniveaus op deze machine",
-                "de": "Gültige Kaffeestärken an diesem Gerät"
+                "de": "Gültige Kaffeestärken an diesem Gerät",
+                "da": "Gyldige kaffestyrker på denne maskine",
+                "fr": "Niveaux d’intensité du café valides sur cette machine",
+                "no": "Gyldige kaffestyrker på denne maskinen",
+                "sv": "Giltiga kaffestyrkor på den här maskinen"
               },
               "hint": {
                 "en": "Read-only, filled in from this machine's own recipe data. Shows which number to enter below for each strength level.",
                 "nl": "Alleen-lezen, ingevuld op basis van de receptgegevens van deze machine. Laat zien welk getal je hieronder per sterkteniveau invult.",
-                "de": "Nur zur Anzeige, aus den Rezeptdaten dieses Geräts ausgefüllt. Zeigt, welche Zahl du unten für jede Stärke eintragen musst."
+                "de": "Nur zur Anzeige, aus den Rezeptdaten dieses Geräts ausgefüllt. Zeigt, welche Zahl du unten für jede Stärke eintragen musst.",
+                "da": "Skrivebeskyttet, udfyldt ud fra denne maskines egne opskrifter. Viser, hvilket tal du skal skrive nedenfor for hver styrke.",
+                "fr": "Lecture seule, rempli à partir des données de recette de cette machine. Ce champ indique le nombre à saisir ci-dessous pour chaque niveau d’intensité.",
+                "no": "Skrivebeskyttet, fylt ut fra maskinens egne oppskriftsdata. Viser hvilket tall du skal skrive inn nedenfor for hvert styrkenivå.",
+                "sv": "Skrivskyddad, fylls i från den här maskinens egna receptdata. Visar vilket tal du ska ange nedan för varje styrka."
               },
               "value": "—"
             },
@@ -1041,12 +1525,20 @@
               "label": {
                 "en": "Coffee strength (level)",
                 "nl": "Koffiesterkte (niveau)",
-                "de": "Kaffeestärke (Stufe)"
+                "de": "Kaffeestärke (Stufe)",
+                "da": "Kaffestyrke (trin)",
+                "fr": "Intensité du café (niveau)",
+                "no": "Kaffestyrke (nivå)",
+                "sv": "Kaffestyrka (nivå)"
               },
               "hint": {
                 "en": "Overrides the strength for the Coffee button, and for flow actions that brew coffee without their own strength. 0 = the default strength from this machine's profile (the app can't read what you set on the machine itself). Enter the number that \"Valid coffee strength levels\" above shows for the level you want; a number this machine doesn't have is rejected when you save.",
                 "nl": "Overschrijft de sterkte voor de Koffie-knop, en voor flow-acties die koffie zetten zonder eigen sterkte. 0 = de standaardsterkte uit het profiel van deze machine (wat je op de machine zelf instelt, kan de app niet uitlezen). Vul het getal in dat \"Geldige koffiesterkteniveaus\" hierboven bij het gewenste niveau toont; een getal dat deze machine niet kent, wordt bij opslaan geweigerd.",
-                "de": "Überschreibt die Stärke für die Kaffee-Taste und für Dann-Karten, die Kaffee ohne eigene Stärke zubereiten. 0 = die Standardstärke aus dem Profil dieses Geräts (die App kann nicht auslesen, was du am Gerät selbst eingestellt hast). Trage die Zahl ein, die „Gültige Kaffeestärken“ oben für die gewünschte Stufe zeigt; eine Zahl, die dieses Gerät nicht kennt, wird beim Speichern abgelehnt."
+                "de": "Überschreibt die Stärke für die Kaffee-Taste und für Dann-Karten, die Kaffee ohne eigene Stärke zubereiten. 0 = die Standardstärke aus dem Profil dieses Geräts (die App kann nicht auslesen, was du am Gerät selbst eingestellt hast). Trage die Zahl ein, die „Gültige Kaffeestärken“ oben für die gewünschte Stufe zeigt; eine Zahl, die dieses Gerät nicht kennt, wird beim Speichern abgelehnt.",
+                "da": "Erstatter styrken for kaffeknappen og for Så-kort, der tilbereder kaffe uden egen styrke. 0 = standardstyrken fra denne maskines profil (appen kan ikke læse, hvad du har indstillet på selve maskinen). Skriv det tal, som »Gyldige kaffestyrker« ovenfor viser for det ønskede trin; et tal, som denne maskine ikke kender, bliver afvist, når du gemmer.",
+                "fr": "Remplace l’intensité pour le bouton « Préparer un café » et pour les cartes-alors qui préparent du café sans intensité propre. 0 = l’intensité par défaut du profil de cette machine (l’application ne peut pas lire ce que vous avez réglé sur la machine elle-même). Saisissez le nombre que « Niveaux d’intensité du café valides » ci-dessus indique pour le niveau souhaité ; un nombre que cette machine ne connaît pas est refusé lors de l’enregistrement.",
+                "no": "Overstyrer styrken for kaffeknappen og for Så-kort som tilbereder kaffe uten egen styrke. 0 = standardstyrken fra profilen til denne maskinen (appen kan ikke lese hva du har stilt inn på selve maskinen). Skriv inn tallet som «Gyldige kaffestyrker» ovenfor viser for nivået du vil ha; et tall denne maskinen ikke har, blir avvist når du lagrer.",
+                "sv": "Ersätter styrkan för knappen ”Tillred kaffe” och för Sedan-kort som tillreder kaffe utan egen styrka. 0 = standardstyrkan från den här maskinens profil (appen kan inte läsa av vad du har ställt in på själva maskinen). Ange det tal som ”Giltiga kaffestyrkor” ovan visar för den nivå du vill ha; ett tal som maskinen inte har avvisas när du sparar."
               },
               "value": 0,
               "min": 0,
@@ -1058,12 +1550,20 @@
               "label": {
                 "en": "Valid espresso strength levels on this machine",
                 "nl": "Geldige espressosterkteniveaus op deze machine",
-                "de": "Gültige Espressostärken an diesem Gerät"
+                "de": "Gültige Espressostärken an diesem Gerät",
+                "da": "Gyldige espressostyrker på denne maskine",
+                "fr": "Niveaux d’intensité de l’espresso valides sur cette machine",
+                "no": "Gyldige espressostyrker på denne maskinen",
+                "sv": "Giltiga espressostyrkor på den här maskinen"
               },
               "hint": {
                 "en": "Read-only, filled in from this machine's own recipe data. Shows which number to enter below for each strength level.",
                 "nl": "Alleen-lezen, ingevuld op basis van de receptgegevens van deze machine. Laat zien welk getal je hieronder per sterkteniveau invult.",
-                "de": "Nur zur Anzeige, aus den Rezeptdaten dieses Geräts ausgefüllt. Zeigt, welche Zahl du unten für jede Stärke eintragen musst."
+                "de": "Nur zur Anzeige, aus den Rezeptdaten dieses Geräts ausgefüllt. Zeigt, welche Zahl du unten für jede Stärke eintragen musst.",
+                "da": "Skrivebeskyttet, udfyldt ud fra denne maskines egne opskrifter. Viser, hvilket tal du skal skrive nedenfor for hver styrke.",
+                "fr": "Lecture seule, rempli à partir des données de recette de cette machine. Ce champ indique le nombre à saisir ci-dessous pour chaque niveau d’intensité.",
+                "no": "Skrivebeskyttet, fylt ut fra maskinens egne oppskriftsdata. Viser hvilket tall du skal skrive inn nedenfor for hvert styrkenivå.",
+                "sv": "Skrivskyddad, fylls i från den här maskinens egna receptdata. Visar vilket tal du ska ange nedan för varje styrka."
               },
               "value": "—"
             },
@@ -1073,12 +1573,20 @@
               "label": {
                 "en": "Espresso strength (level)",
                 "nl": "Espressosterkte (niveau)",
-                "de": "Espressostärke (Stufe)"
+                "de": "Espressostärke (Stufe)",
+                "da": "Espressostyrke (trin)",
+                "fr": "Intensité de l’espresso (niveau)",
+                "no": "Espressostyrke (nivå)",
+                "sv": "Espressostyrka (nivå)"
               },
               "hint": {
                 "en": "Overrides the strength for the Espresso button, and for flow actions that brew espresso without their own strength. 0 = the default strength from this machine's profile (the app can't read what you set on the machine itself). Enter the number that \"Valid espresso strength levels\" above shows for the level you want; a number this machine doesn't have is rejected when you save.",
                 "nl": "Overschrijft de sterkte voor de Espresso-knop, en voor flow-acties die espresso zetten zonder eigen sterkte. 0 = de standaardsterkte uit het profiel van deze machine (wat je op de machine zelf instelt, kan de app niet uitlezen). Vul het getal in dat \"Geldige espressosterkteniveaus\" hierboven bij het gewenste niveau toont; een getal dat deze machine niet kent, wordt bij opslaan geweigerd.",
-                "de": "Überschreibt die Stärke für die Espresso-Taste und für Dann-Karten, die Espresso ohne eigene Stärke zubereiten. 0 = die Standardstärke aus dem Profil dieses Geräts (die App kann nicht auslesen, was du am Gerät selbst eingestellt hast). Trage die Zahl ein, die „Gültige Espressostärken“ oben für die gewünschte Stufe zeigt; eine Zahl, die dieses Gerät nicht kennt, wird beim Speichern abgelehnt."
+                "de": "Überschreibt die Stärke für die Espresso-Taste und für Dann-Karten, die Espresso ohne eigene Stärke zubereiten. 0 = die Standardstärke aus dem Profil dieses Geräts (die App kann nicht auslesen, was du am Gerät selbst eingestellt hast). Trage die Zahl ein, die „Gültige Espressostärken“ oben für die gewünschte Stufe zeigt; eine Zahl, die dieses Gerät nicht kennt, wird beim Speichern abgelehnt.",
+                "da": "Erstatter styrken for espressoknappen og for Så-kort, der tilbereder espresso uden egen styrke. 0 = standardstyrken fra denne maskines profil (appen kan ikke læse, hvad du har indstillet på selve maskinen). Skriv det tal, som »Gyldige espressostyrker« ovenfor viser for det ønskede trin; et tal, som denne maskine ikke kender, bliver afvist, når du gemmer.",
+                "fr": "Remplace l’intensité pour le bouton « Préparer un espresso » et pour les cartes-alors qui préparent un espresso sans intensité propre. 0 = l’intensité par défaut du profil de cette machine (l’application ne peut pas lire ce que vous avez réglé sur la machine elle-même). Saisissez le nombre que « Niveaux d’intensité de l’espresso valides » ci-dessus indique pour le niveau souhaité ; un nombre que cette machine ne connaît pas est refusé lors de l’enregistrement.",
+                "no": "Overstyrer styrken for espressoknappen og for Så-kort som tilbereder espresso uten egen styrke. 0 = standardstyrken fra profilen til denne maskinen (appen kan ikke lese hva du har stilt inn på selve maskinen). Skriv inn tallet som «Gyldige espressostyrker» ovenfor viser for nivået du vil ha; et tall denne maskinen ikke har, blir avvist når du lagrer.",
+                "sv": "Ersätter styrkan för knappen ”Tillred espresso” och för Sedan-kort som tillreder espresso utan egen styrka. 0 = standardstyrkan från den här maskinens profil (appen kan inte läsa av vad du har ställt in på själva maskinen). Ange det tal som ”Giltiga espressostyrkor” ovan visar för den nivå du vill ha; ett tal som maskinen inte har avvisas när du sparar."
               },
               "value": 0,
               "min": 0,
@@ -1090,12 +1598,20 @@
               "label": {
                 "en": "Hot water (ml)",
                 "nl": "Warm water (ml)",
-                "de": "Heißwasser (ml)"
+                "de": "Heißwasser (ml)",
+                "da": "Varmt vand (ml)",
+                "fr": "Eau chaude (ml)",
+                "no": "Varmtvann (ml)",
+                "sv": "Varmvatten (ml)"
               },
               "hint": {
                 "en": "The amount for the \"Brew hot water\" button, and hot water in the \"Brew a product\" cards when you leave the amount empty (only on machines that have this product). 0 = Jura's standard amount for your model, not the amount you set on the machine itself.",
                 "nl": "De hoeveelheid voor de knop \"Zet warm water\", en warm water in de kaarten \"Zet een product\" als je daar geen hoeveelheid invult (alleen op machines die dit product hebben). 0 = de standaardhoeveelheid van Jura voor jouw model, niet wat je op de machine zelf hebt ingesteld.",
-                "de": "Die Menge für die Taste „Heißwasser zubereiten“ und Heißwasser in den Karten „Produkt (mehrmals) zubereiten“, wenn du die Menge leer lässt (nur bei Geräten, die dieses Produkt haben). 0 = die Standardmenge von Jura für dein Modell, nicht die Menge, die du am Gerät selbst eingestellt hast."
+                "de": "Die Menge für die Taste „Heißwasser zubereiten“ und Heißwasser in den Karten „Produkt (mehrmals) zubereiten“, wenn du die Menge leer lässt (nur bei Geräten, die dieses Produkt haben). 0 = die Standardmenge von Jura für dein Modell, nicht die Menge, die du am Gerät selbst eingestellt hast.",
+                "da": "Mængden for knappen »Tilbered varmt vand« og varmt vand i kortene »Tilbered et produkt (flere gange)«, når du ikke angiver en mængde (kun på maskiner, der har dette produkt). 0 = Juras standardmængde for din model, ikke den mængde, du har indstillet på selve maskinen.",
+                "fr": "La quantité pour le bouton « Préparer de l’eau chaude », et l’eau chaude dans les cartes « Préparer un produit » lorsque vous laissez la quantité vide (uniquement sur les machines qui disposent de ce produit). 0 = la quantité standard de Jura pour votre modèle, pas la quantité réglée sur la machine elle-même.",
+                "no": "Mengden for knappen «Tilbered varmtvann», og varmtvann i kortene «Tilbered et produkt (flere ganger)» når du lar feltet Mengde stå tomt (bare på maskiner som har dette produktet). 0 = Juras standardmengde for modellen din, ikke mengden du har stilt inn på selve maskinen.",
+                "sv": "Mängden för knappen ”Tillred varmvatten” och varmvatten i korten ”Tillred en produkt (flera gånger)” när du lämnar mängden tom (bara på maskiner som har den här produkten). 0 = standardmängden från Jura för din modell, inte den mängd du har ställt in på själva maskinen."
               },
               "value": 0,
               "min": 0,
@@ -1108,7 +1624,11 @@
           "label": {
             "en": "Brewing",
             "nl": "Zetten",
-            "de": "Zubereitung"
+            "de": "Zubereitung",
+            "da": "Tilberedning",
+            "fr": "Préparation",
+            "no": "Tilberedning",
+            "sv": "Tillredning"
           },
           "children": [
             {
@@ -1117,12 +1637,20 @@
               "label": {
                 "en": "Do not brew while the machine reports an alarm",
                 "nl": "Niet zetten zolang de machine een alarm geeft",
-                "de": "Nicht zubereiten, solange das Gerät einen Alarm meldet"
+                "de": "Nicht zubereiten, solange das Gerät einen Alarm meldet",
+                "da": "Tilbered ikke, mens maskinen melder en alarm",
+                "fr": "Ne pas préparer tant que la machine signale une alarme",
+                "no": "Ikke tilbered mens maskinen melder en alarm",
+                "sv": "Tillred inte så länge maskinen rapporterar ett larm"
               },
               "hint": {
                 "en": "When the machine asks for something (fill water, empty the drip tray or grounds container, insert the tray), is not ready yet or is switching off, the brew command is not sent and the button or flow action says why. An empty bean hopper does not stop a brew. Turn this off if a brew is refused while the machine itself can brew.",
                 "nl": "Vraagt de machine om iets (water bijvullen, lekbak of koffiedikbak legen, lekbak plaatsen), is hij nog niet klaar of schakelt hij uit, dan wordt de zetopdracht niet verstuurd en zegt de knop of flow-actie waarom. Een leeg bonenreservoir houdt het zetten niet tegen. Zet dit uit als een zetopdracht geweigerd wordt terwijl de machine zelf wel kan zetten.",
-                "de": "Verlangt das Gerät etwas (Wassertank füllen, Restwasserschale oder Kaffeesatzbehälter leeren, Restwasserschale einsetzen), ist es noch nicht bereit oder schaltet es sich aus, wird der Zubereitungsbefehl nicht gesendet, und die Taste oder Dann-Karte nennt den Grund. Ein leerer Bohnenbehälter hält die Zubereitung nicht auf. Schalte dies aus, wenn eine Zubereitung abgelehnt wird, obwohl das Gerät selbst zubereiten kann."
+                "de": "Verlangt das Gerät etwas (Wassertank füllen, Restwasserschale oder Kaffeesatzbehälter leeren, Restwasserschale einsetzen), ist es noch nicht bereit oder schaltet es sich aus, wird der Zubereitungsbefehl nicht gesendet, und die Taste oder Dann-Karte nennt den Grund. Ein leerer Bohnenbehälter hält die Zubereitung nicht auf. Schalte dies aus, wenn eine Zubereitung abgelehnt wird, obwohl das Gerät selbst zubereiten kann.",
+                "da": "Når maskinen beder om noget (fyld vandtanken, tøm drypbakken eller kaffegrumsbeholderen, sæt drypbakken i), ikke er klar endnu eller er ved at slukke, bliver tilberedningskommandoen ikke sendt, og knappen eller Så-kortet fortæller hvorfor. En tom bønnebeholder stopper ikke en tilberedning. Slå dette fra, hvis en tilberedning bliver afvist, selvom maskinen selv er klar til tilberedning.",
+                "fr": "Lorsque la machine demande une intervention (remplir le réservoir d’eau, vider le bac d’égouttage ou le récipient à marc de café, mettre le bac d’égouttage en place), n’est pas encore prête ou s’éteint, la commande de préparation n’est pas envoyée et le bouton ou la carte-alors en indique la raison. Un récipient à grains vide n’empêche pas la préparation. Désactivez cette option si une préparation est refusée alors que la machine elle-même peut préparer.",
+                "no": "Når maskinen ber om noe (fylle vanntanken, tømme restvannsskålen eller kaffegrutbeholderen, sette inn restvannsskålen), ikke er klar ennå eller holder på å slå seg av, blir tilberedningskommandoen ikke sendt, og knappen eller Så-kortet sier hvorfor. En tom bønnebeholder stopper ikke tilberedningen. Slå av dette hvis en tilberedning blir avvist mens maskinen selv kan tilberede.",
+                "sv": "När maskinen ber om något (fyll på vattentanken, töm droppbrickan eller kaffesumpbehållaren, sätt dit droppbrickan), inte är redo än eller håller på att stängas av, skickas inte tillredningskommandot och knappen eller Sedan-kortet talar om varför. En tom bönbehållare stoppar inte tillredningen. Stäng av detta om en tillredning avvisas fast maskinen själv kan tillreda."
               },
               "value": true
             }
@@ -1133,7 +1661,11 @@
           "label": {
             "en": "Statistics",
             "nl": "Statistieken",
-            "de": "Statistik"
+            "de": "Statistik",
+            "da": "Statistik",
+            "fr": "Statistiques",
+            "no": "Statistikk",
+            "sv": "Statistik"
           },
           "children": [
             {
@@ -1142,12 +1674,20 @@
               "label": {
                 "en": "Total brews",
                 "nl": "Totaal bereidingen",
-                "de": "Zubereitungen insgesamt"
+                "de": "Zubereitungen insgesamt",
+                "da": "Tilberedninger i alt",
+                "fr": "Préparations au total",
+                "no": "Tilberedninger totalt",
+                "sv": "Tillredningar totalt"
               },
               "hint": {
                 "en": "Lifetime brew count reported by the machine itself (@TR:32). Updated periodically; shows \"not supported by this machine\" if the machine doesn't answer this counter bank.",
                 "nl": "Totaal aantal bereidingen zoals de machine zelf rapporteert (@TR:32). Wordt periodiek bijgewerkt; toont \"niet ondersteund door deze machine\" als de machine deze teller niet beantwoordt.",
-                "de": "Gesamtzahl der Zubereitungen, wie sie das Gerät selbst meldet (@TR:32). Wird regelmäßig aktualisiert; zeigt „Von diesem Gerät nicht unterstützt“, wenn das Gerät auf diese Zählerabfrage nicht antwortet."
+                "de": "Gesamtzahl der Zubereitungen, wie sie das Gerät selbst meldet (@TR:32). Wird regelmäßig aktualisiert; zeigt „Von diesem Gerät nicht unterstützt“, wenn das Gerät auf diese Zählerabfrage nicht antwortet.",
+                "da": "Samlet antal tilberedninger, som maskinen selv melder (@TR:32). Opdateres jævnligt; viser »Understøttes ikke af denne maskine«, hvis maskinen ikke svarer på aflæsningen af denne tæller.",
+                "fr": "Nombre total de préparations indiqué par la machine elle-même (@TR:32). Actualisé régulièrement ; affiche « Non pris en charge par cette machine » si la machine ne répond pas à cette demande de compteur.",
+                "no": "Totalt antall tilberedninger som maskinen selv rapporterer (@TR:32). Oppdateres jevnlig; viser «Støttes ikke av denne maskinen» hvis maskinen ikke svarer på denne telleren.",
+                "sv": "Totalt antal tillredningar enligt maskinen själv (@TR:32). Uppdateras regelbundet; visar ”Stöds inte av den här maskinen” om maskinen inte svarar på den här räknaren."
               },
               "value": "—"
             },
@@ -1157,12 +1697,20 @@
               "label": {
                 "en": "Cleaning due",
                 "nl": "Reiniging nodig",
-                "de": "Reinigung fällig"
+                "de": "Reinigung fällig",
+                "da": "Rensning påkrævet",
+                "fr": "Nettoyage nécessaire",
+                "no": "Rengjøring nødvendig",
+                "sv": "Rengöring krävs"
               },
               "hint": {
                 "en": "Percent towards the next cleaning being due, as reported by the machine itself (@TG:C0). Higher means more due. Updated periodically; shows a dash if the machine doesn't track this or hasn't answered yet.",
                 "nl": "Percentage richting de volgende reiniging, zoals de machine zelf rapporteert (@TG:C0). Hoger betekent meer nodig. Wordt periodiek bijgewerkt; toont een streepje als de machine dit niet bijhoudt of nog niet heeft geantwoord.",
-                "de": "Fortschritt bis zur nächsten Reinigung in Prozent, vom Gerät selbst gemeldet (@TG:C0). Je höher der Wert, desto dringender. Wird regelmäßig aktualisiert; zeigt einen Strich, wenn das Gerät dies nicht erfasst oder noch nicht geantwortet hat."
+                "de": "Fortschritt bis zur nächsten Reinigung in Prozent, vom Gerät selbst gemeldet (@TG:C0). Je höher der Wert, desto dringender. Wird regelmäßig aktualisiert; zeigt einen Strich, wenn das Gerät dies nicht erfasst oder noch nicht geantwortet hat.",
+                "da": "Procent frem mod næste rensning, som maskinen selv melder (@TG:C0). Jo højere værdien er, desto mere haster det. Opdateres jævnligt; viser en streg, hvis maskinen ikke registrerer dette eller ikke har svaret endnu.",
+                "fr": "Avancement vers le prochain nettoyage, en pour cent, indiqué par la machine elle-même (@TG:C0). Plus la valeur est élevée, plus le nettoyage est urgent. Actualisé régulièrement ; affiche un tiret si la machine ne suit pas cette valeur ou n’a pas encore répondu.",
+                "no": "Hvor nær neste rengjøring er, i prosent, slik maskinen selv rapporterer det (@TG:C0). Jo høyere verdi, desto mer haster det. Oppdateres jevnlig; viser en strek hvis maskinen ikke registrerer dette eller ikke har svart ennå.",
+                "sv": "Hur nära nästa rengöring är, i procent, enligt maskinen själv (@TG:C0). Ju högre värde, desto mer brådskande. Uppdateras regelbundet; visar ett streck om maskinen inte håller reda på detta eller inte har svarat än."
               },
               "value": "—"
             },
@@ -1172,12 +1720,20 @@
               "label": {
                 "en": "Filter due",
                 "nl": "Filter nodig",
-                "de": "Filter fällig"
+                "de": "Filter fällig",
+                "da": "Filterskift påkrævet",
+                "fr": "Filtre à remplacer",
+                "no": "Filterskifte nødvendig",
+                "sv": "Filterbyte krävs"
               },
               "hint": {
                 "en": "Percent towards the water filter cartridge needing replacement, as reported by the machine itself (@TG:C0). Higher means more due. Updated periodically; shows a dash if the machine has no filter cartridge fitted or hasn't answered yet.",
                 "nl": "Percentage richting vervanging van de waterfilter-cartridge, zoals de machine zelf rapporteert (@TG:C0). Hoger betekent meer nodig. Wordt periodiek bijgewerkt; toont een streepje als de machine geen filtercartridge heeft of nog niet heeft geantwoord.",
-                "de": "Fortschritt bis zum nötigen Wechsel der Filterpatrone in Prozent, vom Gerät selbst gemeldet (@TG:C0). Je höher der Wert, desto dringender. Wird regelmäßig aktualisiert; zeigt einen Strich, wenn im Gerät keine Filterpatrone eingesetzt ist oder es noch nicht geantwortet hat."
+                "de": "Fortschritt bis zum nötigen Wechsel der Filterpatrone in Prozent, vom Gerät selbst gemeldet (@TG:C0). Je höher der Wert, desto dringender. Wird regelmäßig aktualisiert; zeigt einen Strich, wenn im Gerät keine Filterpatrone eingesetzt ist oder es noch nicht geantwortet hat.",
+                "da": "Procent frem mod udskiftning af filterpatronen, som maskinen selv melder (@TG:C0). Jo højere værdien er, desto mere haster det. Opdateres jævnligt; viser en streg, hvis der ikke er sat en filterpatron i maskinen, eller hvis maskinen ikke har svaret endnu.",
+                "fr": "Avancement vers le remplacement de la cartouche filtrante, en pour cent, indiqué par la machine elle-même (@TG:C0). Plus la valeur est élevée, plus le remplacement est urgent. Actualisé régulièrement ; affiche un tiret si aucune cartouche filtrante n’est en place dans la machine ou si celle-ci n’a pas encore répondu.",
+                "no": "Hvor nær neste filterskifte er, i prosent, slik maskinen selv rapporterer det (@TG:C0). Jo høyere verdi, desto mer haster det. Oppdateres jevnlig; viser en strek hvis maskinen ikke har noen filterpatron satt inn eller ikke har svart ennå.",
+                "sv": "Hur nära ett byte av filterpatronen är, i procent, enligt maskinen själv (@TG:C0). Ju högre värde, desto mer brådskande. Uppdateras regelbundet; visar ett streck om det inte sitter någon filterpatron i maskinen eller om maskinen inte har svarat än."
               },
               "value": "—"
             },
@@ -1187,12 +1743,20 @@
               "label": {
                 "en": "Descale due",
                 "nl": "Ontkalken nodig",
-                "de": "Entkalkung fällig"
+                "de": "Entkalkung fällig",
+                "da": "Afkalkning påkrævet",
+                "fr": "Détartrage nécessaire",
+                "no": "Avkalking nødvendig",
+                "sv": "Avkalkning krävs"
               },
               "hint": {
                 "en": "Percent towards descaling being due, as reported by the machine itself (@TG:C0). Higher means more due. Updated periodically; shows a dash if the machine doesn't track this or hasn't answered yet.",
                 "nl": "Percentage richting ontkalken, zoals de machine zelf rapporteert (@TG:C0). Hoger betekent meer nodig. Wordt periodiek bijgewerkt; toont een streepje als de machine dit niet bijhoudt of nog niet heeft geantwoord.",
-                "de": "Fortschritt bis zur nächsten Entkalkung in Prozent, vom Gerät selbst gemeldet (@TG:C0). Je höher der Wert, desto dringender. Wird regelmäßig aktualisiert; zeigt einen Strich, wenn das Gerät dies nicht erfasst oder noch nicht geantwortet hat."
+                "de": "Fortschritt bis zur nächsten Entkalkung in Prozent, vom Gerät selbst gemeldet (@TG:C0). Je höher der Wert, desto dringender. Wird regelmäßig aktualisiert; zeigt einen Strich, wenn das Gerät dies nicht erfasst oder noch nicht geantwortet hat.",
+                "da": "Procent frem mod næste afkalkning, som maskinen selv melder (@TG:C0). Jo højere værdien er, desto mere haster det. Opdateres jævnligt; viser en streg, hvis maskinen ikke registrerer dette eller ikke har svaret endnu.",
+                "fr": "Avancement vers le prochain détartrage, en pour cent, indiqué par la machine elle-même (@TG:C0). Plus la valeur est élevée, plus le détartrage est urgent. Actualisé régulièrement ; affiche un tiret si la machine ne suit pas cette valeur ou n’a pas encore répondu.",
+                "no": "Hvor nær neste avkalking er, i prosent, slik maskinen selv rapporterer det (@TG:C0). Jo høyere verdi, desto mer haster det. Oppdateres jevnlig; viser en strek hvis maskinen ikke registrerer dette eller ikke har svart ennå.",
+                "sv": "Hur nära nästa avkalkning är, i procent, enligt maskinen själv (@TG:C0). Ju högre värde, desto mer brådskande. Uppdateras regelbundet; visar ett streck om maskinen inte håller reda på detta eller inte har svarat än."
               },
               "value": "—"
             }
@@ -1208,17 +1772,29 @@
         "title": {
           "en": "Brew a product",
           "nl": "Zet een product",
-          "de": "Produkt zubereiten"
+          "de": "Produkt zubereiten",
+          "da": "Tilbered et produkt",
+          "fr": "Préparer un produit",
+          "no": "Tilbered et produkt",
+          "sv": "Tillred en produkt"
         },
         "titleFormatted": {
           "en": "Brew [[product]] at strength [[strength]], [[ml]] ml, milk [[milk]] s, temperature [[temperature]]",
           "nl": "Zet [[product]] op sterkte [[strength]], [[ml]] ml, melk [[milk]] s, temperatuur [[temperature]]",
-          "de": "[[product]] zubereiten mit Stärke [[strength]], [[ml]] ml, Milch [[milk]] Sek., Temperatur [[temperature]]"
+          "de": "[[product]] zubereiten mit Stärke [[strength]], [[ml]] ml, Milch [[milk]] Sek., Temperatur [[temperature]]",
+          "da": "Tilbered [[product]] med styrke [[strength]], [[ml]] ml, mælk [[milk]] sek., temperatur [[temperature]]",
+          "fr": "Préparer [[product]] avec l’intensité du café [[strength]], [[ml]] ml, lait [[milk]] s, température [[temperature]]",
+          "no": "Tilbered [[product]] med styrke [[strength]], [[ml]] ml, melk [[milk]] sek., temperatur [[temperature]]",
+          "sv": "Tillred [[product]] med styrka [[strength]], [[ml]] ml, mjölk [[milk]] sek., temperatur [[temperature]]"
         },
         "hint": {
           "en": "Milk is in seconds. An empty field uses the matching setting under Brew amounts & strength if there is one, otherwise Jura's standard for your model, not what you set on the machine itself. Ground coffee under Strength is experimental and only on the Jura C3: the machine should ask you to add the ground coffee. Only add it when it asks.",
           "nl": "Melk is in seconden. Een leeg veld gebruikt de bijbehorende instelling onder Zethoeveelheden & sterkte als die er is, anders de standaard van Jura voor je model, niet wat je op de machine zelf hebt ingesteld. Gemalen koffie bij Sterkte is experimenteel en alleen op de Jura C3: de machine zou moeten vragen om de gemalen koffie toe te voegen. Voeg het alleen toe als hij erom vraagt.",
-          "de": "Milch wird in Sekunden angegeben. Bei einem leeren Feld gilt die passende Einstellung unter „Mengen & Stärke“, falls es eine gibt, sonst der Standardwert von Jura für dein Modell, nicht das, was du am Gerät selbst eingestellt hast. Gemahlener Kaffee unter Stärke ist experimentell und nur bei der Jura C3 verfügbar: Das Gerät sollte dich bitten, den gemahlenen Kaffee einzufüllen. Fülle ihn nur ein, wenn es danach fragt."
+          "de": "Milch wird in Sekunden angegeben. Bei einem leeren Feld gilt die passende Einstellung unter „Mengen & Stärke“, falls es eine gibt, sonst der Standardwert von Jura für dein Modell, nicht das, was du am Gerät selbst eingestellt hast. Gemahlener Kaffee unter Stärke ist experimentell und nur bei der Jura C3 verfügbar: Das Gerät sollte dich bitten, den gemahlenen Kaffee einzufüllen. Fülle ihn nur ein, wenn es danach fragt.",
+          "da": "Mælk angives i sekunder. Er et felt tomt, bruges den tilsvarende indstilling under »Mængder og styrke«, hvis der findes en, ellers Juras standard for din model, ikke det, du har indstillet på selve maskinen. Muligheden »Kværnet kaffe« under Styrke er eksperimentel og findes kun på Jura C3: Maskinen bør bede dig om at fylde den kværnede kaffe i. Fyld den kun i, når maskinen beder om det.",
+          "fr": "Le lait est indiqué en secondes. Un champ vide utilise le paramètre correspondant sous « Quantités et intensité » s’il existe, sinon la valeur standard de Jura pour votre modèle, pas ce que vous avez réglé sur la machine elle-même. L’option « Café moulu » sous Intensité est expérimentale et n’est disponible que sur la Jura C3 : la machine devrait vous demander d’ajouter le café moulu. Ne l’ajoutez que lorsqu’elle le demande.",
+          "no": "Melk angis i sekunder. Et tomt felt bruker den tilhørende innstillingen under «Mengder og styrke» hvis den finnes, ellers Juras standard for modellen din, ikke det du har stilt inn på selve maskinen. Valget «Malt kaffe» under Styrke er eksperimentelt og finnes bare på Jura C3: maskinen skal da be deg om å fylle på malt kaffe. Fyll bare på når maskinen ber om det.",
+          "sv": "Mjölk anges i sekunder. Om ett fält lämnas tomt används motsvarande inställning under ”Mängder och styrka”, om det finns en, annars standardvärdet från Jura för din modell, inte det du har ställt in på själva maskinen. Malet kaffe under Styrka är experimentellt och finns bara på Jura C3: maskinen bör be dig att fylla på malet kaffe. Fyll bara på det när maskinen ber om det."
         },
         "args": [
           {
@@ -1232,7 +1808,11 @@
             "placeholder": {
               "en": "Choose a product",
               "nl": "Kies een product",
-              "de": "Produkt wählen"
+              "de": "Produkt wählen",
+              "da": "Vælg et produkt",
+              "fr": "Choisir un produit",
+              "no": "Velg et produkt",
+              "sv": "Välj en produkt"
             }
           },
           {
@@ -1242,7 +1822,11 @@
             "placeholder": {
               "en": "Strength (default)",
               "nl": "Sterkte (standaard)",
-              "de": "Stärke (Standard)"
+              "de": "Stärke (Standard)",
+              "da": "Styrke (standard)",
+              "fr": "Intensité (par défaut)",
+              "no": "Styrke (standard)",
+              "sv": "Styrka (standard)"
             }
           },
           {
@@ -1255,12 +1839,20 @@
             "title": {
               "en": "Amount (ml)",
               "nl": "Hoeveelheid (ml)",
-              "de": "Menge (ml)"
+              "de": "Menge (ml)",
+              "da": "Mængde (ml)",
+              "fr": "Quantité (ml)",
+              "no": "Mengde (ml)",
+              "sv": "Mängd (ml)"
             },
             "placeholder": {
               "en": "default",
               "nl": "standaard",
-              "de": "Standard"
+              "de": "Standard",
+              "da": "standard",
+              "fr": "par défaut",
+              "no": "standard",
+              "sv": "standard"
             }
           },
           {
@@ -1273,12 +1865,20 @@
             "title": {
               "en": "Milk (seconds)",
               "nl": "Melk (seconden)",
-              "de": "Milch (Sek.)"
+              "de": "Milch (Sek.)",
+              "da": "Mælk (sek.)",
+              "fr": "Lait (secondes)",
+              "no": "Melk (sek.)",
+              "sv": "Mjölk (sek.)"
             },
             "placeholder": {
               "en": "default",
               "nl": "standaard",
-              "de": "Standard"
+              "de": "Standard",
+              "da": "standard",
+              "fr": "par défaut",
+              "no": "standard",
+              "sv": "standard"
             }
           },
           {
@@ -1288,7 +1888,11 @@
             "placeholder": {
               "en": "Temperature (default)",
               "nl": "Temperatuur (standaard)",
-              "de": "Temperatur (Standard)"
+              "de": "Temperatur (Standard)",
+              "da": "Temperatur (standard)",
+              "fr": "Température (par défaut)",
+              "no": "Temperatur (standard)",
+              "sv": "Temperatur (standard)"
             }
           }
         ]
@@ -1298,17 +1902,29 @@
         "title": {
           "en": "Brew a product several times",
           "nl": "Zet een product meerdere keren",
-          "de": "Produkt mehrmals zubereiten"
+          "de": "Produkt mehrmals zubereiten",
+          "da": "Tilbered et produkt flere gange",
+          "fr": "Préparer un produit plusieurs fois",
+          "no": "Tilbered et produkt flere ganger",
+          "sv": "Tillred en produkt flera gånger"
         },
         "titleFormatted": {
           "en": "Brew [[product]] [[count]] times at strength [[strength]], [[ml]] ml, milk [[milk]] s, temperature [[temperature]]",
           "nl": "Zet [[count]] keer [[product]] op sterkte [[strength]], [[ml]] ml, melk [[milk]] s, temperatuur [[temperature]]",
-          "de": "[[count]] Mal [[product]] zubereiten mit Stärke [[strength]], [[ml]] ml, Milch [[milk]] Sek., Temperatur [[temperature]]"
+          "de": "[[count]] Mal [[product]] zubereiten mit Stärke [[strength]], [[ml]] ml, Milch [[milk]] Sek., Temperatur [[temperature]]",
+          "da": "Tilbered [[product]] [[count]] gange med styrke [[strength]], [[ml]] ml, mælk [[milk]] sek., temperatur [[temperature]]",
+          "fr": "Préparer [[product]] [[count]] fois avec l’intensité du café [[strength]], [[ml]] ml, lait [[milk]] s, température [[temperature]]",
+          "no": "Tilbered [[product]] [[count]] ganger med styrke [[strength]], [[ml]] ml, melk [[milk]] sek., temperatur [[temperature]]",
+          "sv": "Tillred [[product]] [[count]] gånger med styrka [[strength]], [[ml]] ml, mjölk [[milk]] sek., temperatur [[temperature]]"
         },
         "hint": {
           "en": "Brews the first cup right away; the card is done as soon as the machine accepts it. The app then brews each next cup as soon as the machine is ready again, with no pause in between. The series stops early when the machine needs attention, switches off, or is not ready again within 4 minutes after it accepted a cup, when a brew command fails, and when the app or Homey restarts. Use the trigger A brew series ended to act on the outcome. Do not start this card from the Machine became ready to brew trigger. Every cup goes into whatever is under the spout. Milk is in seconds. An empty field uses the matching setting under Brew amounts & strength if there is one, otherwise Jura's standard for your model, not what you set on the machine itself.",
           "nl": "Zet de eerste kop meteen; de kaart is klaar zodra de machine die aanneemt. Daarna zet de app elke volgende kop zodra de machine weer klaar is, zonder pauze ertussen. De reeks stopt eerder als de machine om iets vraagt, uitschakelt of niet binnen 4 minuten na het aannemen van een kop weer klaar is, als een zetopdracht mislukt, en als de app of Homey herstart. Gebruik de trigger Een zetreeks is afgelopen om op de uitkomst te reageren. Start deze kaart niet vanuit de trigger Machine werd klaar om te zetten. Elke kop komt in wat er onder de uitloop staat. Melk is in seconden. Een leeg veld gebruikt de bijbehorende instelling onder Zethoeveelheden & sterkte als die er is, anders de standaard van Jura voor je model, niet wat je op de machine zelf hebt ingesteld.",
-          "de": "Bereitet die erste Tasse sofort zu; die Karte ist abgeschlossen, sobald das Gerät diese Tasse annimmt. Danach bereitet die App jede weitere Tasse zu, sobald das Gerät wieder bereit ist, ohne Pause dazwischen. Die Serie stoppt vorzeitig, wenn das Gerät etwas verlangt, sich ausschaltet oder nach dem Annehmen einer Tasse nicht innerhalb von 4 Minuten wieder bereit ist, wenn ein Zubereitungsbefehl fehlschlägt oder wenn die App oder Homey neu startet. Nutze die Wenn-Karte „Eine Zubereitungsserie ist beendet“, um auf das Ergebnis zu reagieren. Starte diese Karte nicht über die Wenn-Karte „Gerät ist jetzt bereit zur Zubereitung“. Jede Tasse landet in dem, was unter dem Auslauf steht. Milch wird in Sekunden angegeben. Bei einem leeren Feld gilt die passende Einstellung unter „Mengen & Stärke“, falls es eine gibt, sonst der Standardwert von Jura für dein Modell, nicht das, was du am Gerät selbst eingestellt hast."
+          "de": "Bereitet die erste Tasse sofort zu; die Karte ist abgeschlossen, sobald das Gerät diese Tasse annimmt. Danach bereitet die App jede weitere Tasse zu, sobald das Gerät wieder bereit ist, ohne Pause dazwischen. Die Serie stoppt vorzeitig, wenn das Gerät etwas verlangt, sich ausschaltet oder nach dem Annehmen einer Tasse nicht innerhalb von 4 Minuten wieder bereit ist, wenn ein Zubereitungsbefehl fehlschlägt oder wenn die App oder Homey neu startet. Nutze die Wenn-Karte „Eine Zubereitungsserie ist beendet“, um auf das Ergebnis zu reagieren. Starte diese Karte nicht über die Wenn-Karte „Gerät ist jetzt bereit zur Zubereitung“. Jede Tasse landet in dem, was unter dem Auslauf steht. Milch wird in Sekunden angegeben. Bei einem leeren Feld gilt die passende Einstellung unter „Mengen & Stärke“, falls es eine gibt, sonst der Standardwert von Jura für dein Modell, nicht das, was du am Gerät selbst eingestellt hast.",
+          "da": "Tilbereder den første kop med det samme; kortet er færdigt, så snart maskinen accepterer koppen. Derefter tilbereder appen hver efterfølgende kop, så snart maskinen er klar igen, uden pause imellem. Serien stopper før tid, hvis maskinen beder om noget, slukker eller ikke er klar igen inden for 4 minutter efter at have accepteret en kop, hvis en tilberedningskommando mislykkes, og hvis appen eller Homey genstarter. Brug Når-kortet »En tilberedningsserie er slut« til at reagere på resultatet. Start ikke dette kort fra Når-kortet »Maskinen er blevet klar til tilberedning«. Hver kop havner i det, der står under udløbet. Mælk angives i sekunder. Er et felt tomt, bruges den tilsvarende indstilling under »Mængder og styrke«, hvis der findes en, ellers Juras standard for din model, ikke det, du har indstillet på selve maskinen.",
+          "fr": "Prépare immédiatement la première tasse ; la carte est terminée dès que la machine l’accepte. L’application prépare ensuite chaque tasse suivante dès que la machine est de nouveau prête, sans pause entre deux tasses. La série s’arrête avant la fin si la machine demande une intervention, s’éteint ou n’est pas redevenue prête dans les 4 minutes qui suivent l’acceptation d’une tasse, si une commande de préparation échoue ou si l’application ou Homey redémarre. Utilisez la carte-quand « Une série de préparations est terminée » pour réagir au résultat. Ne lancez pas cette carte depuis la carte-quand « La machine est maintenant prête à préparer ». Chaque tasse coule dans ce qui se trouve sous l’écoulement. Le lait est indiqué en secondes. Un champ vide utilise le paramètre correspondant sous « Quantités et intensité » s’il existe, sinon la valeur standard de Jura pour votre modèle, pas ce que vous avez réglé sur la machine elle-même.",
+          "no": "Tilbereder den første koppen med en gang; kortet er ferdig så snart maskinen godtar den. Deretter tilbereder appen hver påfølgende kopp så snart maskinen er klar igjen, uten pause imellom. Serien stopper før tiden når maskinen krever oppmerksomhet, slår seg av eller ikke er klar igjen innen 4 minutter etter at den godtok en kopp, når en tilberedningskommando mislykkes, og når appen eller Homey starter på nytt. Bruk Når-kortet «En tilberedningsserie er avsluttet» for å reagere på utfallet. Ikke start dette kortet fra Når-kortet «Maskinen ble klar til tilberedning». Hver kopp havner i det som står under utløpet. Melk angis i sekunder. Et tomt felt bruker den tilhørende innstillingen under «Mengder og styrke» hvis den finnes, ellers Juras standard for modellen din, ikke det du har stilt inn på selve maskinen.",
+          "sv": "Tillreder den första koppen direkt; kortet är klart så snart maskinen accepterar den. Sedan tillreder appen varje följande kopp så snart maskinen är redo igen, utan paus emellan. Serien stoppas i förtid när maskinen behöver åtgärdas, stängs av eller inte är redo igen inom 4 minuter efter att den accepterade en kopp, när ett tillredningskommando misslyckas och när appen eller Homey startas om. Använd När-kortet ”En tillredningsserie har avslutats” för att reagera på resultatet. Starta inte det här kortet från När-kortet ”Maskinen är nu redo för tillredning”. Varje kopp hamnar i det som står under utloppet. Mjölk anges i sekunder. Om ett fält lämnas tomt används motsvarande inställning under ”Mängder och styrka”, om det finns en, annars standardvärdet från Jura för din modell, inte det du har ställt in på själva maskinen."
         },
         "args": [
           {
@@ -1322,7 +1938,11 @@
             "placeholder": {
               "en": "Choose a product",
               "nl": "Kies een product",
-              "de": "Produkt wählen"
+              "de": "Produkt wählen",
+              "da": "Vælg et produkt",
+              "fr": "Choisir un produit",
+              "no": "Velg et produkt",
+              "sv": "Välj en produkt"
             }
           },
           {
@@ -1331,7 +1951,7 @@
             "min": 1,
             "max": 10,
             "step": 1,
-            "placeholder": { "en": "3", "nl": "3", "de": "3" }
+            "placeholder": { "en": "3", "nl": "3", "de": "3", "da": "3", "fr": "3", "no": "3", "sv": "3" }
           },
           {
             "name": "strength",
@@ -1340,7 +1960,11 @@
             "placeholder": {
               "en": "Strength (default)",
               "nl": "Sterkte (standaard)",
-              "de": "Stärke (Standard)"
+              "de": "Stärke (Standard)",
+              "da": "Styrke (standard)",
+              "fr": "Intensité (par défaut)",
+              "no": "Styrke (standard)",
+              "sv": "Styrka (standard)"
             }
           },
           {
@@ -1353,12 +1977,20 @@
             "title": {
               "en": "Amount (ml)",
               "nl": "Hoeveelheid (ml)",
-              "de": "Menge (ml)"
+              "de": "Menge (ml)",
+              "da": "Mængde (ml)",
+              "fr": "Quantité (ml)",
+              "no": "Mengde (ml)",
+              "sv": "Mängd (ml)"
             },
             "placeholder": {
               "en": "default",
               "nl": "standaard",
-              "de": "Standard"
+              "de": "Standard",
+              "da": "standard",
+              "fr": "par défaut",
+              "no": "standard",
+              "sv": "standard"
             }
           },
           {
@@ -1371,12 +2003,20 @@
             "title": {
               "en": "Milk (seconds)",
               "nl": "Melk (seconden)",
-              "de": "Milch (Sek.)"
+              "de": "Milch (Sek.)",
+              "da": "Mælk (sek.)",
+              "fr": "Lait (secondes)",
+              "no": "Melk (sek.)",
+              "sv": "Mjölk (sek.)"
             },
             "placeholder": {
               "en": "default",
               "nl": "standaard",
-              "de": "Standard"
+              "de": "Standard",
+              "da": "standard",
+              "fr": "par défaut",
+              "no": "standard",
+              "sv": "standard"
             }
           },
           {
@@ -1386,7 +2026,11 @@
             "placeholder": {
               "en": "Temperature (default)",
               "nl": "Temperatuur (standaard)",
-              "de": "Temperatur (Standard)"
+              "de": "Temperatur (Standard)",
+              "da": "Temperatur (standard)",
+              "fr": "Température (par défaut)",
+              "no": "Temperatur (standard)",
+              "sv": "Temperatur (standard)"
             }
           }
         ]
@@ -1396,12 +2040,20 @@
         "title": {
           "en": "Stop the brew series",
           "nl": "Stop de zetreeks",
-          "de": "Zubereitungsserie stoppen"
+          "de": "Zubereitungsserie stoppen",
+          "da": "Stop tilberedningsserien",
+          "fr": "Arrêter la série de préparations",
+          "no": "Stopp tilberedningsserien",
+          "sv": "Stoppa tillredningsserien"
         },
         "hint": {
           "en": "Stops a running brew series: no further cup is sent. A cup that is already being brewed is not stopped.",
           "nl": "Stopt een lopende zetreeks: er wordt geen volgende kop meer gestuurd. Een kop die al gezet wordt, stopt niet.",
-          "de": "Stoppt eine laufende Zubereitungsserie: Es wird keine weitere Tasse gestartet. Eine Tasse, die gerade zubereitet wird, wird nicht gestoppt."
+          "de": "Stoppt eine laufende Zubereitungsserie: Es wird keine weitere Tasse gestartet. Eine Tasse, die gerade zubereitet wird, wird nicht gestoppt.",
+          "da": "Stopper en igangværende tilberedningsserie, så der ikke bliver lavet flere kopper. En kop, der allerede er ved at blive tilberedt, bliver ikke stoppet.",
+          "fr": "Arrête une série de préparations en cours : aucune autre tasse n’est envoyée. Une tasse déjà en cours de préparation n’est pas interrompue.",
+          "no": "Stopper en pågående tilberedningsserie: ingen flere kopper blir startet. En kopp som allerede tilberedes, blir ikke stoppet.",
+          "sv": "Stoppar en pågående tillredningsserie: inga fler koppar skickas. En kopp som redan håller på att tillredas stoppas inte."
         },
         "args": [
           {
@@ -1418,7 +2070,11 @@
         "title": {
           "en": "Beans alarm turned on",
           "nl": "Bonen-alarm ging aan",
-          "de": "Bohnen-Alarm ist jetzt an"
+          "de": "Bohnen-Alarm ist jetzt an",
+          "da": "Bønnealarmen blev slået til",
+          "fr": "Alarme de grains activée",
+          "no": "Bønnealarmen ble slått på",
+          "sv": "Bönlarmet aktiverat"
         },
         "args": [
           {
@@ -1433,7 +2089,11 @@
         "title": {
           "en": "Beans alarm turned off",
           "nl": "Bonen-alarm ging uit",
-          "de": "Bohnen-Alarm ist jetzt aus"
+          "de": "Bohnen-Alarm ist jetzt aus",
+          "da": "Bønnealarmen blev slået fra",
+          "fr": "Alarme de grains désactivée",
+          "no": "Bønnealarmen ble slått av",
+          "sv": "Bönlarmet avaktiverat"
         },
         "args": [
           {
@@ -1448,7 +2108,11 @@
         "title": {
           "en": "Tray became full",
           "nl": "Lekbak werd vol",
-          "de": "Restwasserschale ist voll geworden"
+          "de": "Restwasserschale ist voll geworden",
+          "da": "Drypbakken er blevet fuld",
+          "fr": "Le bac d’égouttage s’est rempli",
+          "no": "Restvannsskålen ble full",
+          "sv": "Droppbrickan blev full"
         },
         "args": [
           {
@@ -1463,7 +2127,11 @@
         "title": {
           "en": "Tray was emptied",
           "nl": "Lekbak werd geleegd",
-          "de": "Restwasserschale wurde geleert"
+          "de": "Restwasserschale wurde geleert",
+          "da": "Drypbakken blev tømt",
+          "fr": "Le bac d’égouttage a été vidé",
+          "no": "Restvannsskålen ble tømt",
+          "sv": "Droppbrickan tömdes"
         },
         "args": [
           {
@@ -1478,7 +2146,11 @@
         "title": {
           "en": "Tray was removed",
           "nl": "Lekbak werd verwijderd",
-          "de": "Restwasserschale wurde entnommen"
+          "de": "Restwasserschale wurde entnommen",
+          "da": "Drypbakken blev taget ud",
+          "fr": "Le bac d’égouttage a été retiré",
+          "no": "Restvannsskålen ble fjernet",
+          "sv": "Droppbrickan togs bort"
         },
         "args": [
           {
@@ -1493,7 +2165,11 @@
         "title": {
           "en": "Tray was reinserted",
           "nl": "Lekbak werd teruggeplaatst",
-          "de": "Restwasserschale wurde wieder eingesetzt"
+          "de": "Restwasserschale wurde wieder eingesetzt",
+          "da": "Drypbakken blev sat i igen",
+          "fr": "Le bac d’égouttage a été remis en place",
+          "no": "Restvannsskålen ble satt inn igjen",
+          "sv": "Droppbrickan sattes tillbaka"
         },
         "args": [
           {
@@ -1508,7 +2184,11 @@
         "title": {
           "en": "Outlet was removed",
           "nl": "Uitloop werd verwijderd",
-          "de": "Auslauf wurde entfernt"
+          "de": "Auslauf wurde entfernt",
+          "da": "Udløbet blev fjernet",
+          "fr": "L’écoulement a été retiré",
+          "no": "Utløpet ble fjernet",
+          "sv": "Utloppet togs bort"
         },
         "args": [
           {
@@ -1523,7 +2203,11 @@
         "title": {
           "en": "Outlet was reattached",
           "nl": "Uitloop werd teruggeplaatst",
-          "de": "Auslauf wurde wieder angebracht"
+          "de": "Auslauf wurde wieder angebracht",
+          "da": "Udløbet blev sat på igen",
+          "fr": "L’écoulement a été remis en place",
+          "no": "Utløpet ble satt på igjen",
+          "sv": "Utloppet sattes tillbaka"
         },
         "args": [
           {
@@ -1538,7 +2222,11 @@
         "title": {
           "en": "Rear cover was removed",
           "nl": "Achterklep werd verwijderd",
-          "de": "Rückwand wurde entfernt"
+          "de": "Rückwand wurde entfernt",
+          "da": "Bagpladen blev fjernet",
+          "fr": "Le cache arrière a été retiré",
+          "no": "Bakdekselet ble fjernet",
+          "sv": "Bakre luckan togs bort"
         },
         "args": [
           {
@@ -1553,7 +2241,11 @@
         "title": {
           "en": "Rear cover was reattached",
           "nl": "Achterklep werd teruggeplaatst",
-          "de": "Rückwand wurde wieder angebracht"
+          "de": "Rückwand wurde wieder angebracht",
+          "da": "Bagpladen blev sat på igen",
+          "fr": "Le cache arrière a été remis en place",
+          "no": "Bakdekselet ble satt på igjen",
+          "sv": "Bakre luckan sattes tillbaka"
         },
         "args": [
           {
@@ -1568,12 +2260,20 @@
         "title": {
           "en": "Cleaning due % crossed above a value",
           "nl": "Reiniging-% kwam boven een waarde",
-          "de": "„Reinigung fällig“ (%) ist über einen Wert gestiegen"
+          "de": "„Reinigung fällig“ (%) ist über einen Wert gestiegen",
+          "da": "»Rensning påkrævet« (%) er steget over en værdi",
+          "fr": "« Nettoyage nécessaire » (%) passe au-dessus d’une valeur",
+          "no": "«Rengjøring nødvendig» (%) steg over en verdi",
+          "sv": "”Rengöring krävs” (%) har stigit över ett värde"
         },
         "titleFormatted": {
           "en": "Cleaning due crossed above [[threshold]]%",
           "nl": "Reiniging nodig kwam boven [[threshold]]%",
-          "de": "„Reinigung fällig“ ist auf über [[threshold]] % gestiegen"
+          "de": "„Reinigung fällig“ ist auf über [[threshold]] % gestiegen",
+          "da": "»Rensning påkrævet« er steget til over [[threshold]] %",
+          "fr": "« Nettoyage nécessaire » passe au-dessus de [[threshold]] %",
+          "no": "«Rengjøring nødvendig» steg over [[threshold]] %",
+          "sv": "”Rengöring krävs” har stigit över [[threshold]] %"
         },
         "args": [
           {
@@ -1587,14 +2287,14 @@
             "min": 0,
             "max": 100,
             "step": 1,
-            "placeholder": { "en": "80", "nl": "80", "de": "80" }
+            "placeholder": { "en": "80", "nl": "80", "de": "80", "da": "80", "fr": "80", "no": "80", "sv": "80" }
           }
         ],
         "tokens": [
           {
             "name": "value",
             "type": "number",
-            "title": { "en": "Percent", "nl": "Percentage", "de": "Prozent" }
+            "title": { "en": "Percent", "nl": "Percentage", "de": "Prozent", "da": "Procent", "fr": "Pourcentage", "no": "Prosent", "sv": "Procent" }
           }
         ]
       },
@@ -1603,12 +2303,20 @@
         "title": {
           "en": "Filter due % crossed above a value",
           "nl": "Filter-% kwam boven een waarde",
-          "de": "„Filter fällig“ (%) ist über einen Wert gestiegen"
+          "de": "„Filter fällig“ (%) ist über einen Wert gestiegen",
+          "da": "»Filterskift påkrævet« (%) er steget over en værdi",
+          "fr": "« Filtre à remplacer » (%) passe au-dessus d’une valeur",
+          "no": "«Filterskifte nødvendig» (%) steg over en verdi",
+          "sv": "”Filterbyte krävs” (%) har stigit över ett värde"
         },
         "titleFormatted": {
           "en": "Filter due crossed above [[threshold]]%",
           "nl": "Filter nodig kwam boven [[threshold]]%",
-          "de": "„Filter fällig“ ist auf über [[threshold]] % gestiegen"
+          "de": "„Filter fällig“ ist auf über [[threshold]] % gestiegen",
+          "da": "»Filterskift påkrævet« er steget til over [[threshold]] %",
+          "fr": "« Filtre à remplacer » passe au-dessus de [[threshold]] %",
+          "no": "«Filterskifte nødvendig» steg over [[threshold]] %",
+          "sv": "”Filterbyte krävs” har stigit över [[threshold]] %"
         },
         "args": [
           {
@@ -1622,14 +2330,14 @@
             "min": 0,
             "max": 100,
             "step": 1,
-            "placeholder": { "en": "80", "nl": "80", "de": "80" }
+            "placeholder": { "en": "80", "nl": "80", "de": "80", "da": "80", "fr": "80", "no": "80", "sv": "80" }
           }
         ],
         "tokens": [
           {
             "name": "value",
             "type": "number",
-            "title": { "en": "Percent", "nl": "Percentage", "de": "Prozent" }
+            "title": { "en": "Percent", "nl": "Percentage", "de": "Prozent", "da": "Procent", "fr": "Pourcentage", "no": "Prosent", "sv": "Procent" }
           }
         ]
       },
@@ -1638,12 +2346,20 @@
         "title": {
           "en": "Descale due % crossed above a value",
           "nl": "Ontkalken-% kwam boven een waarde",
-          "de": "„Entkalkung fällig“ (%) ist über einen Wert gestiegen"
+          "de": "„Entkalkung fällig“ (%) ist über einen Wert gestiegen",
+          "da": "»Afkalkning påkrævet« (%) er steget over en værdi",
+          "fr": "« Détartrage nécessaire » (%) passe au-dessus d’une valeur",
+          "no": "«Avkalking nødvendig» (%) steg over en verdi",
+          "sv": "”Avkalkning krävs” (%) har stigit över ett värde"
         },
         "titleFormatted": {
           "en": "Descale due crossed above [[threshold]]%",
           "nl": "Ontkalken nodig kwam boven [[threshold]]%",
-          "de": "„Entkalkung fällig“ ist auf über [[threshold]] % gestiegen"
+          "de": "„Entkalkung fällig“ ist auf über [[threshold]] % gestiegen",
+          "da": "»Afkalkning påkrævet« er steget til over [[threshold]] %",
+          "fr": "« Détartrage nécessaire » passe au-dessus de [[threshold]] %",
+          "no": "«Avkalking nødvendig» steg over [[threshold]] %",
+          "sv": "”Avkalkning krävs” har stigit över [[threshold]] %"
         },
         "args": [
           {
@@ -1657,14 +2373,14 @@
             "min": 0,
             "max": 100,
             "step": 1,
-            "placeholder": { "en": "80", "nl": "80", "de": "80" }
+            "placeholder": { "en": "80", "nl": "80", "de": "80", "da": "80", "fr": "80", "no": "80", "sv": "80" }
           }
         ],
         "tokens": [
           {
             "name": "value",
             "type": "number",
-            "title": { "en": "Percent", "nl": "Percentage", "de": "Prozent" }
+            "title": { "en": "Percent", "nl": "Percentage", "de": "Prozent", "da": "Procent", "fr": "Pourcentage", "no": "Prosent", "sv": "Procent" }
           }
         ]
       },
@@ -1673,12 +2389,20 @@
         "title": {
           "en": "Cleaning finished",
           "nl": "Reinigen klaar",
-          "de": "Reinigung beendet"
+          "de": "Reinigung beendet",
+          "da": "Rensningen er færdig",
+          "fr": "Nettoyage terminé",
+          "no": "Rengjøring fullført",
+          "sv": "Rengöringen är klar"
         },
         "hint": {
           "en": "Fires once when the machine resets its cleaning percentage after the programme, usually shortly after it ends. If Homey was not connected then, it fires as soon as the app reads the machine again.",
           "nl": "Gaat één keer af als de machine na het programma het reinigingspercentage terugzet, meestal kort na het einde. Was Homey toen niet verbonden, dan gaat hij af zodra de app de machine weer uitleest.",
-          "de": "Wird einmal ausgelöst, wenn das Gerät nach dem Programm den Prozentwert der Reinigung zurücksetzt, meist kurz nach dem Ende. War Homey zu diesem Zeitpunkt nicht verbunden, wird die Karte ausgelöst, sobald die App das Gerät wieder ausliest."
+          "de": "Wird einmal ausgelöst, wenn das Gerät nach dem Programm den Prozentwert der Reinigung zurücksetzt, meist kurz nach dem Ende. War Homey zu diesem Zeitpunkt nicht verbunden, wird die Karte ausgelöst, sobald die App das Gerät wieder ausliest.",
+          "da": "Udløses én gang, når maskinen nulstiller procentværdien for rensning efter programmet, som regel kort efter at det er slut. Hvis Homey ikke var forbundet på det tidspunkt, udløses kortet, så snart appen aflæser maskinen igen.",
+          "fr": "Se déclenche une fois lorsque la machine remet à zéro son pourcentage de nettoyage après le programme, généralement peu après la fin de celui-ci. Si Homey n’était pas connecté à ce moment-là, la carte se déclenche dès que l’application lit de nouveau la machine.",
+          "no": "Utløses én gang når maskinen nullstiller rengjøringsprosenten etter programmet, vanligvis kort tid etter at det er ferdig. Hvis Homey ikke var tilkoblet da, utløses kortet så snart appen leser av maskinen igjen.",
+          "sv": "Utlöses en gång när maskinen nollställer procentvärdet för rengöring efter programmet, oftast strax efter att det är slut. Om Homey inte hade någon anslutning till maskinen då, utlöses kortet så snart appen läser av maskinen igen."
         },
         "args": [
           {
@@ -1693,12 +2417,20 @@
         "title": {
           "en": "Descaling finished",
           "nl": "Ontkalken klaar",
-          "de": "Entkalkung beendet"
+          "de": "Entkalkung beendet",
+          "da": "Afkalkningen er færdig",
+          "fr": "Détartrage terminé",
+          "no": "Avkalking fullført",
+          "sv": "Avkalkningen är klar"
         },
         "hint": {
           "en": "Fires once when the machine resets its descaling percentage after the programme, usually shortly after it ends. If Homey was not connected then, it fires as soon as the app reads the machine again.",
           "nl": "Gaat één keer af als de machine na het programma het ontkalkpercentage terugzet, meestal kort na het einde. Was Homey toen niet verbonden, dan gaat hij af zodra de app de machine weer uitleest.",
-          "de": "Wird einmal ausgelöst, wenn das Gerät nach dem Programm den Prozentwert der Entkalkung zurücksetzt, meist kurz nach dem Ende. War Homey zu diesem Zeitpunkt nicht verbunden, wird die Karte ausgelöst, sobald die App das Gerät wieder ausliest."
+          "de": "Wird einmal ausgelöst, wenn das Gerät nach dem Programm den Prozentwert der Entkalkung zurücksetzt, meist kurz nach dem Ende. War Homey zu diesem Zeitpunkt nicht verbunden, wird die Karte ausgelöst, sobald die App das Gerät wieder ausliest.",
+          "da": "Udløses én gang, når maskinen nulstiller procentværdien for afkalkning efter programmet, som regel kort efter at det er slut. Hvis Homey ikke var forbundet på det tidspunkt, udløses kortet, så snart appen aflæser maskinen igen.",
+          "fr": "Se déclenche une fois lorsque la machine remet à zéro son pourcentage de détartrage après le programme, généralement peu après la fin de celui-ci. Si Homey n’était pas connecté à ce moment-là, la carte se déclenche dès que l’application lit de nouveau la machine.",
+          "no": "Utløses én gang når maskinen nullstiller avkalkingsprosenten etter programmet, vanligvis kort tid etter at det er ferdig. Hvis Homey ikke var tilkoblet da, utløses kortet så snart appen leser av maskinen igjen.",
+          "sv": "Utlöses en gång när maskinen nollställer procentvärdet för avkalkning efter programmet, oftast strax efter att det är slut. Om Homey inte hade någon anslutning till maskinen då, utlöses kortet så snart appen läser av maskinen igen."
         },
         "args": [
           {
@@ -1713,12 +2445,20 @@
         "title": {
           "en": "Machine became ready to brew",
           "nl": "Machine werd klaar om te zetten",
-          "de": "Gerät ist jetzt bereit zur Zubereitung"
+          "de": "Gerät ist jetzt bereit zur Zubereitung",
+          "da": "Maskinen er blevet klar til tilberedning",
+          "fr": "La machine est maintenant prête à préparer",
+          "no": "Maskinen ble klar til tilberedning",
+          "sv": "Maskinen är nu redo för tillredning"
         },
         "hint": {
           "en": "Fires once when the machine has been ready for a few seconds, for example after a drink, a rinse, a solved alarm or switching it on. It does not fire when the app or Homey starts.",
           "nl": "Gaat één keer af als de machine een paar seconden klaar is, bijvoorbeeld na een drankje, een spoeling, een opgelost alarm of het aanzetten. Niet bij het starten van de app of van Homey.",
-          "de": "Wird einmal ausgelöst, sobald das Gerät seit einigen Sekunden bereit ist, zum Beispiel nach einem Getränk, einer Spülung, einem behobenen Alarm oder dem Einschalten. Nicht, wenn die App oder Homey startet."
+          "de": "Wird einmal ausgelöst, sobald das Gerät seit einigen Sekunden bereit ist, zum Beispiel nach einem Getränk, einer Spülung, einem behobenen Alarm oder dem Einschalten. Nicht, wenn die App oder Homey startet.",
+          "da": "Udløses én gang, når maskinen har været klar i nogle sekunder, for eksempel efter en drik, en skylning, efter at en alarm er løst, eller når den er blevet tændt. Udløses ikke, når appen eller Homey starter.",
+          "fr": "Se déclenche une fois lorsque la machine est prête depuis quelques secondes, par exemple après une boisson, un rinçage, une alarme résolue ou sa mise en marche. Ne se déclenche pas au démarrage de l’application ou de Homey.",
+          "no": "Utløses én gang når maskinen har vært klar i noen sekunder, for eksempel etter en drikk, en skylling, en alarm som er løst eller etter at den ble slått på. Utløses ikke når appen eller Homey starter.",
+          "sv": "Utlöses en gång när maskinen har varit redo i några sekunder, till exempel efter en dryck, en sköljning, ett åtgärdat larm eller när den har slagits på. Utlöses inte när appen eller Homey startar."
         },
         "args": [
           {
@@ -1733,12 +2473,20 @@
         "title": {
           "en": "A brew series ended",
           "nl": "Een zetreeks is afgelopen",
-          "de": "Eine Zubereitungsserie ist beendet"
+          "de": "Eine Zubereitungsserie ist beendet",
+          "da": "En tilberedningsserie er slut",
+          "fr": "Une série de préparations est terminée",
+          "no": "En tilberedningsserie er avsluttet",
+          "sv": "En tillredningsserie har avslutats"
         },
         "hint": {
           "en": "Fires once per series, when the machine accepted the last cup or when the series stopped early, but not when the app or Homey restarts. The reason says why.",
           "nl": "Gaat een keer af per reeks: als de machine de laatste kop aannam of als de reeks eerder stopte, maar niet als de app of Homey herstart. De reden zegt waarom.",
-          "de": "Wird einmal pro Serie ausgelöst, wenn das Gerät die letzte Tasse angenommen hat oder die Serie vorzeitig gestoppt wurde, aber nicht, wenn die App oder Homey neu startet. Im Tag „Grund“ steht, warum die Serie endete."
+          "de": "Wird einmal pro Serie ausgelöst, wenn das Gerät die letzte Tasse angenommen hat oder die Serie vorzeitig gestoppt wurde, aber nicht, wenn die App oder Homey neu startet. Im Tag „Grund“ steht, warum die Serie endete.",
+          "da": "Udløses én gang pr. serie, når maskinen har accepteret den sidste kop, eller når serien er stoppet før tid, men ikke når appen eller Homey genstarter. Tagget »Årsag« fortæller hvorfor.",
+          "fr": "Se déclenche une fois par série, lorsque la machine a accepté la dernière tasse ou que la série s’est arrêtée avant la fin, mais pas au redémarrage de l’application ou de Homey. Le tag « Motif » indique pourquoi.",
+          "no": "Utløses én gang per serie, når maskinen har godtatt den siste koppen eller når serien har stoppet før tiden, men ikke når appen eller Homey starter på nytt. Taggen «Årsak» forteller hvorfor serien ble avsluttet.",
+          "sv": "Utlöses en gång per serie, när maskinen har accepterat den sista koppen eller när serien stoppades i förtid, men inte när appen eller Homey startas om. Taggen ”Orsak” anger varför serien avslutades."
         },
         "args": [
           {
@@ -1751,29 +2499,33 @@
           {
             "name": "cups",
             "type": "number",
-            "title": { "en": "Cups accepted", "nl": "Geaccepteerde koppen", "de": "Angenommene Tassen" },
+            "title": { "en": "Cups accepted", "nl": "Geaccepteerde koppen", "de": "Angenommene Tassen", "da": "Accepterede kopper", "fr": "Tasses acceptées", "no": "Godtatte kopper", "sv": "Accepterade koppar" },
             "example": 2
           },
           {
             "name": "requested",
             "type": "number",
-            "title": { "en": "Cups asked", "nl": "Gevraagde koppen", "de": "Angeforderte Tassen" },
+            "title": { "en": "Cups asked", "nl": "Gevraagde koppen", "de": "Angeforderte Tassen", "da": "Ønskede kopper", "fr": "Tasses demandées", "no": "Bestilte kopper", "sv": "Begärda koppar" },
             "example": 3
           },
           {
             "name": "completed",
             "type": "boolean",
-            "title": { "en": "All cups accepted", "nl": "Alle koppen geaccepteerd", "de": "Alle Tassen angenommen" },
+            "title": { "en": "All cups accepted", "nl": "Alle koppen geaccepteerd", "de": "Alle Tassen angenommen", "da": "Alle kopper accepteret", "fr": "Toutes les tasses acceptées", "no": "Alle kopper godtatt", "sv": "Alla koppar accepterade" },
             "example": false
           },
           {
             "name": "reason",
             "type": "string",
-            "title": { "en": "Reason", "nl": "Reden", "de": "Grund" },
+            "title": { "en": "Reason", "nl": "Reden", "de": "Grund", "da": "Årsag", "fr": "Motif", "no": "Årsak", "sv": "Orsak" },
             "example": {
               "en": "The machine needs attention (fill water).",
               "nl": "De machine heeft aandacht nodig (fill water).",
-              "de": "Das Gerät braucht Aufmerksamkeit (fill water)."
+              "de": "Das Gerät braucht Aufmerksamkeit (fill water).",
+              "da": "Maskinen kræver opmærksomhed (fill water).",
+              "fr": "La machine demande une intervention (fill water).",
+              "no": "Maskinen krever oppmerksomhet (fill water).",
+              "sv": "Maskinen behöver åtgärdas (fill water)."
             }
           }
         ]
@@ -1785,7 +2537,11 @@
         "title": {
           "en": "Beans alarm !{{is|isn't}} on",
           "nl": "Bonen-alarm !{{staat|staat niet}} aan",
-          "de": "Bohnen-Alarm ist !{{an|aus}}"
+          "de": "Bohnen-Alarm ist !{{an|aus}}",
+          "da": "Bønnealarmen !{{er|er ikke}} slået til",
+          "fr": "L’alarme de grains !{{est|n’est pas}} activée",
+          "no": "Bønnealarmen er !{{på|av}}",
+          "sv": "Bönlarmet !{{är|är inte}} aktiverat"
         },
         "args": [
           {
@@ -1800,7 +2556,11 @@
         "title": {
           "en": "Tray !{{is|isn't}} full",
           "nl": "Lekbak !{{is|is niet}} vol",
-          "de": "Restwasserschale !{{ist|ist nicht}} voll"
+          "de": "Restwasserschale !{{ist|ist nicht}} voll",
+          "da": "Drypbakken !{{er|er ikke}} fuld",
+          "fr": "Le bac d’égouttage !{{est|n’est pas}} plein",
+          "no": "Restvannsskålen !{{er|er ikke}} full",
+          "sv": "Droppbrickan !{{är|är inte}} full"
         },
         "args": [
           {
@@ -1815,7 +2575,11 @@
         "title": {
           "en": "Tray !{{is|isn't}} removed",
           "nl": "Lekbak !{{is|is niet}} verwijderd",
-          "de": "Restwasserschale !{{ist|ist nicht}} entnommen"
+          "de": "Restwasserschale !{{ist|ist nicht}} entnommen",
+          "da": "Drypbakken !{{er|er ikke}} taget ud",
+          "fr": "Le bac d’égouttage !{{est|n’est pas}} retiré",
+          "no": "Restvannsskålen !{{er|er ikke}} fjernet",
+          "sv": "Droppbrickan !{{är|är inte}} borttagen"
         },
         "args": [
           {
@@ -1830,7 +2594,11 @@
         "title": {
           "en": "Outlet !{{is|isn't}} removed",
           "nl": "Uitloop !{{is|is niet}} verwijderd",
-          "de": "Auslauf !{{ist|ist nicht}} entfernt"
+          "de": "Auslauf !{{ist|ist nicht}} entfernt",
+          "da": "Udløbet !{{er|er ikke}} fjernet",
+          "fr": "L’écoulement !{{est|n’est pas}} retiré",
+          "no": "Utløpet !{{er|er ikke}} fjernet",
+          "sv": "Utloppet !{{är|är inte}} borttaget"
         },
         "args": [
           {
@@ -1845,7 +2613,11 @@
         "title": {
           "en": "Rear cover !{{is|isn't}} removed",
           "nl": "Achterklep !{{is|is niet}} verwijderd",
-          "de": "Rückwand !{{ist|ist nicht}} entfernt"
+          "de": "Rückwand !{{ist|ist nicht}} entfernt",
+          "da": "Bagpladen !{{er|er ikke}} fjernet",
+          "fr": "Le cache arrière !{{est|n’est pas}} retiré",
+          "no": "Bakdekselet !{{er|er ikke}} fjernet",
+          "sv": "Bakre luckan !{{är|är inte}} borttagen"
         },
         "args": [
           {
@@ -1860,12 +2632,20 @@
         "title": {
           "en": "Cleaning due % !{{is|isn't}} above a value",
           "nl": "Reiniging-% !{{is|is niet}} boven een waarde",
-          "de": "„Reinigung fällig“ (%) !{{ist|ist nicht}} über einem Wert"
+          "de": "„Reinigung fällig“ (%) !{{ist|ist nicht}} über einem Wert",
+          "da": "»Rensning påkrævet« (%) !{{er|er ikke}} over en værdi",
+          "fr": "« Nettoyage nécessaire » (%) !{{est|n’est pas}} au-dessus d’une valeur",
+          "no": "«Rengjøring nødvendig» (%) !{{er|er ikke}} over en verdi",
+          "sv": "”Rengöring krävs” (%) !{{är|är inte}} över ett värde"
         },
         "titleFormatted": {
           "en": "Cleaning due !{{is|isn't}} above [[threshold]]%",
           "nl": "Reiniging nodig !{{is|is niet}} boven [[threshold]]%",
-          "de": "„Reinigung fällig“ !{{ist|ist nicht}} über [[threshold]] %"
+          "de": "„Reinigung fällig“ !{{ist|ist nicht}} über [[threshold]] %",
+          "da": "»Rensning påkrævet« !{{er|er ikke}} over [[threshold]] %",
+          "fr": "« Nettoyage nécessaire » !{{est|n’est pas}} au-dessus de [[threshold]] %",
+          "no": "«Rengjøring nødvendig» !{{er|er ikke}} over [[threshold]] %",
+          "sv": "”Rengöring krävs” !{{är|är inte}} över [[threshold]] %"
         },
         "args": [
           {
@@ -1879,7 +2659,7 @@
             "min": 0,
             "max": 100,
             "step": 1,
-            "placeholder": { "en": "80", "nl": "80", "de": "80" }
+            "placeholder": { "en": "80", "nl": "80", "de": "80", "da": "80", "fr": "80", "no": "80", "sv": "80" }
           }
         ]
       },
@@ -1888,12 +2668,20 @@
         "title": {
           "en": "Filter due % !{{is|isn't}} above a value",
           "nl": "Filter-% !{{is|is niet}} boven een waarde",
-          "de": "„Filter fällig“ (%) !{{ist|ist nicht}} über einem Wert"
+          "de": "„Filter fällig“ (%) !{{ist|ist nicht}} über einem Wert",
+          "da": "»Filterskift påkrævet« (%) !{{er|er ikke}} over en værdi",
+          "fr": "« Filtre à remplacer » (%) !{{est|n’est pas}} au-dessus d’une valeur",
+          "no": "«Filterskifte nødvendig» (%) !{{er|er ikke}} over en verdi",
+          "sv": "”Filterbyte krävs” (%) !{{är|är inte}} över ett värde"
         },
         "titleFormatted": {
           "en": "Filter due !{{is|isn't}} above [[threshold]]%",
           "nl": "Filter nodig !{{is|is niet}} boven [[threshold]]%",
-          "de": "„Filter fällig“ !{{ist|ist nicht}} über [[threshold]] %"
+          "de": "„Filter fällig“ !{{ist|ist nicht}} über [[threshold]] %",
+          "da": "»Filterskift påkrævet« !{{er|er ikke}} over [[threshold]] %",
+          "fr": "« Filtre à remplacer » !{{est|n’est pas}} au-dessus de [[threshold]] %",
+          "no": "«Filterskifte nødvendig» !{{er|er ikke}} over [[threshold]] %",
+          "sv": "”Filterbyte krävs” !{{är|är inte}} över [[threshold]] %"
         },
         "args": [
           {
@@ -1907,7 +2695,7 @@
             "min": 0,
             "max": 100,
             "step": 1,
-            "placeholder": { "en": "80", "nl": "80", "de": "80" }
+            "placeholder": { "en": "80", "nl": "80", "de": "80", "da": "80", "fr": "80", "no": "80", "sv": "80" }
           }
         ]
       },
@@ -1916,12 +2704,20 @@
         "title": {
           "en": "Descale due % !{{is|isn't}} above a value",
           "nl": "Ontkalken-% !{{is|is niet}} boven een waarde",
-          "de": "„Entkalkung fällig“ (%) !{{ist|ist nicht}} über einem Wert"
+          "de": "„Entkalkung fällig“ (%) !{{ist|ist nicht}} über einem Wert",
+          "da": "»Afkalkning påkrævet« (%) !{{er|er ikke}} over en værdi",
+          "fr": "« Détartrage nécessaire » (%) !{{est|n’est pas}} au-dessus d’une valeur",
+          "no": "«Avkalking nødvendig» (%) !{{er|er ikke}} over en verdi",
+          "sv": "”Avkalkning krävs” (%) !{{är|är inte}} över ett värde"
         },
         "titleFormatted": {
           "en": "Descale due !{{is|isn't}} above [[threshold]]%",
           "nl": "Ontkalken nodig !{{is|is niet}} boven [[threshold]]%",
-          "de": "„Entkalkung fällig“ !{{ist|ist nicht}} über [[threshold]] %"
+          "de": "„Entkalkung fällig“ !{{ist|ist nicht}} über [[threshold]] %",
+          "da": "»Afkalkning påkrævet« !{{er|er ikke}} over [[threshold]] %",
+          "fr": "« Détartrage nécessaire » !{{est|n’est pas}} au-dessus de [[threshold]] %",
+          "no": "«Avkalking nødvendig» !{{er|er ikke}} over [[threshold]] %",
+          "sv": "”Avkalkning krävs” !{{är|är inte}} över [[threshold]] %"
         },
         "args": [
           {
@@ -1935,7 +2731,7 @@
             "min": 0,
             "max": 100,
             "step": 1,
-            "placeholder": { "en": "80", "nl": "80", "de": "80" }
+            "placeholder": { "en": "80", "nl": "80", "de": "80", "da": "80", "fr": "80", "no": "80", "sv": "80" }
           }
         ]
       },
@@ -1944,12 +2740,20 @@
         "title": {
           "en": "Machine !{{is|isn't}} ready to brew",
           "nl": "Machine !{{is|is niet}} klaar om te zetten",
-          "de": "Gerät !{{ist|ist nicht}} bereit zur Zubereitung"
+          "de": "Gerät !{{ist|ist nicht}} bereit zur Zubereitung",
+          "da": "Maskinen !{{er|er ikke}} klar til tilberedning",
+          "fr": "La machine !{{est|n’est pas}} prête à préparer",
+          "no": "Maskinen !{{er|er ikke}} klar til tilberedning",
+          "sv": "Maskinen !{{är|är inte}} redo för tillredning"
         },
         "hint": {
           "en": "Checks whether the machine can brew a drink right now.",
           "nl": "Controleert of de machine nu een drankje kan zetten.",
-          "de": "Prüft, ob das Gerät jetzt ein Getränk zubereiten kann."
+          "de": "Prüft, ob das Gerät jetzt ein Getränk zubereiten kann.",
+          "da": "Kontrollerer, om maskinen kan tilberede en drik lige nu.",
+          "fr": "Vérifie si la machine peut préparer une boisson maintenant.",
+          "no": "Sjekker om maskinen kan tilberede en drikk akkurat nå.",
+          "sv": "Kontrollerar om maskinen kan tillreda en dryck just nu."
         },
         "args": [
           {

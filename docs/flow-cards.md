@@ -1,6 +1,6 @@
 # Flow cards and settings in detail
 
-The detail behind the short lists in the [README](../README.md). Like the README, this page describes the live version.
+The detail behind the short lists in the [README](../README.md). Like the README, this page describes the test version (0.17.x).
 
 ## Brew a product
 
@@ -128,7 +128,7 @@ The alarms are the ones in the [README](../README.md#features): Water alarm, Bea
 
 "Brew 2x espresso" and "Brew 2x coffee": the machine's own 2-cup product. The amount comes from the "2x Espresso (ml)" and "2x Coffee (ml)" settings (0 is Jura's standard amount for your model), the strength stays the default (the Coffee (ml), Espresso (ml) and strength settings do not apply).
 For a different amount each time, use "Brew a product" with the product "2 Coffee" or "2 Espressi" (the name on your machine) and an amount in ml.
-Only on models with both products: 45 of the 72, the E4 included.
+Only on models with both products: 46 of the 79, the E4 included.
 The buttons are added automatically when you update the app or pair the machine, and removed only when you change the machine model in the settings.
 
 The E4 (EF1031) also gets "2x Espresso" and "2x Coffee" in "Brew a product" and the 2x buttons.

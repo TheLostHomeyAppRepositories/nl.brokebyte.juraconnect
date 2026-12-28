@@ -4,7 +4,7 @@
 
 Control your Jura coffee machine from Homey: brew drinks, see alarms for water, beans and the tray,
 and follow the cleaning, filter and descaling status. It needs Jura's WiFi Connect dongle and talks
-to it directly over your home network. Fully local: no cloud, no Jura account. Available in English, Dutch and German.
+to it directly over your home network. Fully local: no cloud, no Jura account. Available in English, Dutch, German, Danish, Swedish, Norwegian and French.
 
 > This app is not made by, affiliated with, or endorsed by Jura Elektroapparate AG. "Jura" is a
 > trademark of Jura Elektroapparate AG; this app is an independent, community-driven project.
@@ -15,11 +15,19 @@ You need a Jura machine with the WiFi Connect dongle, already set up on your net
 J.O.E. app.
 
 - Live version (0.16.1): **https://homey.app/a/nl.brokebyte.juraconnect/**
-- Test version, new features land here first: **https://homey.app/a/nl.brokebyte.juraconnect/test/**
+- Test version (0.17.0, has the newest features): **https://homey.app/a/nl.brokebyte.juraconnect/test/**
+
+This README describes the test version. Not in the live version yet, among other things:
+
+- Danish, Swedish, Norwegian and French
+- New models such as the A8 and XP10, and newer versions of the W8, W4, E10 and others
+- The right drinks for newer versions of the X4 and X10, when you add the machine (again)
+- "2 Latte Macchiato" as its own drink on the GIGA X8 and X8c
+- Alarm names in the language of your Homey
 
 ## Supported models
 
-All 72 models in the J.O.E. app's catalogue are included. Confirmed on real hardware so far:
+All 79 models in the J.O.E. app's catalogue are included. Confirmed on real hardware so far:
 
 | Model | Profile | Verified | Source |
 |---|---|---|---|

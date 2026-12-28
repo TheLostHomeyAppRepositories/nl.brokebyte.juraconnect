@@ -98,4 +98,5 @@ body:
       description: |
         From Homey's Developer Tools → My Apps → Jura Connect → App Performance,
         or a manually-submitted diagnostic report ID.
+        Please remove names and IP addresses first, and never post your PIN.
       render: text

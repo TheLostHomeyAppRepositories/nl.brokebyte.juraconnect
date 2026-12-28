@@ -123,8 +123,9 @@ Details: [docs/flow-cards.md](docs/flow-cards.md#settings).
 ## LAN security
 
 The Jura WiFi protocol lets anyone on the same network replay the handshake and read the PIN when it
-is sent. A fake machine on the network could also ask Jura Connect for the PIN. This is how Jura's
-protocol works, and the app cannot change it.
+is sent. A fake machine that takes over the address of yours, for example while it is off, gets the
+PIN and the pairing key from Jura Connect without you noticing. This is how Jura's protocol works, and
+the app cannot change it.
 
 Keep the machine on a network you trust, and never forward port 51515 to the internet.
 

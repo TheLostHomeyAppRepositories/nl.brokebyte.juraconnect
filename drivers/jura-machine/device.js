@@ -388,7 +388,7 @@ function resolveHotwaterProductName(profile) {
 class JuraMachineDevice extends Device {
 
   async onInit() {
-    this.log('Jura machine device init:', this.getName());
+    this.log('Jura machine device init');
 
     if (!this.hasCapability('onoff')) await this.addCapability('onoff').catch(this.error);
     if (!this.hasCapability('alarm_generic')) await this.addCapability('alarm_generic').catch(this.error);
@@ -791,7 +791,7 @@ class JuraMachineDevice extends Device {
   }
 
   async onAdded() {
-    this.log('Jura machine device added:', this.getName());
+    this.log('Jura machine device added');
   }
 
   async onDeleted() {

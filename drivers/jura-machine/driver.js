@@ -105,14 +105,13 @@ class JuraMachineDriver extends Driver {
     // straight to the handshake.
     session.setHandler('select_machine', async (selected) => {
       const found = discovered.find((m) => m.address === selected.address);
-      // Not one of the machines the scan found: the address was typed in
-      // (start.html's manual field), so it must be one on the local network.
-      if (!found) {
-        try {
-          assertLocalAddress(selected.address);
-        } catch (err) {
-          throw localized(this.homey, err);
-        }
+      // The address must be one on the local network, also when the scan
+      // found it: a UDP reply can carry a false source address, and the
+      // device would keep connecting to it.
+      try {
+        assertLocalAddress(selected.address);
+      } catch (err) {
+        throw localized(this.homey, err);
       }
       selectedMachine = found
         ? { ...found, detectedModel: models.modelForArticle(found.articleNumber, experimentalSuffix()) }

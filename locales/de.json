@@ -84,7 +84,8 @@
     "amount_range": "Die Menge für __name__ muss an diesem Gerät zwischen __min__ und __max__ ml liegen.",
     "amount_range_steps": "Die Menge für __name__ muss an diesem Gerät zwischen __min__ und __max__ ml liegen, in Schritten von __step__.",
     "milk_separate": "Bei __name__ bereitet dieses Gerät Milch und Milchschaum getrennt zu, deshalb lässt sich die Milchmenge noch nicht in einem Flow einstellen. Lass das Feld Milch leer.",
-    "milk_range": "Die Milchmenge für __name__ muss an diesem Gerät zwischen __lo__ und __hi__ Sekunden liegen."
+    "milk_range": "Die Milchmenge für __name__ muss an diesem Gerät zwischen __lo__ und __hi__ Sekunden liegen.",
+    "product_unknown": "Produkt „__product__“ ist im Profil __profile__ nicht bekannt. Bekannte Produkte: __known__"
   },
   "series": {
     "already": "Auf diesem Gerät läuft bereits eine Zubereitungsserie. Stoppe sie zuerst oder warte, bis sie fertig ist.",
@@ -95,6 +96,7 @@
     "switched_off": "Das Gerät ist ausgeschaltet.",
     "attention": "Das Gerät braucht Aufmerksamkeit (__alarms__).",
     "completed": "Alle __count__ Tassen wurden angenommen.",
+    "completed_one": "Die Tasse wurde angenommen.",
     "not_seen": "Das Gerät hat Tasse __cup__ angenommen, sie wurde aber nie erkannt.",
     "not_ready": "Das Gerät war nach Tasse __cup__ nicht innerhalb von 4 Minuten wieder bereit (zuletzt gesehen: __seen__).",
     "unknown": "unbekannt",
@@ -125,5 +127,24 @@
     "level_unavailable": "Stärke __level__ ist an diesem Gerät nicht verfügbar. Gültig: __valid__.",
     "amount_range": "__label__ muss an diesem Gerät zwischen __min__ und __max__ ml liegen.",
     "amount_range_steps": "__label__ muss an diesem Gerät zwischen __min__ und __max__ ml liegen, in Schritten von __step__."
+  },
+  "alert": {
+    "insert_tray": "Restwasserschale einsetzen",
+    "fill_water": "Wassertank füllen",
+    "empty_grounds": "Kaffeesatzbehälter leeren",
+    "empty_tray": "Restwasserschale leeren",
+    "insert_coffee_bin": "Kaffeesatzbehälter einsetzen",
+    "outlet_missing": "Auslauf fehlt",
+    "rear_cover_missing": "Rückwand fehlt",
+    "fill_system": "System füllen",
+    "close_powder_cover": "Abdeckung des Pulverschachts schließen",
+    "fill_powder": "gemahlenen Kaffee einfüllen",
+    "error_status": "Störung",
+    "close_tab": "Hahn schließen",
+    "open_tab": "Hahn öffnen",
+    "close_front_cover": "Frontabdeckung schließen",
+    "please_wait": "bitte warten",
+    "heating_up": "heizt auf",
+    "no_beans": "keine Bohnen"
   }
 }

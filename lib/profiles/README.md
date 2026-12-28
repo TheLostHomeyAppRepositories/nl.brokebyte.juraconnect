@@ -8,7 +8,7 @@ folder, and their registration in `../models.js`.
 
 ## Currently bundled
 
-All 72 EF codes from `jura_connect`'s `JOE_MACHINES.TXT` are bundled
+All 79 EF codes from `jura_connect`'s `JOE_MACHINES.TXT` are bundled
 here, one file per code. See `../models.js`'s `MODELS` array for the
 full list (label, EF code, every known article number). The models
 confirmed on real hardware are listed in the main README.md under
@@ -52,6 +52,9 @@ labelled accordingly in the pairing/settings UI.
                               "severity": alert.severity, "rawName": alert.raw_name})
    json.dump(out, open(f"{p.code}.json", "w"), indent=2)
    ```
+   Leave out the parameters with a sub-indexed argument (`F14_1`,
+   `F14_2`, milk foam and milk temperature), which newer versions of the
+   package also return: the app does not know these kinds.
    Wrap the resulting JSON as `module.exports = {...}` in
    `lib/profiles/<EF_CODE>.js` (see any existing file here for the
    exact wrapper format).
@@ -86,7 +89,7 @@ hardware:
 - [ ] A cheap/low-risk product (e.g. hot water) brews correctly before
       trying anything with milk or an expensive bean blend
 
-## Alert-name survey (all 72 bundled profiles, 2026-08-09)
+## Alert-name survey (all 79 bundled profiles, 2026-12-28)
 
 Alert bit *positions* differ between machines, but alert *names* turn
 out to be far more consistent -- this is what `alarm_water` and
@@ -95,10 +98,10 @@ bundled `lib/profiles/*.js` file's `alerts` array:
 
 | Alert name | Coverage | Notes |
 |---|---|---|
-| `fill_water`, `no_beans`, `insert_tray`, `empty_tray`, `empty_grounds`, `insert_coffee_bin`, `fill_system`, `error_status`, `please_wait` | 100% (72/72) | Safe to key off by name for any bundled model |
+| `fill_water`, `no_beans`, `insert_tray`, `empty_tray`, `empty_grounds`, `insert_coffee_bin`, `fill_system`, `error_status`, `please_wait` | 100% (79/79) | Safe to key off by name for any bundled model |
 | `outlet_missing`, `rear_cover_missing`, `milk_alert`, `heating_up`, `close_powder_cover`, `fill_powder` | 96-99% | Near-universal, a handful of profiles lack them |
-| `close_front_cover`, `left_bean_alert`, `right_bean_alert`, `empty_grounds_rtc` | 44-49% | Roughly half the catalogue -- likely a hardware-generation split |
-| `open_tap`, `coffee_eye_cup_detected` | 8-13% | Rare, probably specific to hot-water-tap or cup-detecting models |
+| `close_front_cover`, `left_bean_alert`, `right_bean_alert`, `empty_grounds_rtc` | 49-53% | Roughly half the catalogue -- likely a hardware-generation split |
+| `open_tap`, `coffee_eye_cup_detected` | 9-19% | Rare, probably specific to hot-water-tap or cup-detecting models |
 
 Re-run this by requiring every file in this folder and tallying
 `profile.alerts[].name` -- it's a five-line script, not worth

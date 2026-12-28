@@ -84,7 +84,8 @@
     "amount_range": "Mängden för __name__ måste vara mellan __min__ och __max__ ml på den här maskinen.",
     "amount_range_steps": "Mängden för __name__ måste vara mellan __min__ och __max__ ml, i steg om __step__, på den här maskinen.",
     "milk_separate": "Den här maskinen gör mjölk och mjölkskum separat för __name__, så mjölktiden kan inte ställas in i ett Flow än. Lämna fältet Mjölk tomt.",
-    "milk_range": "Mjölktiden för __name__ måste vara mellan __lo__ och __hi__ sekunder på den här maskinen."
+    "milk_range": "Mjölktiden för __name__ måste vara mellan __lo__ och __hi__ sekunder på den här maskinen.",
+    "product_unknown": "Produkten ”__product__” finns inte i profilen __profile__. Kända produkter: __known__"
   },
   "series": {
     "already": "En tillredningsserie pågår redan på den här maskinen. Stoppa den först eller vänta tills den är klar.",
@@ -95,6 +96,7 @@
     "switched_off": "Maskinen är avstängd.",
     "attention": "Maskinen behöver åtgärdas (__alarms__).",
     "completed": "Alla __count__ koppar accepterades.",
+    "completed_one": "Koppen accepterades.",
     "not_seen": "Maskinen accepterade kopp __cup__, men koppen registrerades aldrig.",
     "not_ready": "Maskinen blev inte redo igen inom 4 minuter efter kopp __cup__ (senaste status: __seen__).",
     "unknown": "okänd",
@@ -125,5 +127,24 @@
     "level_unavailable": "Styrka __level__ finns inte på den här maskinen. Giltiga värden: __valid__.",
     "amount_range": "__label__ måste vara mellan __min__ och __max__ ml på den här maskinen.",
     "amount_range_steps": "__label__ måste vara mellan __min__ och __max__ ml, i steg om __step__, på den här maskinen."
+  },
+  "alert": {
+    "insert_tray": "sätt dit droppbrickan",
+    "fill_water": "fyll på vattentanken",
+    "empty_grounds": "töm kaffesumpbehållaren",
+    "empty_tray": "töm droppbrickan",
+    "insert_coffee_bin": "sätt dit kaffesumpbehållaren",
+    "outlet_missing": "utloppet saknas",
+    "rear_cover_missing": "bakre luckan saknas",
+    "fill_system": "fyll systemet",
+    "close_powder_cover": "stäng locket på pulverschaktet",
+    "fill_powder": "fyll på malet kaffe",
+    "error_status": "fel på maskinen",
+    "close_tab": "stäng kranen",
+    "open_tab": "öppna kranen",
+    "close_front_cover": "stäng den främre luckan",
+    "please_wait": "vänta lite",
+    "heating_up": "värms upp",
+    "no_beans": "slut på bönor"
   }
 }

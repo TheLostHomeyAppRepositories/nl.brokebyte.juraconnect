@@ -517,6 +517,18 @@
               "value": "EF538",
               "values": [
                 {
+                  "id": "EF1171",
+                  "label": {
+                    "en": "A8 (EA) (EF1171), experimental, untested",
+                    "nl": "A8 (EA) (EF1171), experimenteel, ongetest",
+                    "de": "A8 (EA) (EF1171), experimentell, ungetestet",
+                    "da": "A8 (EA) (EF1171), eksperimentel, ikke testet",
+                    "fr": "A8 (EA) (EF1171), expérimental, non testé",
+                    "no": "A8 (EA) (EF1171), eksperimentell, ikke testet",
+                    "sv": "A8 (EA) (EF1171), experimentell, otestad"
+                  }
+                },
+                {
                   "id": "EF1089",
                   "label": {
                     "en": "C3 (EA) (EF1089)",
@@ -877,6 +889,18 @@
                   }
                 },
                 {
+                  "id": "EF1147",
+                  "label": {
+                    "en": "GIGA X12c (EA) (EF1147), experimental, untested",
+                    "nl": "GIGA X12c (EA) (EF1147), experimenteel, ongetest",
+                    "de": "GIGA X12c (EA) (EF1147), experimentell, ungetestet",
+                    "da": "GIGA X12c (EA) (EF1147), eksperimentel, ikke testet",
+                    "fr": "GIGA X12c (EA) (EF1147), expérimental, non testé",
+                    "no": "GIGA X12c (EA) (EF1147), eksperimentell, ikke testet",
+                    "sv": "GIGA X12c (EA) (EF1147), experimentell, otestad"
+                  }
+                },
+                {
                   "id": "EF567",
                   "label": {
                     "en": "GIGA X3 (EF567), experimental, untested",
@@ -1153,6 +1177,18 @@
                   }
                 },
                 {
+                  "id": "EF1115V2",
+                  "label": {
+                    "en": "W4 (EB) (EF1115V2), experimental, untested",
+                    "nl": "W4 (EB) (EF1115V2), experimenteel, ongetest",
+                    "de": "W4 (EB) (EF1115V2), experimentell, ungetestet",
+                    "da": "W4 (EB) (EF1115V2), eksperimentel, ikke testet",
+                    "fr": "W4 (EB) (EF1115V2), expérimental, non testé",
+                    "no": "W4 (EB) (EF1115V2), eksperimentell, ikke testet",
+                    "sv": "W4 (EB) (EF1115V2), experimentell, otestad"
+                  }
+                },
+                {
                   "id": "EF1115",
                   "label": {
                     "en": "W4 (SA) (EF1115), experimental, untested",
@@ -1174,6 +1210,18 @@
                     "fr": "W8 (EA) (EF1096), expérimental, non testé",
                     "no": "W8 (EA) (EF1096), eksperimentell, ikke testet",
                     "sv": "W8 (EA) (EF1096), experimentell, otestad"
+                  }
+                },
+                {
+                  "id": "EF1096V2",
+                  "label": {
+                    "en": "W8 (EB) (EF1096V2), experimental, untested",
+                    "nl": "W8 (EB) (EF1096V2), experimenteel, ongetest",
+                    "de": "W8 (EB) (EF1096V2), experimentell, ungetestet",
+                    "da": "W8 (EB) (EF1096V2), eksperimentel, ikke testet",
+                    "fr": "W8 (EB) (EF1096V2), expérimental, non testé",
+                    "no": "W8 (EB) (EF1096V2), eksperimentell, ikke testet",
+                    "sv": "W8 (EB) (EF1096V2), experimentell, otestad"
                   }
                 },
                 {
@@ -1213,6 +1261,18 @@
                   }
                 },
                 {
+                  "id": "EF1100V2",
+                  "label": {
+                    "en": "X10 (EB) (EF1100V2), experimental, untested",
+                    "nl": "X10 (EB) (EF1100V2), experimenteel, ongetest",
+                    "de": "X10 (EB) (EF1100V2), experimentell, ungetestet",
+                    "da": "X10 (EB) (EF1100V2), eksperimentel, ikke testet",
+                    "fr": "X10 (EB) (EF1100V2), expérimental, non testé",
+                    "no": "X10 (EB) (EF1100V2), eksperimentell, ikke testet",
+                    "sv": "X10 (EB) (EF1100V2), experimentell, otestad"
+                  }
+                },
+                {
                   "id": "EF561",
                   "label": {
                     "en": "X10 (EF561), experimental, untested",
@@ -1246,6 +1306,18 @@
                     "fr": "X10c (EA) (EF1127), expérimental, non testé",
                     "no": "X10c (EA) (EF1127), eksperimentell, ikke testet",
                     "sv": "X10c (EA) (EF1127), experimentell, otestad"
+                  }
+                },
+                {
+                  "id": "EF1105V2",
+                  "label": {
+                    "en": "X4 (EB) (EF1105V2), experimental, untested",
+                    "nl": "X4 (EB) (EF1105V2), experimenteel, ongetest",
+                    "de": "X4 (EB) (EF1105V2), experimentell, ungetestet",
+                    "da": "X4 (EB) (EF1105V2), eksperimentel, ikke testet",
+                    "fr": "X4 (EB) (EF1105V2), expérimental, non testé",
+                    "no": "X4 (EB) (EF1105V2), eksperimentell, ikke testet",
+                    "sv": "X4 (EB) (EF1105V2), experimentell, otestad"
                   }
                 },
                 {
@@ -1294,6 +1366,18 @@
                     "fr": "X8 (EF560), expérimental, non testé",
                     "no": "X8 (EF560), eksperimentell, ikke testet",
                     "sv": "X8 (EF560), experimentell, otestad"
+                  }
+                },
+                {
+                  "id": "EF1143",
+                  "label": {
+                    "en": "XP10/XP10c (EA) (EF1143), experimental, untested",
+                    "nl": "XP10/XP10c (EA) (EF1143), experimenteel, ongetest",
+                    "de": "XP10/XP10c (EA) (EF1143), experimentell, ungetestet",
+                    "da": "XP10/XP10c (EA) (EF1143), eksperimentel, ikke testet",
+                    "fr": "XP10/XP10c (EA) (EF1143), expérimental, non testé",
+                    "no": "XP10/XP10c (EA) (EF1143), eksperimentell, ikke testet",
+                    "sv": "XP10/XP10c (EA) (EF1143), experimentell, otestad"
                   }
                 },
                 {
@@ -2520,12 +2604,12 @@
             "title": { "en": "Reason", "nl": "Reden", "de": "Grund", "da": "Årsag", "fr": "Motif", "no": "Årsak", "sv": "Orsak" },
             "example": {
               "en": "The machine needs attention (fill water).",
-              "nl": "De machine heeft aandacht nodig (fill water).",
-              "de": "Das Gerät braucht Aufmerksamkeit (fill water).",
-              "da": "Maskinen kræver opmærksomhed (fill water).",
-              "fr": "La machine demande une intervention (fill water).",
-              "no": "Maskinen krever oppmerksomhet (fill water).",
-              "sv": "Maskinen behöver åtgärdas (fill water)."
+              "nl": "De machine heeft aandacht nodig (water bijvullen).",
+              "de": "Das Gerät braucht Aufmerksamkeit (Wassertank füllen).",
+              "da": "Maskinen kræver opmærksomhed (fyld vandtanken).",
+              "fr": "La machine demande une intervention (remplir le réservoir d’eau).",
+              "no": "Maskinen krever oppmerksomhet (fyll vanntanken).",
+              "sv": "Maskinen behöver åtgärdas (fyll på vattentanken)."
             }
           }
         ]

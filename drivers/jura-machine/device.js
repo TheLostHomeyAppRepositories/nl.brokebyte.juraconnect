@@ -8,6 +8,7 @@ const { redactFrame, clipText } = require('../../lib/frameLog');
 const { assertLocalAddress } = require('../../lib/address');
 const { translate, localizeError } = require('../../lib/i18n');
 const { strengthLabel } = require('../../lib/brewOptions');
+const { alertName } = require('../../lib/alertNames');
 const { assessReadiness, brewBlockers, READY_ALERT } = require('../../lib/readiness');
 const { SERIES_CUP_WAIT_MS, SERIES_TICK_MS, COUNT_TEXT, ALREADY_TEXT, STOPPING_TEXT, STOPPED_TEXT, SETTINGS_TEXT, INTERNAL_TEXT, SERIES_I18N, cupCount, seriesStop, stopText, stopI18n, completedText, completedI18n, notSeenText, notSeenI18n, notReadyText, notReadyI18n } = require('../../lib/brewSeries');
 
@@ -73,17 +74,17 @@ const STATISTICS_PLACEHOLDER = '—';
 const POLL_FAIL_THRESHOLD = 3;
 
 // When the machine is switched off it sends a @TF: with this alert set (the name
-// is the same in all 72 bundled profiles), the announcement that it is
+// is the same in all 79 bundled profiles), the announcement that it is
 // switching off, and goes quiet about 20 s later: see _noteStatusForSwitchOff.
 const SWITCH_OFF_ALERT = 'switch_off_delay_active';
 
 // Alerts that are a normal state of the machine and no fault, whatever severity
 // a profile gives them: they count for neither the generic alarm nor the
 // warning (see _applyStatus). The machine switching off is one (the alert is
-// `error` in all 72 profiles, and please_wait comes just before the
+// `error` in all 79 profiles, and please_wait comes just before the
 // announcement); heating up after a switch-on is another (`error` in
 // EF532V2, EF1012, EF1070, EF537, EF566 and EF566UL); the machine's own
-// settings menu, program_mode_status, is a third (`error` in 71 of the 72
+// settings menu, program_mode_status, is a third (`error` in 78 of the 79
 // profiles; Wout, 2026-10-31). All of them stay in the `Status:` line.
 const NOT_A_FAULT_ALERTS = new Set([SWITCH_OFF_ALERT, 'please_wait', 'heating_up', 'program_mode_status']);
 
@@ -368,14 +369,14 @@ function emptyBankedStats() {
  * (see _syncHotwaterCapability below), unlike brew_coffee_button/
  * brew_espresso_button which every bundled profile has.
  *
- * Surveyed across all 72 bundled profiles: `hotwater_portion` is the
- * name on 43 of them; on the other profiles that have hot water at
+ * Surveyed across all 79 bundled profiles: `hotwater_portion` is the
+ * name on 48 of them; on the other profiles that have hot water at
  * all, the XML instead calls it `hotwater_portion_normal` (the two
  * names never coexist on the same profile -- confirmed, not assumed)
  * because that profile also offers temperature/flavour-specific
  * variants like `hotwater_portion_green_tea`. Together the two names
- * cover 67/72 profiles; the remaining 5 (all coffee-focused, e.g.
- * EF532coffeeonly) genuinely have no hot water product at all.
+ * cover 69/79 profiles (21 use the second one); the remaining 10 (e.g.
+ * EF532coffeeonly) have no active hot water product.
  */
 function resolveHotwaterProductName(profile) {
   const names = new Set(profile.products.filter((p) => p.active !== false).map((p) => p.name));
@@ -467,9 +468,10 @@ class JuraMachineDevice extends Device {
     this._polling = false;
     // What _applyStatus last applied: the raw status and the text of the
     // `Status:` line (both null: none yet, or the connection was reset since),
-    // the warning text (undefined: none set by this device yet, or the last
-    // call failed, null: the warning was cleared), and the capabilities whose
-    // last set failed and are set again whatever their value, see there.
+    // the alarm names of the warning (undefined: none set by this device yet,
+    // or the last call failed, null: the warning was cleared), and the
+    // capabilities whose last set failed and are set again whatever their
+    // value, see there.
     this._appliedRawHex = null;
     // The parsed status of that raw status, for the "ready to brew" decision
     // (see _readinessInput): null at the same moments as `_appliedRawHex`.
@@ -612,9 +614,9 @@ class JuraMachineDevice extends Device {
 
     this.registerCapabilityListener('onoff', async (value) => {
       // Fully read-only in both directions. @AN:02 (standby) is a
-      // UART/Bluetooth-era command -- jura_connect's own command
-      // registry notes the WiFi dongle silently ignores it (request
-      // lands, machine stays on), confirmed against a real ENA 4.
+      // UART/Bluetooth-era command -- jura_connect's registry reports the
+      // WiFi dongle ignoring it on an S8 EB, and a tester's ENA 4 did not
+      // switch off either. Not tried on other models.
       // Sending it anyway would make Homey report the toggle as
       // successful when nothing actually happened on the machine, so
       // reject both directions instead of silently no-op'ing one.
@@ -670,7 +672,7 @@ class JuraMachineDevice extends Device {
    * Add or remove brew_hotwater_button depending on whether this
    * specific device's machine actually has a hot water product --
    * unlike brew_coffee_button/brew_espresso_button (both 100% bundled-
-   * profile coverage), only ~93% of profiles do (see
+   * profile coverage), only ~87% of profiles do (see
    * resolveHotwaterProductName), so this can't just be a static entry
    * in the driver's default capability list the way those two are.
    * Re-run from onSettings when profile_code changes, in case a
@@ -1801,8 +1803,8 @@ class JuraMachineDevice extends Device {
    * A capability is only set when its value differs from the one it has, or
    * when its last set failed (`_retryCaps`: Homey may store the value before
    * the call has succeeded, so after a failure the comparison alone sees no
-   * difference), and the warning only when its text differs from the one last
-   * set (a failed call empties that text, so the next time it is tried
+   * difference), and the warning only when its alarm names differ from the
+   * ones last set (a failed call empties them, so the next time it is tried
    * again). A capability that cannot be read is logged and left alone, and
    * never makes this throw: the others and the warning are still applied, and
    * the poll does not fail over it.
@@ -1847,7 +1849,7 @@ class JuraMachineDevice extends Device {
     setIfChanged('alarm_generic', hasError);
 
     // fill_water, no_beans, insert_tray, empty_tray and empty_grounds
-    // are all present (by name) in all 72 bundled profiles -- see
+    // are all present (by name) in all 79 bundled profiles -- see
     // lib/profiles/README.md's alert survey -- so these are safe to
     // compute for any paired model, not just the E8.
     setIfChanged('alarm_water', status.activeAlerts.includes('fill_water'));
@@ -1863,10 +1865,12 @@ class JuraMachineDevice extends Device {
     setIfChanged('alarm_outlet_missing', status.activeAlerts.includes('outlet_missing'));
     setIfChanged('alarm_rear_cover_missing', status.activeAlerts.includes('rear_cover_missing'));
 
-    // The warning text of the last call, null after an unsetWarning, undefined
-    // after a call that failed: the very first status always makes a call
-    // (undefined differs from both), which also clears a warning that was still
-    // showing from before an app restart.
+    // The tile shows the translated alarm names; what is compared and kept is
+    // the list of raw names. `_appliedWarning`: the raw names of the last
+    // call, null after an unsetWarning, undefined after a call that failed:
+    // the very first status always makes a call (undefined differs from both),
+    // which also clears a warning that was still showing from before an app
+    // restart.
     const warning = hasError ? errors.join(', ') : null;
     if (warning !== this._appliedWarning) {
       this._appliedWarning = warning;
@@ -1875,7 +1879,7 @@ class JuraMachineDevice extends Device {
         this.error(err);
       };
       if (hasError) {
-        this.setWarning(warning).catch(failed);
+        this.setWarning(errors.map((name) => alertName(this.homey, name)).join(', ')).catch(failed);
       } else {
         this.unsetWarning().catch(failed);
       }
@@ -2569,8 +2573,9 @@ class JuraMachineDevice extends Device {
           blockers.switchingOff ||
           (!input.inBrewPhase && this._switchOffWindowOpen(now) && !(fresh && input.status.activeAlerts.includes(READY_ALERT)));
         // Names as the machine's profile has them (fill_water) for the log, as
-        // words (fill water) for the user.
+        // words (fill water) in the English text and translated for the user.
         const asWords = (names) => names.map((name) => name.replace(/_/g, ' ')).join(', ');
+        const translated = (names) => names.map((name) => alertName(this.homey, name)).join(', ');
         let reason = null;
         let text = null;
         if (switchingOff) {
@@ -2580,15 +2585,15 @@ class JuraMachineDevice extends Device {
           reason = `needs attention (${blockers.attention.join(', ')})`;
           text = {
             key: 'brew.guard_attention',
-            tokens: { alarms: asWords(blockers.attention) },
-            english: 'The machine needs attention (__alarms__), so this brew command was not sent. Fix it and try again.',
+            tokens: { alarms: translated(blockers.attention) },
+            english: `The machine needs attention (${asWords(blockers.attention)}), so this brew command was not sent. Fix it and try again.`,
           };
         } else if (blockers.notReady.length > 0) {
           reason = `not ready (${blockers.notReady.join(', ')})`;
           text = {
             key: 'brew.guard_not_ready',
-            tokens: { alarms: asWords(blockers.notReady) },
-            english: 'The machine is not ready yet (__alarms__), so this brew command was not sent. Try again in a moment.',
+            tokens: { alarms: translated(blockers.notReady) },
+            english: `The machine is not ready yet (${asWords(blockers.notReady)}), so this brew command was not sent. Try again in a moment.`,
           };
         }
         if (reason !== null) refusal = { line: `Brew not sent (${safeText(productName)}): ${reason}.`, ...text };
@@ -2848,7 +2853,7 @@ class JuraMachineDevice extends Device {
         switchedOff: this._switchedOff && !input.connected,
       });
       if (stop) {
-        this._endBrewSeries(series, { reason: stopText(stop), i18n: stopI18n(stop), notify: true });
+        this._endBrewSeries(series, { reason: stopText(stop), i18n: stopI18n(stop, (name) => alertName(this.homey, name)), notify: true });
       } else if (now - series.acceptedAt >= SERIES_CUP_WAIT_MS) {
         const obstacle = safeText(series.lastObstacle || 'unknown', LOG_TEXT_MAX);
         const reason = series.cupSeen ? notReadyText(series.started, obstacle) : notSeenText(series.started);

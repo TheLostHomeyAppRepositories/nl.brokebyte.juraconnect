@@ -84,7 +84,8 @@
     "amount_range": "Mængden for __name__ skal være mellem __min__ og __max__ ml på denne maskine.",
     "amount_range_steps": "Mængden for __name__ skal være mellem __min__ og __max__ ml på denne maskine, i trin af __step__.",
     "milk_separate": "Ved __name__ laver denne maskine mælk og mælkeskum hver for sig, så mælketiden kan endnu ikke indstilles i et Flow. Lad feltet Mælk være tomt.",
-    "milk_range": "Mælketiden for __name__ skal være mellem __lo__ og __hi__ sekunder på denne maskine."
+    "milk_range": "Mælketiden for __name__ skal være mellem __lo__ og __hi__ sekunder på denne maskine.",
+    "product_unknown": "Produktet »__product__« findes ikke i profilen __profile__. Kendte produkter: __known__"
   },
   "series": {
     "already": "Der kører allerede en tilberedningsserie på denne maskine. Stop den først, eller vent, til den er færdig.",
@@ -95,6 +96,7 @@
     "switched_off": "Maskinen er slukket.",
     "attention": "Maskinen kræver opmærksomhed (__alarms__).",
     "completed": "Alle __count__ kopper blev accepteret.",
+    "completed_one": "Koppen blev accepteret.",
     "not_seen": "Maskinen accepterede kop __cup__, men koppen blev aldrig registreret.",
     "not_ready": "Maskinen blev ikke klar igen inden for 4 minutter efter kop __cup__ (sidst set: __seen__).",
     "unknown": "ukendt",
@@ -125,5 +127,24 @@
     "level_unavailable": "Styrke __level__ er ikke tilgængelig på denne maskine. Gyldige værdier: __valid__.",
     "amount_range": "__label__ skal være mellem __min__ og __max__ ml på denne maskine.",
     "amount_range_steps": "__label__ skal være mellem __min__ og __max__ ml på denne maskine, i trin af __step__."
+  },
+  "alert": {
+    "insert_tray": "sæt drypbakken i",
+    "fill_water": "fyld vandtanken",
+    "empty_grounds": "tøm kaffegrumsbeholderen",
+    "empty_tray": "tøm drypbakken",
+    "insert_coffee_bin": "sæt kaffegrumsbeholderen i",
+    "outlet_missing": "udløb mangler",
+    "rear_cover_missing": "bagplade mangler",
+    "fill_system": "fyld systemet",
+    "close_powder_cover": "luk låget over pulvertragten",
+    "fill_powder": "fyld kværnet kaffe i",
+    "error_status": "fejl på maskinen",
+    "close_tab": "luk hanen",
+    "open_tab": "åbn hanen",
+    "close_front_cover": "luk frontlågen",
+    "please_wait": "vent venligst",
+    "heating_up": "varmer op",
+    "no_beans": "ingen bønner"
   }
 }

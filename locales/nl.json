@@ -84,7 +84,8 @@
     "amount_range": "De hoeveelheid voor __name__ moet op deze machine tussen __min__ en __max__ ml liggen.",
     "amount_range_steps": "De hoeveelheid voor __name__ moet op deze machine tussen __min__ en __max__ ml liggen, in stappen van __step__.",
     "milk_separate": "Bij __name__ maakt deze machine melk en melkschuim apart, dus de melktijd kan nog niet in een flow worden ingesteld. Laat het veld Melk leeg.",
-    "milk_range": "De melktijd voor __name__ moet op deze machine tussen __lo__ en __hi__ seconden liggen."
+    "milk_range": "De melktijd voor __name__ moet op deze machine tussen __lo__ en __hi__ seconden liggen.",
+    "product_unknown": "Product \"__product__\" is niet bekend in profiel __profile__. Bekende producten: __known__"
   },
   "series": {
     "already": "Er loopt al een zetreeks op deze machine. Stop die eerst of wacht tot hij klaar is.",
@@ -95,6 +96,7 @@
     "switched_off": "De machine is uitgeschakeld.",
     "attention": "De machine heeft aandacht nodig (__alarms__).",
     "completed": "Alle __count__ koppen zijn geaccepteerd.",
+    "completed_one": "De kop is geaccepteerd.",
     "not_seen": "De machine accepteerde kop __cup__, maar die kop is nooit gezien.",
     "not_ready": "De machine was na kop __cup__ niet binnen 4 minuten weer klaar (laatst gezien: __seen__).",
     "unknown": "onbekend",
@@ -125,5 +127,24 @@
     "level_unavailable": "Sterkte __level__ is niet beschikbaar op deze machine. Geldig: __valid__.",
     "amount_range": "__label__ moet op deze machine tussen __min__ en __max__ ml liggen.",
     "amount_range_steps": "__label__ moet op deze machine tussen __min__ en __max__ ml liggen, in stappen van __step__."
+  },
+  "alert": {
+    "insert_tray": "lekbak plaatsen",
+    "fill_water": "water bijvullen",
+    "empty_grounds": "koffiedikbak legen",
+    "empty_tray": "lekbak legen",
+    "insert_coffee_bin": "koffiedikbak plaatsen",
+    "outlet_missing": "uitloop ontbreekt",
+    "rear_cover_missing": "achterklep ontbreekt",
+    "fill_system": "systeem vullen",
+    "close_powder_cover": "afdekking van de poederschacht sluiten",
+    "fill_powder": "gemalen koffie toevoegen",
+    "error_status": "storing",
+    "close_tab": "kraan sluiten",
+    "open_tab": "kraan openen",
+    "close_front_cover": "voorklep sluiten",
+    "please_wait": "even geduld",
+    "heating_up": "warmt op",
+    "no_beans": "geen bonen"
   }
 }

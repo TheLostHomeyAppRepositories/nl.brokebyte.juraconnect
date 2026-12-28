@@ -84,7 +84,8 @@
     "amount_range": "The amount for __name__ must be between __min__ and __max__ ml, for this machine.",
     "amount_range_steps": "The amount for __name__ must be between __min__ and __max__ ml, in steps of __step__, for this machine.",
     "milk_separate": "__name__ on this machine makes milk and milk foam separately, so the milk time cannot be set in a flow yet. Leave Milk empty.",
-    "milk_range": "The milk time for __name__ must be between __lo__ and __hi__ seconds on this machine."
+    "milk_range": "The milk time for __name__ must be between __lo__ and __hi__ seconds on this machine.",
+    "product_unknown": "product \"__product__\" not known on profile __profile__. Known: __known__"
   },
   "series": {
     "already": "A brew series is already running on this machine. Stop it first or wait until it is done.",
@@ -95,6 +96,7 @@
     "switched_off": "The machine is switched off.",
     "attention": "The machine needs attention (__alarms__).",
     "completed": "All __count__ cups were accepted.",
+    "completed_one": "The cup was accepted.",
     "not_seen": "The machine accepted cup __cup__, but the cup was never seen.",
     "not_ready": "The machine did not get ready again within 4 minutes after cup __cup__ (last seen: __seen__).",
     "unknown": "unknown",
@@ -125,5 +127,24 @@
     "level_unavailable": "Strength __level__ isn't available on this machine. Valid: __valid__.",
     "amount_range": "__label__ must be between __min__ and __max__ ml, for this machine.",
     "amount_range_steps": "__label__ must be between __min__ and __max__ ml, in steps of __step__, for this machine."
+  },
+  "alert": {
+    "insert_tray": "insert tray",
+    "fill_water": "fill water",
+    "empty_grounds": "empty grounds",
+    "empty_tray": "empty tray",
+    "insert_coffee_bin": "insert coffee bin",
+    "outlet_missing": "outlet missing",
+    "rear_cover_missing": "rear cover missing",
+    "fill_system": "fill system",
+    "close_powder_cover": "close powder cover",
+    "fill_powder": "fill powder",
+    "error_status": "error status",
+    "close_tab": "close tab",
+    "open_tab": "open tab",
+    "close_front_cover": "close front cover",
+    "please_wait": "please wait",
+    "heating_up": "heating up",
+    "no_beans": "no beans"
   }
 }

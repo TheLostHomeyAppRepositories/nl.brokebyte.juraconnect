@@ -84,7 +84,8 @@
     "amount_range": "La quantité pour __name__ doit être comprise entre __min__ et __max__ ml sur cette machine.",
     "amount_range_steps": "La quantité pour __name__ doit être comprise entre __min__ et __max__ ml sur cette machine, par paliers de __step__.",
     "milk_separate": "Pour __name__, cette machine prépare le lait et la mousse de lait séparément, la quantité de lait ne peut donc pas encore être réglée dans un Flow. Laissez le champ « Lait (secondes) » vide.",
-    "milk_range": "La quantité de lait pour __name__ doit être comprise entre __lo__ et __hi__ secondes sur cette machine."
+    "milk_range": "La quantité de lait pour __name__ doit être comprise entre __lo__ et __hi__ secondes sur cette machine.",
+    "product_unknown": "Le produit « __product__ » n’existe pas dans le profil __profile__. Produits connus : __known__"
   },
   "series": {
     "already": "Une série de préparations est déjà en cours sur cette machine. Arrêtez-la d’abord ou attendez qu’elle soit terminée.",
@@ -95,6 +96,7 @@
     "switched_off": "La machine est éteinte.",
     "attention": "La machine demande une intervention (__alarms__).",
     "completed": "Toutes les tasses demandées (__count__) ont été acceptées.",
+    "completed_one": "La tasse demandée a été acceptée.",
     "not_seen": "La machine a accepté la tasse __cup__, mais cette tasse n’a jamais été détectée.",
     "not_ready": "La machine n’est pas redevenue prête dans les 4 minutes suivant la tasse __cup__ (dernier état vu : __seen__).",
     "unknown": "inconnu",
@@ -125,5 +127,24 @@
     "level_unavailable": "L’intensité __level__ n’est pas disponible sur cette machine. Valeurs valides : __valid__.",
     "amount_range": "__label__ : la valeur doit être comprise entre __min__ et __max__ ml sur cette machine.",
     "amount_range_steps": "__label__ : la valeur doit être comprise entre __min__ et __max__ ml sur cette machine, par paliers de __step__."
+  },
+  "alert": {
+    "insert_tray": "mettre le bac d’égouttage en place",
+    "fill_water": "remplir le réservoir d’eau",
+    "empty_grounds": "vider le récipient à marc de café",
+    "empty_tray": "vider le bac d’égouttage",
+    "insert_coffee_bin": "mettre le récipient à marc de café en place",
+    "outlet_missing": "écoulement absent",
+    "rear_cover_missing": "cache arrière absent",
+    "fill_system": "remplir le système",
+    "close_powder_cover": "fermer le couvercle du réservoir de café moulu",
+    "fill_powder": "ajouter du café moulu",
+    "error_status": "dysfonctionnement",
+    "close_tab": "fermer le robinet",
+    "open_tab": "ouvrir le robinet",
+    "close_front_cover": "fermer le cache avant",
+    "please_wait": "veuillez patienter",
+    "heating_up": "préchauffage en cours",
+    "no_beans": "récipient à grains vide"
   }
 }

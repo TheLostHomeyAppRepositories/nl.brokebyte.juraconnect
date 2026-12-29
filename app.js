@@ -60,7 +60,7 @@ class JuraConnectApp extends App {
       );
       const overrides = {};
       if (args.strength && args.strength.id === brewChoices.GROUND_COFFEE_ID) {
-        // Experimental "Ground coffee": only for the products in the allow-list
+        // "Ground coffee": only for the products in the allow-list
         // of lib/brewChoices.js, checked against the product selected now.
         // Anything else is refused, so beans are never brewed while the card
         // says "Ground coffee".
@@ -162,7 +162,7 @@ class JuraConnectApp extends App {
         .map((it) => ({ id: it.name, name: strengthLabel(this.homey, it.name) }))
         .filter((c) => !q || c.id.toLowerCase().includes(q) || c.name.toLowerCase().includes(q));
       if (brewChoices.groundCoffeeOffered(profile, product.name)) {
-        // Experimental, only on the C3 (see lib/brewChoices.js).
+        // Only on the C3 (see lib/brewChoices.js).
         const label = translate(this.homey, 'option.ground_coffee', undefined, 'Ground coffee');
         if (!q || label.toLowerCase().includes(q) || brewChoices.GROUND_COFFEE_ID.includes(q)) {
           choices.push({ id: brewChoices.GROUND_COFFEE_ID, name: label });

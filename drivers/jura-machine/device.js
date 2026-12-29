@@ -3115,7 +3115,7 @@ class JuraMachineDevice extends Device {
       if (!client.profile || !require('../../lib/brewChoices').groundCoffeeOffered(client.profile, productName)) {
         throw this._userError('brew.ground_coffee_only', undefined, 'Ground coffee is only available for coffee and espresso on the Jura C3. Nothing was sent.');
       }
-      this.log('Brew: ground coffee (strength byte 00), experimental');
+      this.log('Brew: ground coffee (strength byte 00)');
     }
     let reply;
     try {
